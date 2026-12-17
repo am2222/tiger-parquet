@@ -63,8 +63,26 @@ jobs:
           BUCKET: ${{ vars.BUCKET }}
           FORCE: ${{ inputs.force && '1' || '' }}
         run: uv run --locked --no-dev tiger-parquet publish "$DATASET" --year "$YEAR" --bucket "$BUCKET" ${FORCE:+--force}
+  readme:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: us-east-1 # for the login only: the account has STS off in us-west-2, where the bucket is
+      - env:
+          BUCKET: ${{ vars.BUCKET }}
+        run: >-
+          aws s3 cp bucket/README.txt "s3://$BUCKET/README.txt" --region us-west-2 --only-show-errors
+          --content-type "text/plain; charset=utf-8"
   report:
-    needs: [list, publish]
+    needs: [list, publish, readme]
     if: always() && github.event_name == 'schedule' && vars.BUCKET != ''
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -77,4 +95,4 @@ jobs:
       - run: .github/scripts/report.sh
         env:
           GH_TOKEN: ${{ github.token }}
-          RESULT: ${{ needs.publish.result }} # skipped when listing the datasets failed
+          RESULT: ${{ needs.publish.result == 'success' && needs.readme.result || needs.publish.result }} # skipped when listing failed
