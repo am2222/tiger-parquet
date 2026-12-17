@@ -1,0 +1,28 @@
+[project]
+name = "tiger-parquet"
+version = "0.1.0"
+description = "US Census TIGER/Line as cloud-optimized GeoParquet"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["duckdb==1.5.1"]
+
+[project.scripts]
+tiger-parquet = "tiger_parquet.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tiger_parquet"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: downloads from www2.census.gov"]
+
+[tool.ruff]
+line-length = 110

@@ -1,0 +1,124 @@
+{
+  "layer": "state",
+  "product": "tiger",
+  "year": 2026,
+  "title": "States",
+  "description": "States, the District of Columbia, Puerto Rico and the Island Areas.",
+  "id": "GEOID",
+  "key": "tiger/geoparquet/year=2026/layer=state/state.parquet",
+  "rows": 56,
+  "bytes": 10276959,
+  "sha256": "f4e43c5b8028f097b44642139d9e5511b3b3a43c26baec372ac5e068283e7ca2",
+  "built_at": "2026-12-17T19:06:46+00:00",
+  "columns": [
+    {
+      "name": "REGION",
+      "type": "VARCHAR",
+      "description": "Current Census region code"
+    },
+    {
+      "name": "DIVISION",
+      "type": "VARCHAR",
+      "description": "Current Census division code"
+    },
+    {
+      "name": "STATEFP",
+      "type": "VARCHAR",
+      "description": "Current state Federal Information Processing Series (FIPS) code"
+    },
+    {
+      "name": "STATENS",
+      "type": "VARCHAR",
+      "description": "Current state GNIS code"
+    },
+    {
+      "name": "GEOID",
+      "type": "VARCHAR",
+      "description": "State identifier; state FIPS code"
+    },
+    {
+      "name": "GEOIDFQ",
+      "type": "VARCHAR",
+      "description": "Fully qualified state identifier; a concatenation of census survey summary level information with the state identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+    },
+    {
+      "name": "STUSPS",
+      "type": "VARCHAR",
+      "description": "Current United States Postal Service state abbreviation"
+    },
+    {
+      "name": "NAME",
+      "type": "VARCHAR",
+      "description": "Current state name"
+    },
+    {
+      "name": "LSAD",
+      "type": "VARCHAR",
+      "description": "Current legal/statistical area description code for state"
+    },
+    {
+      "name": "MTFCC",
+      "type": "VARCHAR",
+      "description": "MAF/TIGER feature class code"
+    },
+    {
+      "name": "FUNCSTAT",
+      "type": "VARCHAR",
+      "description": "Current functional status"
+    },
+    {
+      "name": "ALAND",
+      "type": "BIGINT",
+      "description": "Current land area (square meters)"
+    },
+    {
+      "name": "AWATER",
+      "type": "BIGINT",
+      "description": "Current water area (square meters)"
+    },
+    {
+      "name": "INTPTLAT",
+      "type": "VARCHAR",
+      "description": "Current latitude of the internal point"
+    },
+    {
+      "name": "INTPTLON",
+      "type": "VARCHAR",
+      "description": "Current longitude of the internal point"
+    },
+    {
+      "name": "geometry",
+      "type": "GEOMETRY('EPSG:4269')",
+      "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+    },
+    {
+      "name": "bbox",
+      "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+      "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+    }
+  ],
+  "example": {
+    "REGION": "3",
+    "DIVISION": "6",
+    "STATEFP": "01",
+    "STATENS": "01779775",
+    "GEOID": "01",
+    "GEOIDFQ": "0400000US01",
+    "STUSPS": "AL",
+    "NAME": "Alabama",
+    "LSAD": "00",
+    "MTFCC": "G4000",
+    "FUNCSTAT": "A",
+    "ALAND": 131187053413,
+    "AWATER": 4580104668,
+    "INTPTLAT": "+32.7395785",
+    "INTPTLON": "-086.8434469"
+  },
+  "sources": [
+    {
+      "name": "tl_2026_us_state.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/STATE/tl_2026_us_state.zip",
+      "modified": "2026-10-06 21:45"
+    }
+  ]
+}

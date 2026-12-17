@@ -1,0 +1,94 @@
+{
+  "layer": "zcta",
+  "product": "tiger",
+  "year": 2026,
+  "title": "ZIP Code Tabulation Areas",
+  "description": "ZIP Code Tabulation Areas (ZCTAs) of the 2020 Census: areal approximations of USPS ZIP Code service areas.",
+  "id": "GEOID20",
+  "key": "tiger/geoparquet/year=2026/layer=zcta/zcta.parquet",
+  "rows": 33791,
+  "bytes": 431335349,
+  "sha256": "67721bd2d5505e316983f55add582aeba3ef7d2ef1b2f78c1d9bcbaf0069723c",
+  "built_at": "2026-12-17T19:07:39+00:00",
+  "columns": [
+    {
+      "name": "ZCTA5CE20",
+      "type": "VARCHAR",
+      "description": "2020 Census 5-digit ZIP Code Tabulation Area code"
+    },
+    {
+      "name": "GEOID20",
+      "type": "VARCHAR",
+      "description": "2020 Census 5-digit ZIP Code Tabulation Area identifier, 2020 Census 5-digit ZIP Code Tabulation Area code"
+    },
+    {
+      "name": "GEOIDFQ20",
+      "type": "VARCHAR",
+      "description": "Fully Qualified 2020 Census 5-digit ZIP Code Tabulation Area identifier; a concatenation of census survey summary level information with the 2020 Census 5-digit ZIP Code Tabulation Area code. The GEOIDFQ20 attribute is calculated to facilitate joining census spatial data to census survey summary files."
+    },
+    {
+      "name": "CLASSFP20",
+      "type": "VARCHAR",
+      "description": "2020 Census Federal Information Processing Series (FIPS) class code"
+    },
+    {
+      "name": "MTFCC20",
+      "type": "VARCHAR",
+      "description": "MAF/TIGER feature class code"
+    },
+    {
+      "name": "FUNCSTAT20",
+      "type": "VARCHAR",
+      "description": "2020 Census functional status"
+    },
+    {
+      "name": "ALAND20",
+      "type": "BIGINT",
+      "description": "2020 Census land area (square meters)"
+    },
+    {
+      "name": "AWATER20",
+      "type": "BIGINT",
+      "description": "2020 Census water area (square meters)"
+    },
+    {
+      "name": "INTPTLAT20",
+      "type": "VARCHAR",
+      "description": "2020 Census latitude of the internal point"
+    },
+    {
+      "name": "INTPTLON20",
+      "type": "VARCHAR",
+      "description": "2020 Census longitude of the internal point"
+    },
+    {
+      "name": "geometry",
+      "type": "GEOMETRY('EPSG:4269')",
+      "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+    },
+    {
+      "name": "bbox",
+      "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+      "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+    }
+  ],
+  "example": {
+    "ZCTA5CE20": "00601",
+    "GEOID20": "00601",
+    "GEOIDFQ20": "860Z200US00601",
+    "CLASSFP20": "B5",
+    "MTFCC20": "G6350",
+    "FUNCSTAT20": "S",
+    "ALAND20": 166744424,
+    "AWATER20": 795116,
+    "INTPTLAT20": "+18.1806207",
+    "INTPTLON20": "-066.7499307"
+  },
+  "sources": [
+    {
+      "name": "tl_2026_us_zcta520.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/ZCTA520/tl_2026_us_zcta520.zip",
+      "modified": "2026-10-06 21:46"
+    }
+  ]
+}

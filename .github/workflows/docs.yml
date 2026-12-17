@@ -1,0 +1,52 @@
+name: Docs
+on:
+  push:
+    branches: [main]
+    paths: [docs/**, .github/workflows/docs.yml]
+  workflow_run: # a build may have published new files, which the dataset pages and Releases describe
+    workflows: [Build]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: docs
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || vars.BUCKET != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # "last updated" comes from the history
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      # cp, not sync: sync keeps the checked-out copy when the size is the same
+      - name: Use the metadata of the published files
+        if: vars.BUCKET != ''
+        env:
+          BUCKET: ${{ vars.BUCKET }}
+        run: aws s3 cp --recursive --no-sign-request --region us-west-2 "s3://$BUCKET/metadata/" docs/metadata/
+      - run: npm ci
+        working-directory: docs
+      - run: npm run build
+        working-directory: docs
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: docs/.vitepress/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

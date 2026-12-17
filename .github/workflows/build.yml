@@ -1,0 +1,80 @@
+# Publishes every dataset whose Census files changed. It runs daily so that whatever failed is tried again the next
+# day: published datasets are skipped, failed ones are rebuilt.
+name: Build
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+    inputs:
+      dataset:
+        description: One dataset, such as state, or all
+        default: all
+      year:
+        description: TIGER/Line year (empty for the current one)
+      force:
+        description: Rebuild even when the Census files have not changed
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: build
+env:
+  YEAR: ${{ inputs.year || '2026' }} # the year the daily run publishes: change it when Census releases a new one
+jobs:
+  list:
+    if: vars.BUCKET != '' # nothing to do until the bucket exists
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      datasets: ${{ steps.list.outputs.datasets }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - id: list
+        env:
+          DATASET: ${{ inputs.dataset || 'all' }}
+        run: |
+          all=$(uv run --locked --no-dev tiger-parquet list)
+          datasets=$(jq -c --arg d "$DATASET" 'if $d == "all" then . else map(select(. == $d)) end' <<< "$all")
+          if [ "$datasets" = "[]" ]; then echo "::error::No dataset named $DATASET in $all"; exit 1; fi
+          echo "datasets=$datasets" >> "$GITHUB_OUTPUT"
+  publish:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      id-token: write # short-lived AWS access, no stored keys
+    strategy:
+      fail-fast: false # one failed dataset does not stop the others
+      max-parallel: 2 # each one already downloads 4 files at a time from Census
+      matrix:
+        dataset: ${{ fromJSON(needs.list.outputs.datasets) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: us-west-2
+      - env:
+          DATASET: ${{ matrix.dataset }}
+          BUCKET: ${{ vars.BUCKET }}
+          FORCE: ${{ inputs.force && '1' || '' }}
+        run: uv run --locked --no-dev tiger-parquet publish "$DATASET" --year "$YEAR" --bucket "$BUCKET" ${FORCE:+--force}
+  report:
+    needs: [list, publish]
+    if: always() && github.event_name == 'schedule' && vars.BUCKET != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: .github/scripts/report.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ needs.publish.result }} # skipped when listing the datasets failed

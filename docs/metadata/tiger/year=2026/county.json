@@ -1,0 +1,142 @@
+{
+  "layer": "county",
+  "product": "tiger",
+  "year": 2026,
+  "title": "Counties",
+  "description": "Counties and equivalent areas, such as parishes, boroughs and independent cities.",
+  "id": "GEOID",
+  "key": "tiger/geoparquet/year=2026/layer=county/county.parquet",
+  "rows": 3235,
+  "bytes": 68538763,
+  "sha256": "a5c0a0c60b0abdf3ff727460b1c152601c08859617efc1f0bf5e7da5415e5865",
+  "built_at": "2026-12-17T19:06:50+00:00",
+  "columns": [
+    {
+      "name": "STATEFP",
+      "type": "VARCHAR",
+      "description": "Current state Federal Information Processing Series (FIPS) code"
+    },
+    {
+      "name": "COUNTYFP",
+      "type": "VARCHAR",
+      "description": "Current county Federal Information Processing Series (FIPS) code"
+    },
+    {
+      "name": "COUNTYNS",
+      "type": "VARCHAR",
+      "description": "Current county GNIS code"
+    },
+    {
+      "name": "GEOID",
+      "type": "VARCHAR",
+      "description": "County identifier; a concatenation of Current state FIPS code and county FIPS code"
+    },
+    {
+      "name": "GEOIDFQ",
+      "type": "VARCHAR",
+      "description": "Fully qualified county identifier; a concatenation of census survey summary level information with the county identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+    },
+    {
+      "name": "NAME",
+      "type": "VARCHAR",
+      "description": "Current county name"
+    },
+    {
+      "name": "NAMELSAD",
+      "type": "VARCHAR",
+      "description": "Current name and the translated legal/statistical area description for county"
+    },
+    {
+      "name": "LSAD",
+      "type": "VARCHAR",
+      "description": "Current legal/statistical area description code for county"
+    },
+    {
+      "name": "CLASSFP",
+      "type": "VARCHAR",
+      "description": "Current Federal Information Processing Series (FIPS) class code"
+    },
+    {
+      "name": "MTFCC",
+      "type": "VARCHAR",
+      "description": "MAF/TIGER feature class code"
+    },
+    {
+      "name": "CSAFP",
+      "type": "VARCHAR",
+      "description": "Current combined statistical area code"
+    },
+    {
+      "name": "CBSAFP",
+      "type": "VARCHAR",
+      "description": "Current metropolitan statistical area/micropolitan statistical area code"
+    },
+    {
+      "name": "METDIVFP",
+      "type": "VARCHAR",
+      "description": "Current metropolitan division code"
+    },
+    {
+      "name": "FUNCSTAT",
+      "type": "VARCHAR",
+      "description": "Current functional status"
+    },
+    {
+      "name": "ALAND",
+      "type": "BIGINT",
+      "description": "Current land area"
+    },
+    {
+      "name": "AWATER",
+      "type": "BIGINT",
+      "description": "Current water area"
+    },
+    {
+      "name": "INTPTLAT",
+      "type": "VARCHAR",
+      "description": "Current latitude of the internal point"
+    },
+    {
+      "name": "INTPTLON",
+      "type": "VARCHAR",
+      "description": "Current longitude of the internal point"
+    },
+    {
+      "name": "geometry",
+      "type": "GEOMETRY('EPSG:4269')",
+      "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+    },
+    {
+      "name": "bbox",
+      "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+      "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+    }
+  ],
+  "example": {
+    "STATEFP": "01",
+    "COUNTYFP": "001",
+    "COUNTYNS": "00161526",
+    "GEOID": "01001",
+    "GEOIDFQ": "0500000US01001",
+    "NAME": "Autauga",
+    "NAMELSAD": "Autauga County",
+    "LSAD": "06",
+    "CLASSFP": "H1",
+    "MTFCC": "G4020",
+    "CSAFP": "388",
+    "CBSAFP": "33860",
+    "METDIVFP": null,
+    "FUNCSTAT": "A",
+    "ALAND": 1539631448,
+    "AWATER": 25677530,
+    "INTPTLAT": "+32.5322367",
+    "INTPTLON": "-086.6464395"
+  },
+  "sources": [
+    {
+      "name": "tl_2026_us_county.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/COUNTY/tl_2026_us_county.zip",
+      "modified": "2026-10-06 21:45"
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "layer": "place",
+  "product": "tiger",
+  "year": 2026,
+  "title": "Places",
+  "description": "Incorporated places, such as cities and towns, and census designated places.",
+  "id": "GEOID",
+  "key": "tiger/geoparquet/year=2026/layer=place/place.parquet",
+  "rows": 32642,
+  "bytes": 150388363,
+  "sha256": "5c26b3ed601062285e8a8094133947d8ce415b7008233dfb57dfcb595941eeb7",
+  "built_at": "2026-12-17T19:07:27+00:00",
+  "columns": [
+    {
+      "name": "STATEFP",
+      "type": "VARCHAR",
+      "description": "Current state Federal Information Processing Series (FIPS) code"
+    },
+    {
+      "name": "PLACEFP",
+      "type": "VARCHAR",
+      "description": "Current place Federal Information Processing Series (FIPS) code"
+    },
+    {
+      "name": "PLACENS",
+      "type": "VARCHAR",
+      "description": "Current place GNIS code"
+    },
+    {
+      "name": "GEOID",
+      "type": "VARCHAR",
+      "description": "Place identifier; a concatenation of Current state FIPS code and place FIPS code"
+    },
+    {
+      "name": "GEOIDFQ",
+      "type": "VARCHAR",
+      "description": "Fully qualified place identifier; a concatenation of census survey summary level information with the place identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+    },
+    {
+      "name": "NAME",
+      "type": "VARCHAR",
+      "description": "Current place name"
+    },
+    {
+      "name": "NAMELSAD",
+      "type": "VARCHAR",
+      "description": "Current name and the translated legal/statistical area description for place"
+    },
+    {
+      "name": "LSAD",
+      "type": "VARCHAR",
+      "description": "Current legal/statistical area description code for place"
+    },
+    {
+      "name": "CLASSFP",
+      "type": "VARCHAR",
+      "description": "Current Federal Information Processing Series (FIPS) class code"
+    },
+    {
+      "name": "PCICBSA",
+      "type": "VARCHAR",
+      "description": "Current metropolitan or micropolitan statistical area principal city indicator"
+    },
+    {
+      "name": "MTFCC",
+      "type": "VARCHAR",
+      "description": "MAF/TIGER feature class code"
+    },
+    {
+      "name": "FUNCSTAT",
+      "type": "VARCHAR",
+      "description": "Current functional status"
+    },
+    {
+      "name": "ALAND",
+      "type": "BIGINT",
+      "description": "Current land area (square meters)"
+    },
+    {
+      "name": "AWATER",
+      "type": "BIGINT",
+      "description": "Current water area (square meters)"
+    },
+    {
+      "name": "INTPTLAT",
+      "type": "VARCHAR",
+      "description": "Current latitude of the internal point"
+    },
+    {
+      "name": "INTPTLON",
+      "type": "VARCHAR",
+      "description": "Current longitude of the internal point"
+    },
+    {
+      "name": "geometry",
+      "type": "GEOMETRY('EPSG:4269')",
+      "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+    },
+    {
+      "name": "bbox",
+      "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+      "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+    }
+  ],
+  "example": {
+    "STATEFP": "01",
+    "PLACEFP": "00100",
+    "PLACENS": "02582661",
+    "GEOID": "0100100",
+    "GEOIDFQ": "1600000US0100100",
+    "NAME": "Abanda",
+    "NAMELSAD": "Abanda CDP",
+    "LSAD": "57",
+    "CLASSFP": "U1",
+    "PCICBSA": "N",
+    "MTFCC": "G4210",
+    "FUNCSTAT": "S",
+    "ALAND": 7764032,
+    "AWATER": 34284,
+    "INTPTLAT": "+33.0916268",
+    "INTPTLON": "-085.5270288"
+  },
+  "sources": [
+    {
+      "name": "tl_2026_01_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_01_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_02_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_02_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_04_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_04_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_05_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_05_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_06_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_06_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_08_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_08_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_09_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_09_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_10_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_10_place.zip",
+      "modified": "2026-10-06 15:30"
+    },
+    {
+      "name": "tl_2026_11_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_11_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_12_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_12_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_13_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_13_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_15_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_15_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_16_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_16_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_17_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_17_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_18_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_18_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_19_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_19_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_20_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_20_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_21_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_21_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_22_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_22_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_23_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_23_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_24_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_24_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_25_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_25_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_26_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_26_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_27_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_27_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_28_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_28_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_29_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_29_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_30_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_30_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_31_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_31_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_32_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_32_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_33_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_33_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_34_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_34_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_35_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_35_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_36_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_36_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_37_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_37_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_38_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_38_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_39_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_39_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_40_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_40_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_41_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_41_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_42_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_42_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_44_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_44_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_45_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_45_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_46_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_46_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_47_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_47_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_48_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_48_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_49_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_49_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_50_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_50_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_51_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_51_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_53_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_53_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_54_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_54_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_55_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_55_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_56_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_56_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_60_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_60_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_66_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_66_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_69_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_69_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_72_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_72_place.zip",
+      "modified": "2026-10-06 19:34"
+    },
+    {
+      "name": "tl_2026_78_place.zip",
+      "url": "https://www2.census.gov/geo/tiger/TIGER2026/PLACE/tl_2026_78_place.zip",
+      "modified": "2026-10-06 19:34"
+    }
+  ]
+}
