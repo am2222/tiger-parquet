@@ -57,7 +57,7 @@ jobs:
       - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
           role-to-assume: ${{ vars.AWS_ROLE_ARN }}
-          aws-region: us-west-2
+          aws-region: us-east-1 # for the login only: the account has STS off in us-west-2, where the bucket is
       - env:
           DATASET: ${{ matrix.dataset }}
           BUCKET: ${{ vars.BUCKET }}
