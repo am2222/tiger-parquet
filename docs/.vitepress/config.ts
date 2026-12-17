@@ -5,7 +5,7 @@ export default defineConfig({
   title: 'tiger-parquet',
   description: 'US Census TIGER/Line as cloud-optimized GeoParquet',
   base: '/tiger-parquet/',
-  srcExclude: ['superpowers/**'],
+  srcExclude: ['superpowers/**', 'aws/**'],
   lastUpdated: true,
   themeConfig: {
     nav: [

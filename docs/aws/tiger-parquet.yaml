@@ -1,0 +1,47 @@
+# Draft entry for https://github.com/awslabs/open-data-registry/tree/main/datasets, sent as a pull request after
+# acceptance. The file name becomes the registry URL: registry.opendata.aws/tiger-parquet/
+# The bucket name is a proposal: the sponsored bucket is created in its own account after acceptance.
+Name: US Census TIGER/Line Boundaries as GeoParquet
+Description: |
+  The U.S. Census Bureau's TIGER/Line boundaries as cloud-optimized GeoParquet: states, counties, census tracts,
+  block groups, places and ZIP Code Tabulation Areas, one national file per layer and year. The Bureau publishes
+  TIGER/Line as zipped shapefiles, many of them one per state; here each layer is a single file, sorted by
+  location, with a bounding-box column so a query for one area reads only that part of the file. Columns and
+  coordinates (NAD83) are the Bureau's, unchanged. Not an official U.S. Census Bureau product.
+Documentation: https://am2222.github.io/tiger-parquet/
+Contact: https://github.com/am2222/tiger-parquet/issues
+ManagedBy: "[tiger-parquet](https://github.com/am2222/tiger-parquet)"
+UpdateFrequency: Checked daily against the Census Bureau's files; a new TIGER/Line year is added each year.
+Tags:
+  - aws-pds
+  - census
+  - geospatial
+  - mapping
+  - parquet
+  - us
+License: |
+  TIGER/Line data is a work of the U.S. Government and is in the public domain. The conversion code is under the
+  MIT License. "TIGER/Line" is a registered trademark of the U.S. Census Bureau.
+Citation: "Source: U.S. Census Bureau, TIGER/Line Shapefiles."
+Resources:
+  - Description: TIGER/Line layers as GeoParquet, with a JSON description of each file
+    ARN: arn:aws:s3:::tiger-parquet
+    Region: us-west-2
+    Type: S3 Bucket
+DataAtWork:
+  Tutorials:
+    - Title: Get To Know A Dataset - US Census TIGER/Line Boundaries as GeoParquet
+      URL: https://github.com/am2222/tiger-parquet/blob/main/examples/get-to-know-tiger-parquet.ipynb
+      NotebookURL: https://github.com/am2222/tiger-parquet/blob/main/examples/get-to-know-tiger-parquet.ipynb
+      AuthorName: Majid Hojati
+      AuthorURL: https://github.com/am2222
+      Services:
+        - Amazon S3
+    - Title: Query TIGER/Line with DuckDB
+      URL: https://am2222.github.io/tiger-parquet/getting-data/duckdb
+      AuthorName: Majid Hojati
+      AuthorURL: https://github.com/am2222
+    - Title: Read TIGER/Line with GeoPandas
+      URL: https://am2222.github.io/tiger-parquet/getting-data/python
+      AuthorName: Majid Hojati
+      AuthorURL: https://github.com/am2222
