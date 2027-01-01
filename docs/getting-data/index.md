@@ -6,29 +6,29 @@ You need [DuckDB](https://duckdb.org) 1.5 or later. There is nothing to download
 INSTALL spatial; LOAD spatial;
 
 SELECT GEOID, NAMELSAD
-FROM 'https://tiger-parquet-pilot.s3.us-west-2.amazonaws.com/tiger/geoparquet/year=2026/layer=county/county.parquet'
+FROM 'hf://datasets/hoja4090/TIGER2026/COUNTY/tl_2026_us_county.parquet'
 WHERE STATEFP = '28'
 ORDER BY NAMELSAD;
 ```
 
-::: warning Pilot
-This is a pilot. The `tiger-parquet-pilot` addresses will change when the data moves to its permanent home.
-:::
-
 ## Where the files are
 
+Each year is a Hugging Face dataset, such as [TIGER2026](https://huggingface.co/datasets/hoja4090/TIGER2026), with the
+Census Bureau's own folders and file names. State and county FIPS codes are folders too.
+
 ```text
-https://tiger-parquet-pilot.s3.us-west-2.amazonaws.com/
-  tiger/geoparquet/year=2026/layer=<layer>/<layer>.parquet
-  metadata/tiger/year=2026/<layer>.json
+COUNTY/tl_2026_us_county.parquet
+TRACT/state=28/tl_2026_28_tract.parquet
+ROADS/state=28/county=049/tl_2026_28049_roads.parquet
+metadata/ROADS.json
 ```
 
-| Provider | Location |
+| For | Address |
 |---|---|
-| HTTPS | `https://tiger-parquet-pilot.s3.us-west-2.amazonaws.com/tiger/geoparquet/` |
-| Amazon S3 | `s3://tiger-parquet-pilot/tiger/geoparquet/` (region `us-west-2`) |
+| DuckDB, pandas, Polars | `hf://datasets/hoja4090/TIGER2026/` |
+| Anything else | `https://huggingface.co/datasets/hoja4090/TIGER2026/resolve/main/` |
 
-The JSON beside each file holds its row count, checksum, columns, and the Census files it was built from.
+The JSON of each layer holds its columns, and the row count, checksum and Census source of every file.
 
 ## Next steps
 

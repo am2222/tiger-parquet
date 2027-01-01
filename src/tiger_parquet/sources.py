@@ -1,7 +1,8 @@
-"""Where the files come from. A source is a class built with a year; its methods say which files a dataset needs."""
+"""What the Census Bureau has for a layer, and how to get it."""
 
 from __future__ import annotations
 
+import http.client
 import re
 import struct
 import time
@@ -9,32 +10,19 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
-from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
 
-# 50 states, DC, American Samoa, Guam, Northern Mariana Islands, Puerto Rico, U.S. Virgin Islands
-STATE_FIPS = frozenset(f"{n:02}" for n in range(1, 57) if n not in (3, 7, 14, 43, 52)) | {
-    "60",
-    "66",
-    "69",
-    "72",
-    "78",
-}
+from tiger_parquet.registry import Layer, release
+
+ROOT = "https://www2.census.gov/geo/tiger/"
+NATION = "us"
 _GFC = {"gfc": "http://www.isotc211.org/2005/gfc", "gco": "http://www.isotc211.org/2005/gco"}
 _HEADERS = {"User-Agent": "tiger-parquet (+https://github.com/am2222/tiger-parquet)"}
 
 
 class SourceError(Exception):
-    """The source does not have what a dataset needs. Nothing is built from a partial source."""
-
-
-@dataclass(frozen=True)
-class Files:
-    """The files a dataset is made of: all of them, or the build stops."""
-
-    url: str  # the directory page that lists them
-    names: tuple[str, ...]
+    """The source does not have what a layer needs. Nothing is built from a partial source."""
 
 
 @dataclass(frozen=True)
@@ -44,36 +32,47 @@ class SourceFile:
     modified: str  # as the directory page shows it; a new date means the file was reissued
 
 
-class Tiger:
-    """TIGER/Line shapefiles of one year."""
+@dataclass(frozen=True)
+class Part:
+    """One Census file, and where it is published."""
 
-    product = "tiger"
-    title = "TIGER/Line"
-
-    def __init__(self, year: int):
-        self.year = year
-        self.root = f"https://www2.census.gov/geo/tiger/TIGER{year}/"
-
-    def national(self, directory: str) -> Files:
-        """One file for the whole country: COUNTY -> tl_<year>_us_county.zip"""
-        return Files(f"{self.root}{directory}/", (f"tl_{self.year}_us_{directory.lower()}.zip",))
-
-    def by_state(self, directory: str) -> Files:
-        """One file per state and territory: TRACT -> tl_<year>_28_tract.zip, ... They become one dataset."""
-        names = tuple(f"tl_{self.year}_{fips}_{directory.lower()}.zip" for fips in sorted(STATE_FIPS))
-        return Files(f"{self.root}{directory}/", names)
+    area: str  # `us`, a state such as 28, or a county such as 28049
+    key: str  # the path in the dataset of its year
+    source: SourceFile
 
 
-def parse_listing(html: str, files: Files) -> list[SourceFile]:
+def parse_listing(html: str, url: str) -> list[SourceFile]:
     dates = dict(
         re.findall(r'href="([^"/]+\.zip)"(?:(?!href=).)*?(\d{4}-\d\d-\d\d \d\d:\d\d)', html, re.DOTALL)
     )
-    missing = [n for n in files.names if n not in dates]
-    if missing:
-        raise SourceError(
-            f"{files.url} does not list {len(missing)} of {len(files.names)} files: {', '.join(missing[:5])}"
-        )
-    return [SourceFile(n, files.url + n, dates[n]) for n in files.names]
+    names = set(re.findall(r'href="([^"/]+\.zip)"', html))
+    if not names or names != set(dates) or not html.rstrip().lower().endswith("</html>"):
+        raise SourceError(f"{url}: the page is incomplete or has changed")
+    return [SourceFile(n, url + n, dates[n]) for n in sorted(names)]
+
+
+def partition(area: str) -> str:
+    """The FIPS codes in a Census file name, as the folders DuckDB and others read as columns."""
+    if area == NATION:
+        return ""
+    return f"state={area[:2]}/" + (f"county={area[2:]}/" if len(area) == 5 else "")
+
+
+def parts(layer: Layer, year: int, files: list[SourceFile]) -> list[Part]:
+    """What to publish for a layer: one file per Census file. Anything unexpected stops the build."""
+    found = [re.fullmatch(rf"tl_{year}_(us|\d\d|\d{{5}})_([a-z0-9]+)\.zip", f.name) for f in files]
+    if odd := [f.name for f, m in zip(files, found, strict=True) if not m]:
+        raise SourceError(f"{layer.name} {year}: unexpected files: {', '.join(odd[:5])}")
+    suffixes, areas = {m[2] for m in found}, [m[1] for m in found]
+    if len(suffixes) != 1 or len({len(a) if a != NATION else 0 for a in areas}) != 1:
+        raise SourceError(f"{layer.name} {year}: the files do not belong together: {sorted(suffixes)}")
+    states = {a[:2] for a in areas}
+    if areas != [NATION] and layer.states is not None and (wrong := states ^ set(layer.states)):
+        raise SourceError(f"{layer.name} {year}: missing or unexpected states: {', '.join(sorted(wrong))}")
+    return [
+        Part(a, f"{layer.name}/{partition(a)}{f.name.removesuffix('.zip')}.parquet", f)
+        for a, f in zip(areas, files, strict=True)
+    ]
 
 
 def _get(url: str, tries: int, wait: float) -> bytes:
@@ -81,31 +80,32 @@ def _get(url: str, tries: int, wait: float) -> bytes:
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=_HEADERS), timeout=120) as r:
                 return r.read()
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+        except (urllib.error.URLError, http.client.HTTPException, TimeoutError, ConnectionError) as e:
             if attempt == tries:
                 raise SourceError(f"{url}: {e}") from e
             time.sleep(wait * 2**attempt)
     raise AssertionError("unreachable")
 
 
-def list_files(files: Files) -> list[SourceFile]:
-    return parse_listing(_get(files.url, 3, 2).decode("utf-8", "replace"), files)
+def list_parts(layer: Layer, year: int) -> list[Part]:
+    url = f"{ROOT}{release(year)}/{layer.name}/"
+    return parts(layer, year, parse_listing(_get(url, 5, 2).decode("utf-8", "replace"), url))
 
 
-def _download_one(file: SourceFile, dest: Path, wait: float) -> Path:
+def list_folders(year: int) -> set[str]:
+    """The layers the Census Bureau has for a year."""
+    html = _get(f"{ROOT}{release(year)}/", 5, 2).decode("utf-8", "replace")
+    return set(re.findall(r'href="([A-Z0-9_]+)/"', html))
+
+
+def download(file: SourceFile, dest: Path, wait: float = 2) -> Path:
     path = dest / file.name
     for attempt in range(1, 4):  # a cut-off zip, or a web page sent instead of one, is worth another try
         path.write_bytes(_get(file.url, 3, wait))
         if zipfile.is_zipfile(path):
             return path
         time.sleep(wait * 2**attempt)
-    raise SourceError(f"{file.url} is not a zip file")
-
-
-def download(files: list[SourceFile], dest: Path, wait: float = 2) -> list[Path]:
-    dest.mkdir(parents=True, exist_ok=True)
-    with ThreadPoolExecutor(4) as pool:
-        return list(pool.map(lambda f: _download_one(f, dest, wait), files))
+    raise SourceError(f"{file.url}: Census sent something else than a zip file, try again in a few hours")
 
 
 def _member(zip_path: Path, suffix: str) -> bytes:

@@ -1,0 +1,40 @@
+{
+ "layer": "FACESMIL",
+ "year": 2026,
+ "title": "Faces to military installations",
+ "description": "Links faces to military installations. A table without shapes: join FACES on TFID and MIL on AREAID.",
+ "key": [
+  "TFID",
+  "AREAID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/FACESMIL/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "TFID",
+   "type": "BIGINT",
+   "description": "Permanent face ID"
+  },
+  {
+   "name": "AREAID",
+   "type": "VARCHAR",
+   "description": "Area landmark identifier"
+  }
+ ],
+ "example": {
+  "TFID": 200166647,
+  "AREAID": "2895539483766282"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "FACESMIL/tl_2026_us_facesmil.parquet",
+   "rows": 487780,
+   "bytes": 221571,
+   "sha256": "df0f160cc60c7bc3ea5eb0aa4553f8c2e9f3985e02bf525d662ce2c54171c341",
+   "built_at": "2027-01-01T09:03:35+00:00",
+   "source": "tl_2026_us_facesmil.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

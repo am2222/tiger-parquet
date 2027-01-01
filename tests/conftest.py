@@ -43,13 +43,9 @@ def write_zip(folder: Path, name: str, rows: list[tuple[str, str, int, str]]) ->
 
 
 @pytest.fixture
-def two_state_zips(tmp_path):
-    return [
-        write_zip(
-            tmp_path, "tl_2026_01_tract", [("01", "01001", 5, box(-86, 32)), ("01", "01002", 6, box(-87, 33))]
-        ),
-        write_zip(tmp_path, "tl_2026_28_tract", [("28", "28001", 7, box(-90, 32))]),
-    ]
+def tract_zip(tmp_path):
+    rows = [("01", "01001", 5, box(-86, 32)), ("01", "01002", 6, box(-87, 33))]
+    return write_zip(tmp_path, "tl_2026_01_tract", rows)
 
 
 @pytest.fixture

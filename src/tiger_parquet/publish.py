@@ -1,100 +1,107 @@
-"""What is published beside each file, and the upload."""
+"""What is published beside each layer, and the upload to Hugging Face."""
 
 from __future__ import annotations
 
 import hashlib
 import json
-import subprocess
 import tempfile
-import urllib.error
-import urllib.request
-from dataclasses import asdict
+import time
 from datetime import UTC, datetime
 from pathlib import Path
 
-from tiger_parquet.convert import connect, quote
-from tiger_parquet.registry import Dataset
-from tiger_parquet.sources import SourceFile, column_definitions
+from huggingface_hub import CommitOperationAdd, HfApi
+from huggingface_hub.errors import HfHubHTTPError, RemoteEntryNotFoundError
 
-REGION = "us-west-2"
+from tiger_parquet.convert import columns, connect, parquet_file
+from tiger_parquet.registry import Layer, release
+from tiger_parquet.sources import ROOT, Part, column_definitions
+
 OURS = {
     "geometry": "Shape, in NAD83 (EPSG:4269), longitude before latitude.",
     "bbox": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need.",
 }
 
 
-def describe(dataset: Dataset, year: int, files: list[SourceFile], zips: list[Path], parquet: Path) -> dict:
+def describe_layer(layer: Layer, year: int, zip_path: Path, parquet: Path, expected: int) -> dict:
+    """The part of the metadata that all files of a layer share."""
     con = connect()
-    source = quote(parquet)
-    meanings = {**column_definitions(zips[0]), **dataset.columns, **OURS}
-    columns = [
-        {"name": r[0], "type": r[1], "description": meanings.get(r[0], "")}
-        for r in con.execute(f"DESCRIBE FROM {source}").fetchall()
+    source = parquet_file(parquet)
+    meanings = {**column_definitions(zip_path), **layer.columns, **OURS}
+    described = [
+        {"name": name, "type": kind, "description": meanings.get(name, "")}
+        for name, kind in columns(con, f"FROM {source}").items()
     ]
-    if unknown := [c["name"] for c in columns if not c["description"]]:
-        raise ValueError(
-            f"{dataset.name}: no definition for {', '.join(unknown)}; add it with columns={{...}}"
-        )
-    plain = [c["name"] for c in columns if c["name"] not in OURS]
-    example = con.execute(f"""SELECT {", ".join(f'"{c}"' for c in plain)} FROM {source}
-        ORDER BY "{dataset.id}" LIMIT 1""").fetchone()
-    with parquet.open("rb") as f:
-        sha256 = hashlib.file_digest(f, "sha256").hexdigest()
+    if unknown := [c["name"] for c in described if not c["description"]]:
+        raise ValueError(f"{layer.name}: no definition for {', '.join(unknown)}; add it with columns={{...}}")
+    plain = [c["name"] for c in described if c["name"] not in ("geometry", "bbox")]
+    order = ", ".join(f'"{k}"' for k in layer.key)
+    example = con.execute(
+        f"SELECT {', '.join(f'"{c}"' for c in plain)} FROM {source} ORDER BY {order} LIMIT 1"
+    ).fetchone()
     return {
-        "layer": dataset.name,
-        "product": dataset.product,
+        "layer": layer.name,
         "year": year,
-        "title": dataset.title,
-        "description": dataset.description,
-        "id": dataset.id,
-        "key": dataset.data_key(year),
-        "rows": con.execute(f"SELECT count(*) FROM {source}").fetchone()[0],
-        "bytes": parquet.stat().st_size,
-        "sha256": sha256,
-        "built_at": datetime.now(UTC).isoformat(timespec="seconds"),
-        "columns": columns,
-        "example": dict(zip(plain, example, strict=True)),
-        "sources": [asdict(f) for f in files],
+        "title": layer.title,
+        "description": layer.description,
+        "key": list(layer.key),
+        "source": f"{ROOT}{release(year)}/{layer.name}/",
+        "expected_files": expected,
+        "columns": described,
+        "example": dict(zip(plain, example, strict=True)) if example else {},
     }
 
 
-def published(bucket: str, dataset: Dataset, year: int) -> dict | None:
-    """The metadata of the file now in the bucket, None when there is none."""
-    url = f"https://{bucket}.s3.{REGION}.amazonaws.com/{dataset.metadata_key(year)}"
-    try:
-        with urllib.request.urlopen(url, timeout=60) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            return None
-        raise
+def describe_file(part: Part, parquet: Path) -> dict:
+    with parquet.open("rb") as f:
+        sha256 = hashlib.file_digest(f, "sha256").hexdigest()
+    ((rows,),) = connect().execute(f"SELECT count(*) FROM {parquet_file(parquet)}").fetchall()
+    return {
+        "area": part.area,
+        "path": part.key,
+        "rows": rows,
+        "bytes": parquet.stat().st_size,
+        "sha256": sha256,
+        "built_at": datetime.now(UTC).isoformat(timespec="seconds"),
+        "source": part.source.name,
+        "modified": part.source.modified,
+    }
 
 
-def is_current(meta: dict | None, files: list[SourceFile]) -> bool:
-    return meta is not None and meta["sources"] == [asdict(f) for f in files]
+def is_current(meta: dict | None, part: Part) -> bool:
+    return any(
+        f["path"] == part.key and f["modified"] == part.source.modified for f in (meta or {}).get("files", [])
+    )
 
 
-def publish(bucket: str, dataset: Dataset, year: int, parquet: Path, meta: dict, run=subprocess.run) -> None:
-    """The data, then its metadata: if the upload stops halfway, the next run still sees the old metadata and redoes it."""
+def merge(old: dict | None, shared: dict, files: list[dict], parts: list[Part]) -> dict:
+    """The metadata after `files` are added: files of other parts stay, files Census no longer has are dropped."""
+    by_path = {f["path"]: f for f in [*(old or {}).get("files", []), *files]}
+    return {**shared, "files": [by_path[p.key] for p in parts if p.key in by_path]}
+
+
+def published(api: HfApi, repo: str, layer: Layer) -> dict | None:
+    """The metadata of the layer now in the repository, None when there is none."""
     with tempfile.TemporaryDirectory() as tmp:
-        sidecar = Path(tmp) / "metadata.json"
-        sidecar.write_text(json.dumps(meta, indent=2))
-        for path, key, kind in (
-            (parquet, dataset.data_key(year), "application/vnd.apache.parquet"),
-            (sidecar, dataset.metadata_key(year), "application/json"),
-        ):
-            run(
-                [
-                    "aws",
-                    "s3",
-                    "cp",
-                    str(path),
-                    f"s3://{bucket}/{key}",
-                    "--content-type",
-                    kind,
-                    "--region",
-                    REGION,
-                    "--only-show-errors",
-                ],
-                check=True,
-            )
+        try:
+            path = api.hf_hub_download(repo, layer.metadata_key, repo_type="dataset", local_dir=tmp)
+        except RemoteEntryNotFoundError:
+            return None
+        return json.loads(Path(path).read_text())
+
+
+def upload(api: HfApi, repo: str, layer: Layer, meta: dict, files: dict[str, Path], wait: float = 10) -> None:
+    """One commit with the files and the metadata that describes them, so the two always match."""
+    message = f"{layer.name}: {len(files)} file{'s' if len(files) != 1 else ''}"
+    for attempt in range(1, 6):
+        text = json.dumps(meta, indent=1).encode()
+        operations = [
+            *(CommitOperationAdd(key, path) for key, path in files.items()),
+            CommitOperationAdd(layer.metadata_key, text),
+        ]
+        try:
+            api.create_commit(repo, operations, commit_message=message, repo_type="dataset")
+            return
+        except HfHubHTTPError as e:  # another layer committed at the same moment
+            if attempt == 5 or e.response is None or e.response.status_code not in (409, 412):
+                raise
+            time.sleep(wait * attempt)

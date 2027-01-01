@@ -1,0 +1,133 @@
+{
+ "layer": "AIANNH",
+ "year": 2026,
+ "title": "American Indian, Alaska Native and Native Hawaiian areas",
+ "description": "Reservations, trust lands, statistical areas and Hawaiian home lands.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/AIANNH/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "AIANNHCE",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/Native Hawaiian Area census code"
+  },
+  {
+   "name": "AIANNHNS",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/Native Hawaiian Area GNIS code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/ Native Hawaiian area identifier; a concatenation of Current American Indian/Alaska Native/Native Hawaiian area census code and reservation/statistical area or off-reservation trust land Hawaiianhome land indicator"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified tribal census tract identifier; a concatenation of census survey summary level information with the tribal census tract identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/Native Hawaiian area name"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description code for American Indian/Alaska Native/Native Hawaiian area"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for American Indian/Alaska Native/Native Hawaiian area"
+  },
+  {
+   "name": "CLASSFP",
+   "type": "VARCHAR",
+   "description": "Current Federal Information Processing Series (FIPS) class code"
+  },
+  {
+   "name": "COMPTYP",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/Native Hawaiian area reservation/statistical area or off-reservation trust land Hawaiian homeland indicator"
+  },
+  {
+   "name": "AIANNHR",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/Native Hawaiian area federal/state recognition flag"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "AIANNHCE": "0010",
+  "AIANNHNS": "01934337",
+  "GEOID": "0010R",
+  "GEOIDFQ": "2520000US0010R",
+  "NAME": "Acoma",
+  "NAMELSAD": "Acoma Pueblo",
+  "LSAD": "84",
+  "CLASSFP": "D8",
+  "COMPTYP": "R",
+  "AIANNHR": "F",
+  "MTFCC": "G2101",
+  "FUNCSTAT": "A",
+  "ALAND": 1069592739,
+  "AWATER": 331928,
+  "INTPTLAT": "+34.8667707",
+  "INTPTLON": "-107.6888783"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "AIANNH/tl_2026_us_aiannh.parquet",
+   "rows": 867,
+   "bytes": 10049460,
+   "sha256": "6133103aafb1a62d9d03fde19ce8849df9fe98b6f1c6f515079f530f39b31599",
+   "built_at": "2027-01-01T09:03:06+00:00",
+   "source": "tl_2026_us_aiannh.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

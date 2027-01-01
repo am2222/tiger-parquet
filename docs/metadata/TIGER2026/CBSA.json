@@ -1,0 +1,115 @@
+{
+ "layer": "CBSA",
+ "year": 2026,
+ "title": "Metropolitan and micropolitan areas",
+ "description": "Core based statistical areas (CBSAs).",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/CBSA/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "CSAFP",
+   "type": "VARCHAR",
+   "description": "Current combined statistical area code, if applicable"
+  },
+  {
+   "name": "CBSAFP",
+   "type": "VARCHAR",
+   "description": "Current metropolitan statistical area/micropolitan statistical area code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Metropolitan statistical area/micropolitan statistical area identifier, metropolitan statistical area/micropolitan statistical area code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified metropolitan statistical area/micropolitan statistical area identifier; a concatenation of census survey summary level information with the metropolitan statistical area/micropolitan statistical area identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current metropolitan statistical area/micropolitan statistical area name"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical description for metropolitan statistical area/micropolitan statistical area"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for metropolitan statistical area/micropolitan statistical area"
+  },
+  {
+   "name": "MEMI",
+   "type": "VARCHAR",
+   "description": "Current metropolitan/micropolitan status indicator"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "CSAFP": null,
+  "CBSAFP": "10100",
+  "GEOID": "10100",
+  "GEOIDFQ": "310M700US10100",
+  "NAME": "Aberdeen, SD",
+  "NAMELSAD": "Aberdeen, SD Micro Area",
+  "LSAD": "M2",
+  "MEMI": "2",
+  "MTFCC": "G3110",
+  "ALAND": 7353004105,
+  "AWATER": 111384254,
+  "INTPTLAT": "+45.5194353",
+  "INTPTLON": "-098.7007003"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "CBSA/tl_2026_us_cbsa.parquet",
+   "rows": 935,
+   "bytes": 33342758,
+   "sha256": "981835939353feac8515f5ec325ffcd04866cb330ea61f3275bf16d964dbb7c4",
+   "built_at": "2027-01-01T09:02:30+00:00",
+   "source": "tl_2026_us_cbsa.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

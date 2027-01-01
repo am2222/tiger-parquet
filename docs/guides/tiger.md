@@ -8,27 +8,35 @@ join on `GEOID`.
 
 | Dataset | Identifier | How identifiers nest |
 |---|---|---|
-| [States](/schema/tiger/state) | `GEOID` | 2 digits: `28` |
-| [Counties](/schema/tiger/county) | `GEOID` | state + 3 digits: `28049` |
-| [Census tracts](/schema/tiger/tract) | `GEOID` | county + 6 digits |
-| [Block groups](/schema/tiger/block_group) | `GEOID` | tract + 1 digit |
-| [Places](/schema/tiger/place) | `GEOID` | state + 5 digits |
-| [ZIP Code Tabulation Areas](/schema/tiger/zcta) | `GEOID20` | 5 digits, not nested in states or counties |
+| [States](/schema/tiger/STATE) | `GEOID` | 2 digits: `28` |
+| [Counties](/schema/tiger/COUNTY) | `GEOID` | state + 3 digits: `28049` |
+| [Census tracts](/schema/tiger/TRACT) | `GEOID` | county + 6 digits |
+| [Block groups](/schema/tiger/BG) | `GEOID` | tract + 1 digit |
+| [Places](/schema/tiger/PLACE) | `GEOID` | state + 5 digits |
+| [ZIP Code Tabulation Areas](/schema/tiger/ZCTA520) | `GEOID20` | 5 digits, not nested in states or counties |
 
-Roads, water, blocks, edges and address ranges are not here yet.
+These are the most used. [All 49 layers](/schema/) are here, and some work together:
+
+| To find | Join |
+|---|---|
+| The address ranges of a street | `EDGES` and `ADDR` on `TLID` |
+| All names of a road | `EDGES` and `FEATNAMES` on `TLID` |
+| The blocks, districts and places on each side of a line | `EDGES` on `TFIDL` or `TFIDR`, and `FACES` on `TFID` |
+| The faces of a lake | `AREAWATER` and `FACESAH` on `HYDROID`, then `FACES` on `TFID` |
+
+A road, river or edge on a county line is in both counties' files. Use `SELECT DISTINCT` when you count them across counties.
 
 ## Sources and licensing
 
-Everything comes from the [2026 TIGER/Line Shapefiles](https://www2.census.gov/geo/tiger/TIGER2026/). See
+Everything comes from the [TIGER/Line Shapefiles](https://www2.census.gov/geo/tiger/). See
 [Attribution and Licensing](/attribution).
 
 ## How we build the dataset
 
-1. **Download** every file of a layer. If one state is missing, the build stops.
-2. **Merge** them into one table. Columns are not renamed, retyped or recoded.
-3. **Sort** by location along a Hilbert curve, and write GeoParquet with a bounding box per feature.
-4. **Check**, then publish. The row count must equal the count the Census files declare. Identifiers must be unique and
-   shapes valid.
+1. **Download** each Census file. If a layer lacks a state it should have, the build stops.
+2. **Convert** it to one GeoParquet file. Columns are not renamed, retyped or recoded, and no rows are dropped. Rows are
+   sorted by location, and `bbox`, the bounding box of each shape, is added.
+3. **Check**, then publish. The rows, values and shapes must be the same as in the Census file.
 
 ## Coverage and data quality
 

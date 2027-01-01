@@ -1,0 +1,647 @@
+{
+ "layer": "AREALM",
+ "year": 2026,
+ "title": "Area landmarks",
+ "description": "Parks, airports, campuses, cemeteries and other landmark areas.",
+ "key": [
+  "AREAID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/AREALM/",
+ "expected_files": 56,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "ANSICODE",
+   "type": "VARCHAR",
+   "description": "Current official code for the landmark for use by federal agencies for data transfer and dissemination"
+  },
+  {
+   "name": "AREAID",
+   "type": "VARCHAR",
+   "description": "Area landmark identifier"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix qualifier, prefix direction, prefix type, base name, suffix type, suffix direction, and suffix qualifier (as available) with a space between each expanded text field"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "PARTFLG",
+   "type": "VARCHAR",
+   "description": "Part flag identifying if all or part of the entity is within the file"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "01",
+  "ANSICODE": null,
+  "AREAID": "11010899878287",
+  "FULLNAME": null,
+  "MTFCC": "K2582",
+  "ALAND": 10239,
+  "AWATER": 0,
+  "INTPTLAT": "+33.9064588",
+  "INTPTLON": "-86.9612778",
+  "PARTFLG": "N"
+ },
+ "files": [
+  {
+   "area": "01",
+   "path": "AREALM/state=01/tl_2026_01_arealm.parquet",
+   "rows": 2965,
+   "bytes": 930460,
+   "sha256": "249e07f294b6730d38185a9af7272f04fffc963ecc836a0ea9548a12e627e43f",
+   "built_at": "2027-01-01T09:03:14+00:00",
+   "source": "tl_2026_01_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "02",
+   "path": "AREALM/state=02/tl_2026_02_arealm.parquet",
+   "rows": 1893,
+   "bytes": 17052945,
+   "sha256": "a6c310c3edd7973fcdd71aa0f7a41beaacf25570f0be01cf20f698e6a76c1a96",
+   "built_at": "2027-01-01T09:03:17+00:00",
+   "source": "tl_2026_02_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "04",
+   "path": "AREALM/state=04/tl_2026_04_arealm.parquet",
+   "rows": 1259,
+   "bytes": 988756,
+   "sha256": "6e9c16875419cf0ebc55e20932075359c975ad717c5df15f0d5b7e19e5da8028",
+   "built_at": "2027-01-01T09:03:14+00:00",
+   "source": "tl_2026_04_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "05",
+   "path": "AREALM/state=05/tl_2026_05_arealm.parquet",
+   "rows": 3373,
+   "bytes": 878501,
+   "sha256": "e3dfbda1c73ecd26b1de7419eda9a6f6e2daf49207e7ca7655eeb66f00336bca",
+   "built_at": "2027-01-01T09:03:14+00:00",
+   "source": "tl_2026_05_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "06",
+   "path": "AREALM/state=06/tl_2026_06_arealm.parquet",
+   "rows": 8185,
+   "bytes": 5859668,
+   "sha256": "57795661cf6275a26d86d063c2278df122a8cf95e18223c955634061a289c3d8",
+   "built_at": "2027-01-01T09:03:15+00:00",
+   "source": "tl_2026_06_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "08",
+   "path": "AREALM/state=08/tl_2026_08_arealm.parquet",
+   "rows": 1650,
+   "bytes": 780907,
+   "sha256": "c97a22c207ce377c6f4ba3be057f82fb4ea533ef0ab11d66d78f661d1cf42862",
+   "built_at": "2027-01-01T09:03:15+00:00",
+   "source": "tl_2026_08_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "09",
+   "path": "AREALM/state=09/tl_2026_09_arealm.parquet",
+   "rows": 574,
+   "bytes": 248155,
+   "sha256": "94e79a39dbb8d30043af59850277c884009dafdde773d75406a8005553337b13",
+   "built_at": "2027-01-01T09:03:15+00:00",
+   "source": "tl_2026_09_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "10",
+   "path": "AREALM/state=10/tl_2026_10_arealm.parquet",
+   "rows": 194,
+   "bytes": 120075,
+   "sha256": "b138d4847321343854d23e883ed0a8aa40e87223ac1b7488887d285e16974e07",
+   "built_at": "2027-01-01T09:03:15+00:00",
+   "source": "tl_2026_10_arealm.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "11",
+   "path": "AREALM/state=11/tl_2026_11_arealm.parquet",
+   "rows": 124,
+   "bytes": 135801,
+   "sha256": "f4e9fd7c8d490fffeaa4a543757cf13ac36690f0fd94d52cbecdf71978a75dc0",
+   "built_at": "2027-01-01T09:03:15+00:00",
+   "source": "tl_2026_11_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "12",
+   "path": "AREALM/state=12/tl_2026_12_arealm.parquet",
+   "rows": 2331,
+   "bytes": 1438824,
+   "sha256": "0205e0804616370ef7a7eddebdfa9b6f541f1504a22e23955e67c4d4591bf75e",
+   "built_at": "2027-01-01T09:03:16+00:00",
+   "source": "tl_2026_12_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "13",
+   "path": "AREALM/state=13/tl_2026_13_arealm.parquet",
+   "rows": 4584,
+   "bytes": 1213875,
+   "sha256": "bfd7b959ebc5ca4d47d5b3f5ef8470fd34bed2381d94acd67e488708e6865222",
+   "built_at": "2027-01-01T09:03:16+00:00",
+   "source": "tl_2026_13_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "15",
+   "path": "AREALM/state=15/tl_2026_15_arealm.parquet",
+   "rows": 574,
+   "bytes": 790332,
+   "sha256": "69d5e5cceda25d67dfc86b902949867eddfe86dec0190f9b00df28996eabef70",
+   "built_at": "2027-01-01T09:03:16+00:00",
+   "source": "tl_2026_15_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "16",
+   "path": "AREALM/state=16/tl_2026_16_arealm.parquet",
+   "rows": 827,
+   "bytes": 283025,
+   "sha256": "6818698ffb42f5ae5536ddca20fad427e6541c0005791fc48e32d95a6b78afca",
+   "built_at": "2027-01-01T09:03:16+00:00",
+   "source": "tl_2026_16_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "17",
+   "path": "AREALM/state=17/tl_2026_17_arealm.parquet",
+   "rows": 4064,
+   "bytes": 1878293,
+   "sha256": "027061ee57cb3af936e9880e2372c05ab6f89852fd0a235b3a8cfcd69eeed8f9",
+   "built_at": "2027-01-01T09:03:17+00:00",
+   "source": "tl_2026_17_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "18",
+   "path": "AREALM/state=18/tl_2026_18_arealm.parquet",
+   "rows": 2261,
+   "bytes": 844679,
+   "sha256": "7e283e0998d2b0e018fde55f0d6217cf0e520b1287e0453f120c93470f2b620d",
+   "built_at": "2027-01-01T09:03:17+00:00",
+   "source": "tl_2026_18_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "19",
+   "path": "AREALM/state=19/tl_2026_19_arealm.parquet",
+   "rows": 5118,
+   "bytes": 1437137,
+   "sha256": "e1ac8d6c57a948b46e56425a57a36558206382253936491367e7dbbbf1c49235",
+   "built_at": "2027-01-01T09:03:17+00:00",
+   "source": "tl_2026_19_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "20",
+   "path": "AREALM/state=20/tl_2026_20_arealm.parquet",
+   "rows": 3204,
+   "bytes": 918792,
+   "sha256": "0ac57d3f5b89e9db06157544cb6e11a4a7419fa019abd0ec98b5891651bc051a",
+   "built_at": "2027-01-01T09:03:17+00:00",
+   "source": "tl_2026_20_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "21",
+   "path": "AREALM/state=21/tl_2026_21_arealm.parquet",
+   "rows": 1972,
+   "bytes": 849623,
+   "sha256": "8f5f25ee5c808189eecdaed8cb639f2ef31ded5b5ab1f8329bf646d2f360a637",
+   "built_at": "2027-01-01T09:03:17+00:00",
+   "source": "tl_2026_21_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "22",
+   "path": "AREALM/state=22/tl_2026_22_arealm.parquet",
+   "rows": 1713,
+   "bytes": 504347,
+   "sha256": "75ec9c7cd53b3972b79218f7f305204097088bb41aa1a1edd5a0dea2323dcdd7",
+   "built_at": "2027-01-01T09:03:17+00:00",
+   "source": "tl_2026_22_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "23",
+   "path": "AREALM/state=23/tl_2026_23_arealm.parquet",
+   "rows": 2144,
+   "bytes": 886690,
+   "sha256": "16e12593bf1a531da807f57e5837596bffa0edcd2038c8cab3f39bef5c9a2e50",
+   "built_at": "2027-01-01T09:03:18+00:00",
+   "source": "tl_2026_23_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "24",
+   "path": "AREALM/state=24/tl_2026_24_arealm.parquet",
+   "rows": 977,
+   "bytes": 1044705,
+   "sha256": "c561c36e0a62386347de0bf08dd81ce06377fdbf482eee1a90d375b984d028f2",
+   "built_at": "2027-01-01T09:03:18+00:00",
+   "source": "tl_2026_24_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "25",
+   "path": "AREALM/state=25/tl_2026_25_arealm.parquet",
+   "rows": 1531,
+   "bytes": 701384,
+   "sha256": "75751331fa1682e31f9a1b0c06a4c58aaec75b0ba0ed5374da374e9b7273a115",
+   "built_at": "2027-01-01T09:03:18+00:00",
+   "source": "tl_2026_25_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "26",
+   "path": "AREALM/state=26/tl_2026_26_arealm.parquet",
+   "rows": 2438,
+   "bytes": 930862,
+   "sha256": "f66e1ec19a5bf0c112bccb9e2c6000544d126fec5528e4d7020c2918ca2bfd6d",
+   "built_at": "2027-01-01T09:03:18+00:00",
+   "source": "tl_2026_26_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "27",
+   "path": "AREALM/state=27/tl_2026_27_arealm.parquet",
+   "rows": 4513,
+   "bytes": 1788837,
+   "sha256": "7bae6e9739d4ff551d21bb92d73685eff5cc00e452da6c073c28648ed49eee1b",
+   "built_at": "2027-01-01T09:03:18+00:00",
+   "source": "tl_2026_27_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "28",
+   "path": "AREALM/state=28/tl_2026_28_arealm.parquet",
+   "rows": 2837,
+   "bytes": 715523,
+   "sha256": "fab2a7217d7637e8cb1c7f57521fed5ecc65625cd93bbb33a259511f536b85dc",
+   "built_at": "2027-01-01T09:03:19+00:00",
+   "source": "tl_2026_28_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "29",
+   "path": "AREALM/state=29/tl_2026_29_arealm.parquet",
+   "rows": 5684,
+   "bytes": 1436695,
+   "sha256": "7b398eaeaf37755ad96183d27cee28ce9102ceb8f678426a9ec6403fe5b4e274",
+   "built_at": "2027-01-01T09:03:19+00:00",
+   "source": "tl_2026_29_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "30",
+   "path": "AREALM/state=30/tl_2026_30_arealm.parquet",
+   "rows": 917,
+   "bytes": 505381,
+   "sha256": "566035e57eb871fd250d0b6df7c62753b0ea3e93cfe4fac6431490390800ff68",
+   "built_at": "2027-01-01T09:03:19+00:00",
+   "source": "tl_2026_30_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "31",
+   "path": "AREALM/state=31/tl_2026_31_arealm.parquet",
+   "rows": 2700,
+   "bytes": 869042,
+   "sha256": "c6e5d2bd64a83c46d0e8fc94c5ad2615916f32f0495c0c3e168775b7415d27ad",
+   "built_at": "2027-01-01T09:03:19+00:00",
+   "source": "tl_2026_31_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "32",
+   "path": "AREALM/state=32/tl_2026_32_arealm.parquet",
+   "rows": 353,
+   "bytes": 186690,
+   "sha256": "b2d36ea8764dc2e463d02487058bc65f943729f61ab7974a57919ab25256deba",
+   "built_at": "2027-01-01T09:03:19+00:00",
+   "source": "tl_2026_32_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "33",
+   "path": "AREALM/state=33/tl_2026_33_arealm.parquet",
+   "rows": 686,
+   "bytes": 247537,
+   "sha256": "fa0964defd7b2759650c19851c8ba416fe0eee515c1c2bdc8e4adb59ddbda7ce",
+   "built_at": "2027-01-01T09:03:19+00:00",
+   "source": "tl_2026_33_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "34",
+   "path": "AREALM/state=34/tl_2026_34_arealm.parquet",
+   "rows": 826,
+   "bytes": 693525,
+   "sha256": "3addb086b65652b98eeb82ad8a242337df73b0e2784408eeceb5f8bd8071157a",
+   "built_at": "2027-01-01T09:03:19+00:00",
+   "source": "tl_2026_34_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "35",
+   "path": "AREALM/state=35/tl_2026_35_arealm.parquet",
+   "rows": 1019,
+   "bytes": 492923,
+   "sha256": "6cc45a937174f65683d8d7445009e9e8df337d58eac4aa39da26ebf20f9a6cca",
+   "built_at": "2027-01-01T09:03:20+00:00",
+   "source": "tl_2026_35_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "36",
+   "path": "AREALM/state=36/tl_2026_36_arealm.parquet",
+   "rows": 5569,
+   "bytes": 2079448,
+   "sha256": "3295095abafbfa3cbc4a380e0758dd5c0a2f40196017253c46463982adc5e199",
+   "built_at": "2027-01-01T09:03:20+00:00",
+   "source": "tl_2026_36_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "37",
+   "path": "AREALM/state=37/tl_2026_37_arealm.parquet",
+   "rows": 1648,
+   "bytes": 1033702,
+   "sha256": "1e4b87108a1b32ec7e3c6e10afbb710fec6ed497c2d8b7d2c33121cb812660dc",
+   "built_at": "2027-01-01T09:03:20+00:00",
+   "source": "tl_2026_37_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "38",
+   "path": "AREALM/state=38/tl_2026_38_arealm.parquet",
+   "rows": 1887,
+   "bytes": 348791,
+   "sha256": "0286a630ccccfd594007171782e92b23dfea2c52c1966b864dfcd4872e63db69",
+   "built_at": "2027-01-01T09:03:20+00:00",
+   "source": "tl_2026_38_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "39",
+   "path": "AREALM/state=39/tl_2026_39_arealm.parquet",
+   "rows": 3478,
+   "bytes": 1101213,
+   "sha256": "5c845c55540c41ae93df55f6faf7cf37f5ad8e12631f1ea587f98e538dd736f3",
+   "built_at": "2027-01-01T09:03:20+00:00",
+   "source": "tl_2026_39_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "40",
+   "path": "AREALM/state=40/tl_2026_40_arealm.parquet",
+   "rows": 2714,
+   "bytes": 670553,
+   "sha256": "fd2702581f51685a62955266ae1d25b3839321b7284c7a614e9700fd19f77516",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_40_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "41",
+   "path": "AREALM/state=41/tl_2026_41_arealm.parquet",
+   "rows": 1414,
+   "bytes": 744504,
+   "sha256": "c06687a02327e045391f564bc3ba4d72e5b509950a2d0ce239396add0d33e634",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_41_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "42",
+   "path": "AREALM/state=42/tl_2026_42_arealm.parquet",
+   "rows": 4224,
+   "bytes": 1948827,
+   "sha256": "110e4661c368aed48d09d99b0d68eb83c50197e89843c1500963b50d0ef742f6",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_42_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44",
+   "path": "AREALM/state=44/tl_2026_44_arealm.parquet",
+   "rows": 246,
+   "bytes": 128497,
+   "sha256": "776b3c4007ea919c5bea7cf67cb828fa034ed42f8d3797e1984d861293580e7a",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_44_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "45",
+   "path": "AREALM/state=45/tl_2026_45_arealm.parquet",
+   "rows": 1101,
+   "bytes": 532402,
+   "sha256": "9d697815e91d5ce196d16c5d8128a22980d01795ae9663606d5ce804d66068ad",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_45_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "46",
+   "path": "AREALM/state=46/tl_2026_46_arealm.parquet",
+   "rows": 1648,
+   "bytes": 418529,
+   "sha256": "06fdd00a681a35240cd2233cf4ee6886a57c8bed484047d14193035f9493c2dc",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_46_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "47",
+   "path": "AREALM/state=47/tl_2026_47_arealm.parquet",
+   "rows": 3791,
+   "bytes": 1500241,
+   "sha256": "56ad7b146f39d606d5f120313f1413975234bbf3390ed71ce9442064110daa3b",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_47_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "48",
+   "path": "AREALM/state=48/tl_2026_48_arealm.parquet",
+   "rows": 6340,
+   "bytes": 2272511,
+   "sha256": "106a1ceeff9565c5f850de76877dc3b78e9281e7159ca6982154255f0d13b9a1",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_48_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "49",
+   "path": "AREALM/state=49/tl_2026_49_arealm.parquet",
+   "rows": 926,
+   "bytes": 1048433,
+   "sha256": "c8c91752d42979f97219e56e03e07d778c6fdf6c828d1576a878e5d1bca0bf0f",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_49_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "50",
+   "path": "AREALM/state=50/tl_2026_50_arealm.parquet",
+   "rows": 651,
+   "bytes": 187700,
+   "sha256": "abbca5f81c387c653710aacccd5eea9de55146b751778f3f49bc688259b93e4b",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_50_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "51",
+   "path": "AREALM/state=51/tl_2026_51_arealm.parquet",
+   "rows": 2529,
+   "bytes": 1430501,
+   "sha256": "542b78e43fcec26980918af20b26d572d1182909e6ce2e53e4a684f367e5f141",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_51_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "53",
+   "path": "AREALM/state=53/tl_2026_53_arealm.parquet",
+   "rows": 2059,
+   "bytes": 1762913,
+   "sha256": "3fa25856c678c2c447b4738e0aa313e037b7487257e70db1e1e7b515ad70b19d",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_53_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "54",
+   "path": "AREALM/state=54/tl_2026_54_arealm.parquet",
+   "rows": 1218,
+   "bytes": 591639,
+   "sha256": "010ccbfecfa99a9ac5e36a8a84d911bad4bab5636d28cc4b80a2be31defaed7a",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_54_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "55",
+   "path": "AREALM/state=55/tl_2026_55_arealm.parquet",
+   "rows": 4582,
+   "bytes": 1943570,
+   "sha256": "142f107e8af9bc51524eaea2523fe1063e90d30738c2891c1cc6ade027841664",
+   "built_at": "2027-01-01T09:03:23+00:00",
+   "source": "tl_2026_55_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "56",
+   "path": "AREALM/state=56/tl_2026_56_arealm.parquet",
+   "rows": 529,
+   "bytes": 263587,
+   "sha256": "e5488cff26fc47d403aff8e7e5560769976e49a939e3dc055128a414de7615b9",
+   "built_at": "2027-01-01T09:03:23+00:00",
+   "source": "tl_2026_56_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "60",
+   "path": "AREALM/state=60/tl_2026_60_arealm.parquet",
+   "rows": 34,
+   "bytes": 318082,
+   "sha256": "1bbf8fe15fa45d9a7182612f87a2424e9eec65139158f05faa9afdb66028997e",
+   "built_at": "2027-01-01T09:03:23+00:00",
+   "source": "tl_2026_60_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "66",
+   "path": "AREALM/state=66/tl_2026_66_arealm.parquet",
+   "rows": 47,
+   "bytes": 68970,
+   "sha256": "1a34f1980290bcea279ca9c727823cf5b036545657f9b5b7598a4a23eff311f1",
+   "built_at": "2027-01-01T09:03:23+00:00",
+   "source": "tl_2026_66_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "69",
+   "path": "AREALM/state=69/tl_2026_69_arealm.parquet",
+   "rows": 42,
+   "bytes": 359861,
+   "sha256": "69983d1966373bc45982098d2fdcb9267a5ea79276d4b94847743414d6a94222",
+   "built_at": "2027-01-01T09:03:23+00:00",
+   "source": "tl_2026_69_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "72",
+   "path": "AREALM/state=72/tl_2026_72_arealm.parquet",
+   "rows": 344,
+   "bytes": 263505,
+   "sha256": "fc64e9fcfb22de6af1e5a9d4b0a9223fa612dd22c77f7962d6ca9e4f4c8e73a7",
+   "built_at": "2027-01-01T09:03:23+00:00",
+   "source": "tl_2026_72_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78",
+   "path": "AREALM/state=78/tl_2026_78_arealm.parquet",
+   "rows": 147,
+   "bytes": 229599,
+   "sha256": "3fe5c61f9a69a8776ecfbc1a1bf8f118708f973ce29c9fc41cc5f818a3d6fefb",
+   "built_at": "2027-01-01T09:03:23+00:00",
+   "source": "tl_2026_78_arealm.zip",
+   "modified": "2026-10-06 19:31"
+  }
+ ]
+}

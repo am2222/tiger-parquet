@@ -1,0 +1,140 @@
+{
+ "layer": "FACESAH",
+ "year": 2026,
+ "title": "Faces to water areas",
+ "description": "Links faces to water areas. A table without shapes: join FACES on TFID and AREAWATER on HYDROID.",
+ "key": [
+  "TFID",
+  "HYDROID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/FACESAH/",
+ "expected_files": 3235,
+ "columns": [
+  {
+   "name": "TFID",
+   "type": "BIGINT",
+   "description": "Permanent face ID"
+  },
+  {
+   "name": "HYDROID",
+   "type": "VARCHAR",
+   "description": "Area hydrography identifier"
+  }
+ ],
+ "example": {
+  "TFID": 211662292,
+  "HYDROID": "110448191340"
+ },
+ "files": [
+  {
+   "area": "10001",
+   "path": "FACESAH/state=10/county=001/tl_2026_10001_facesah.parquet",
+   "rows": 241,
+   "bytes": 1417,
+   "sha256": "08bb57fb981fa0de7696d39bdeac746a406c540fe6ea8931136930e07e8b001c",
+   "built_at": "2027-01-01T09:01:36+00:00",
+   "source": "tl_2026_10001_facesah.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10003",
+   "path": "FACESAH/state=10/county=003/tl_2026_10003_facesah.parquet",
+   "rows": 333,
+   "bytes": 1818,
+   "sha256": "0702de7fc49a6293965f17271cb8b73fd07db562259d7541626377eb6a1d4798",
+   "built_at": "2027-01-01T09:01:36+00:00",
+   "source": "tl_2026_10003_facesah.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10005",
+   "path": "FACESAH/state=10/county=005/tl_2026_10005_facesah.parquet",
+   "rows": 557,
+   "bytes": 2834,
+   "sha256": "04a6826420497a4807180c5ba39f3b2d96bfb38212cd605cf2d439e23368b1a2",
+   "built_at": "2027-01-01T09:01:36+00:00",
+   "source": "tl_2026_10005_facesah.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "44001",
+   "path": "FACESAH/state=44/county=001/tl_2026_44001_facesah.parquet",
+   "rows": 145,
+   "bytes": 972,
+   "sha256": "1777d8ae294dc3cdbec405e1efb98dbfc3d7a49e1ec417229cf848c5f3cef083",
+   "built_at": "2027-01-01T09:01:36+00:00",
+   "source": "tl_2026_44001_facesah.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44003",
+   "path": "FACESAH/state=44/county=003/tl_2026_44003_facesah.parquet",
+   "rows": 801,
+   "bytes": 3528,
+   "sha256": "107b39ac0e2bb0319d44d9dc3d53ea33a75bb9e033d26bdbe5791fd4f7dd543d",
+   "built_at": "2027-01-01T09:01:37+00:00",
+   "source": "tl_2026_44003_facesah.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44005",
+   "path": "FACESAH/state=44/county=005/tl_2026_44005_facesah.parquet",
+   "rows": 509,
+   "bytes": 1875,
+   "sha256": "582b4d949156ee6c00dddeb3444f103d3aeb2e67009c731d336492496b2c5229",
+   "built_at": "2027-01-01T09:01:37+00:00",
+   "source": "tl_2026_44005_facesah.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44007",
+   "path": "FACESAH/state=44/county=007/tl_2026_44007_facesah.parquet",
+   "rows": 2388,
+   "bytes": 8386,
+   "sha256": "8561b1488f988d9f59b47ff1e0107c570ee5a6eb7559c2d5cd6d66c19ff5ccda",
+   "built_at": "2027-01-01T09:01:37+00:00",
+   "source": "tl_2026_44007_facesah.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44009",
+   "path": "FACESAH/state=44/county=009/tl_2026_44009_facesah.parquet",
+   "rows": 1802,
+   "bytes": 7295,
+   "sha256": "e513ea85855f250b49796508c58ca9504cd1eac6ba7911f3662f7dde1715ad07",
+   "built_at": "2027-01-01T09:01:37+00:00",
+   "source": "tl_2026_44009_facesah.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "78010",
+   "path": "FACESAH/state=78/county=010/tl_2026_78010_facesah.parquet",
+   "rows": 125,
+   "bytes": 966,
+   "sha256": "c5a0b8a34ec17fef2aeb0382d16e27d8a588a58ce915f70d882e491d2faa3c5b",
+   "built_at": "2027-01-01T09:01:37+00:00",
+   "source": "tl_2026_78010_facesah.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "78020",
+   "path": "FACESAH/state=78/county=020/tl_2026_78020_facesah.parquet",
+   "rows": 139,
+   "bytes": 1010,
+   "sha256": "991dd2b5ed7a70235cfecdd76d5a58c1da02fa4db5131fb2aae941c0e1f284f7",
+   "built_at": "2027-01-01T09:01:37+00:00",
+   "source": "tl_2026_78020_facesah.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "78030",
+   "path": "FACESAH/state=78/county=030/tl_2026_78030_facesah.parquet",
+   "rows": 198,
+   "bytes": 1350,
+   "sha256": "e1216cfe30f4929e92ac1c65a4585c14f966c79a3f752213f1361aa88c84b3d2",
+   "built_at": "2027-01-01T09:01:37+00:00",
+   "source": "tl_2026_78030_facesah.zip",
+   "modified": "2026-10-06 19:33"
+  }
+ ]
+}

@@ -1,0 +1,665 @@
+{
+ "layer": "TRACT",
+ "year": 2026,
+ "title": "Census tracts",
+ "description": "Census tracts: small, relatively permanent statistical subdivisions of a county.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/TRACT/",
+ "expected_files": 56,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) codes"
+  },
+  {
+   "name": "COUNTYFP",
+   "type": "VARCHAR",
+   "description": "Current county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "TRACTCE",
+   "type": "VARCHAR",
+   "description": "Current census tract code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Census tract identifier, a concatenation of Current state Federal Information Processing Series (FIPS) code, county FIPS code, and census tract code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified census tract identifier, a concatenation of census survey summary level information with the census tract identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current census tract name, this is the census tract code converted to an integer or integer plus two-digit decimal if the last two characters of the code are not both zeros."
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current translated legal/statistical area description and the census tract name"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "01",
+  "COUNTYFP": "001",
+  "TRACTCE": "020100",
+  "GEOID": "01001020100",
+  "GEOIDFQ": "1400000US01001020100",
+  "NAME": "201",
+  "NAMELSAD": "Census Tract 201",
+  "MTFCC": "G5020",
+  "FUNCSTAT": "S",
+  "ALAND": 9825304,
+  "AWATER": 28435,
+  "INTPTLAT": "+32.4868562",
+  "INTPTLON": "-086.4908795"
+ },
+ "files": [
+  {
+   "area": "01",
+   "path": "TRACT/state=01/tl_2026_01_tract.parquet",
+   "rows": 1437,
+   "bytes": 8958931,
+   "sha256": "5a42fca48f1183e5d29ed195f8f8e469bf10724536651c2ff36578897b74b7e6",
+   "built_at": "2027-01-01T09:01:56+00:00",
+   "source": "tl_2026_01_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "02",
+   "path": "TRACT/state=02/tl_2026_02_tract.parquet",
+   "rows": 177,
+   "bytes": 2706182,
+   "sha256": "61e99c6042ea99f07a513d80f6aed716695672030df9c67fee24a5ba5045d246",
+   "built_at": "2027-01-01T09:01:56+00:00",
+   "source": "tl_2026_02_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "04",
+   "path": "TRACT/state=04/tl_2026_04_tract.parquet",
+   "rows": 1765,
+   "bytes": 6840300,
+   "sha256": "11b8339fca83f4ed3a7e2fe8a99d93d7fba13fbe66bb9bb339722a3276956e38",
+   "built_at": "2027-01-01T09:01:56+00:00",
+   "source": "tl_2026_04_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "05",
+   "path": "TRACT/state=05/tl_2026_05_tract.parquet",
+   "rows": 823,
+   "bytes": 8347104,
+   "sha256": "80f35e8a1c09743bc024d6420cdf618159bf85f47535a6e914793cbbb86cb5ae",
+   "built_at": "2027-01-01T09:01:56+00:00",
+   "source": "tl_2026_05_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "06",
+   "path": "TRACT/state=06/tl_2026_06_tract.parquet",
+   "rows": 9129,
+   "bytes": 25267165,
+   "sha256": "c48ff7778c8f80a915aa34cab533ca2d57d2c21949f3690ce2a76b8e7117e89f",
+   "built_at": "2027-01-01T09:01:58+00:00",
+   "source": "tl_2026_06_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "08",
+   "path": "TRACT/state=08/tl_2026_08_tract.parquet",
+   "rows": 1447,
+   "bytes": 6610766,
+   "sha256": "5240c227d7e3eadea5084c869900030d3f74a95859d906e06e406323aff1df25",
+   "built_at": "2027-01-01T09:01:57+00:00",
+   "source": "tl_2026_08_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "09",
+   "path": "TRACT/state=09/tl_2026_09_tract.parquet",
+   "rows": 884,
+   "bytes": 2010195,
+   "sha256": "50828c14588395aaf3c1e5ca741f181b4b525b1928e2c05a57747b6b4d1b92e6",
+   "built_at": "2027-01-01T09:01:57+00:00",
+   "source": "tl_2026_09_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "10",
+   "path": "TRACT/state=10/tl_2026_10_tract.parquet",
+   "rows": 262,
+   "bytes": 828599,
+   "sha256": "c7cf4c76ffbfb24c1a6cadc35e45aecce9140efc24ae292c7adca8ae7c16b8a7",
+   "built_at": "2027-01-01T09:01:57+00:00",
+   "source": "tl_2026_10_tract.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "11",
+   "path": "TRACT/state=11/tl_2026_11_tract.parquet",
+   "rows": 206,
+   "bytes": 308152,
+   "sha256": "99cbb3df6d70103bbc9757230c7451d192ab0b5cc303333a99b69d4dc05ffac9",
+   "built_at": "2027-01-01T09:01:57+00:00",
+   "source": "tl_2026_11_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "12",
+   "path": "TRACT/state=12/tl_2026_12_tract.parquet",
+   "rows": 5160,
+   "bytes": 10589370,
+   "sha256": "a839d9053a197b4e7664a0c091384e40703fbd9414a3186a8914c42f48a3ea79",
+   "built_at": "2027-01-01T09:01:59+00:00",
+   "source": "tl_2026_12_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "13",
+   "path": "TRACT/state=13/tl_2026_13_tract.parquet",
+   "rows": 2796,
+   "bytes": 12440073,
+   "sha256": "33985c0d53b8bb9c3bab3c46e852e60d1002fe04354d1cd74dae3e3f809fb7c4",
+   "built_at": "2027-01-01T09:01:59+00:00",
+   "source": "tl_2026_13_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "15",
+   "path": "TRACT/state=15/tl_2026_15_tract.parquet",
+   "rows": 461,
+   "bytes": 1297037,
+   "sha256": "4b88fb1291bece74098e55082b497d5396c0c7ea7c059fbbe73f637ddc188b23",
+   "built_at": "2027-01-01T09:01:58+00:00",
+   "source": "tl_2026_15_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "16",
+   "path": "TRACT/state=16/tl_2026_16_tract.parquet",
+   "rows": 456,
+   "bytes": 4058348,
+   "sha256": "ddb3ae8e420ddf78bd5679b1b7c34698ab669138db1ae03e014e04989b36e7e5",
+   "built_at": "2027-01-01T09:01:58+00:00",
+   "source": "tl_2026_16_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "17",
+   "path": "TRACT/state=17/tl_2026_17_tract.parquet",
+   "rows": 3265,
+   "bytes": 7930026,
+   "sha256": "fb5a75cfd63fc359a0a2a534659705e1ab15c22daa18c74eaa7bcfe333340539",
+   "built_at": "2027-01-01T09:01:59+00:00",
+   "source": "tl_2026_17_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "18",
+   "path": "TRACT/state=18/tl_2026_18_tract.parquet",
+   "rows": 1696,
+   "bytes": 5154828,
+   "sha256": "c69decfb6790cf4a23a13fdbcd6e8c94cf876654991149eca87c410b2bdb7989",
+   "built_at": "2027-01-01T09:01:59+00:00",
+   "source": "tl_2026_18_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "19",
+   "path": "TRACT/state=19/tl_2026_19_tract.parquet",
+   "rows": 896,
+   "bytes": 3551207,
+   "sha256": "ee6bc942d53bcd9cd00db6612c0192a0fddaf3b5fc88890ce579d59b7fba556b",
+   "built_at": "2027-01-01T09:01:59+00:00",
+   "source": "tl_2026_19_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "20",
+   "path": "TRACT/state=20/tl_2026_20_tract.parquet",
+   "rows": 829,
+   "bytes": 2592594,
+   "sha256": "c7e1cb15c1fbedfa7e10ea5b912c28d28a4ce10c3c6c4254aeec9d1e545591a7",
+   "built_at": "2027-01-01T09:01:59+00:00",
+   "source": "tl_2026_20_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "21",
+   "path": "TRACT/state=21/tl_2026_21_tract.parquet",
+   "rows": 1306,
+   "bytes": 10338719,
+   "sha256": "20f94af9f07b554d4babe73b86c5d8ffcdff0e869a44174073483ea7df9eb4ce",
+   "built_at": "2027-01-01T09:02:00+00:00",
+   "source": "tl_2026_21_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "22",
+   "path": "TRACT/state=22/tl_2026_22_tract.parquet",
+   "rows": 1388,
+   "bytes": 6614800,
+   "sha256": "1b02c78ff9d5bfd68cb12a06f8b4536e0ba4570bf23367bf27fba414e8f6ce2e",
+   "built_at": "2027-01-01T09:02:00+00:00",
+   "source": "tl_2026_22_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "23",
+   "path": "TRACT/state=23/tl_2026_23_tract.parquet",
+   "rows": 407,
+   "bytes": 2528069,
+   "sha256": "27af16cc8a87952077a5d7de0fef34af9dc1bd712899e0d99f97df352bdc3d5d",
+   "built_at": "2027-01-01T09:02:00+00:00",
+   "source": "tl_2026_23_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "24",
+   "path": "TRACT/state=24/tl_2026_24_tract.parquet",
+   "rows": 1475,
+   "bytes": 4398645,
+   "sha256": "a98ae144781718be5c928b5f35e00007479d0d0b35d394d3fa8b221325ce5046",
+   "built_at": "2027-01-01T09:02:00+00:00",
+   "source": "tl_2026_24_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "25",
+   "path": "TRACT/state=25/tl_2026_25_tract.parquet",
+   "rows": 1620,
+   "bytes": 3377825,
+   "sha256": "1a7ff70d81ebae442dd35cfe15c7aabbb34bdd504f371e20d0b5c75e1f39dace",
+   "built_at": "2027-01-01T09:02:01+00:00",
+   "source": "tl_2026_25_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "26",
+   "path": "TRACT/state=26/tl_2026_26_tract.parquet",
+   "rows": 3017,
+   "bytes": 4421732,
+   "sha256": "085a1c555a58a97d08e6ff79206b894cc80161c1b6b39e73292e7a32c0734179",
+   "built_at": "2027-01-01T09:02:01+00:00",
+   "source": "tl_2026_26_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "27",
+   "path": "TRACT/state=27/tl_2026_27_tract.parquet",
+   "rows": 1505,
+   "bytes": 6274091,
+   "sha256": "b894a25156bbb6c000965482571bfbcde8890a11f35c1e12c083fc474e79bb92",
+   "built_at": "2027-01-01T09:02:01+00:00",
+   "source": "tl_2026_27_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "28",
+   "path": "TRACT/state=28/tl_2026_28_tract.parquet",
+   "rows": 878,
+   "bytes": 7664634,
+   "sha256": "90d450d2dc07ef2f8b543a2fe6cd21f1489c23beb2139e2ab0f161f1218ecdef",
+   "built_at": "2027-01-01T09:02:01+00:00",
+   "source": "tl_2026_28_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "29",
+   "path": "TRACT/state=29/tl_2026_29_tract.parquet",
+   "rows": 1654,
+   "bytes": 8431887,
+   "sha256": "b223a2378d86816d1174c12a0bf9b446bb7aeee8376c2e2b442945fbf47ed875",
+   "built_at": "2027-01-01T09:02:02+00:00",
+   "source": "tl_2026_29_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "30",
+   "path": "TRACT/state=30/tl_2026_30_tract.parquet",
+   "rows": 319,
+   "bytes": 5672288,
+   "sha256": "7a61957913f179666258132cca43ecf96a9f20076dbdcaaf01cc38984714c3b4",
+   "built_at": "2027-01-01T09:02:02+00:00",
+   "source": "tl_2026_30_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "31",
+   "path": "TRACT/state=31/tl_2026_31_tract.parquet",
+   "rows": 553,
+   "bytes": 1880927,
+   "sha256": "07e07ac7eb0114ee4314320869bd22ed7ad3eb77c0d218dae89e3a749cf4579a",
+   "built_at": "2027-01-01T09:02:02+00:00",
+   "source": "tl_2026_31_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "32",
+   "path": "TRACT/state=32/tl_2026_32_tract.parquet",
+   "rows": 779,
+   "bytes": 2512595,
+   "sha256": "0c426d311559c3c02e7eaa4c02839450d712ea1677a63a2571a604101a59ae5a",
+   "built_at": "2027-01-01T09:02:02+00:00",
+   "source": "tl_2026_32_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "33",
+   "path": "TRACT/state=33/tl_2026_33_tract.parquet",
+   "rows": 350,
+   "bytes": 1222985,
+   "sha256": "d28a5d9de75473ff6452ed02f405972c4151d34ed7d7740abef54fe89698f558",
+   "built_at": "2027-01-01T09:02:03+00:00",
+   "source": "tl_2026_33_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "34",
+   "path": "TRACT/state=34/tl_2026_34_tract.parquet",
+   "rows": 2181,
+   "bytes": 5385843,
+   "sha256": "968a375e1c35ffb0789bee5850e22e9914e29de033abfbe15ca4b6bf4ea252dd",
+   "built_at": "2027-01-01T09:02:03+00:00",
+   "source": "tl_2026_34_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "35",
+   "path": "TRACT/state=35/tl_2026_35_tract.parquet",
+   "rows": 612,
+   "bytes": 3904051,
+   "sha256": "e08fd7dbb0cf1e1737264c603e96c252d1c897813f477563dc766f54605a0a5a",
+   "built_at": "2027-01-01T09:02:03+00:00",
+   "source": "tl_2026_35_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "36",
+   "path": "TRACT/state=36/tl_2026_36_tract.parquet",
+   "rows": 5411,
+   "bytes": 6772198,
+   "sha256": "89e2901df2090f3f95fe810f3d7f07726a81edaac6fa90a099b44cb67a11d4a6",
+   "built_at": "2027-01-01T09:02:03+00:00",
+   "source": "tl_2026_36_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "37",
+   "path": "TRACT/state=37/tl_2026_37_tract.parquet",
+   "rows": 2672,
+   "bytes": 15557313,
+   "sha256": "5b9c6bc0b109bb03f17b899d4e22dcfb4a5dbd01270ffabe6b28ed29277b0434",
+   "built_at": "2027-01-01T09:02:04+00:00",
+   "source": "tl_2026_37_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "38",
+   "path": "TRACT/state=38/tl_2026_38_tract.parquet",
+   "rows": 228,
+   "bytes": 1551250,
+   "sha256": "909e06110d2d73d3c87600d41901e2937c78c5fa2d7d3a9b5ec843498cb2ece7",
+   "built_at": "2027-01-01T09:02:03+00:00",
+   "source": "tl_2026_38_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "39",
+   "path": "TRACT/state=39/tl_2026_39_tract.parquet",
+   "rows": 3168,
+   "bytes": 7438661,
+   "sha256": "17364ff7f9c77cbbb687a8c31192d20c291b0d611f6ff17110e9638e9bdefbd7",
+   "built_at": "2027-01-01T09:02:05+00:00",
+   "source": "tl_2026_39_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "40",
+   "path": "TRACT/state=40/tl_2026_40_tract.parquet",
+   "rows": 1205,
+   "bytes": 5598399,
+   "sha256": "718669147c2d09cc903ccee45e52787d98879414172584459dc96140ea98573f",
+   "built_at": "2027-01-01T09:02:05+00:00",
+   "source": "tl_2026_40_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "41",
+   "path": "TRACT/state=41/tl_2026_41_tract.parquet",
+   "rows": 1001,
+   "bytes": 8497007,
+   "sha256": "7856c3fba92dce62575b6603bb6c7bfcdd028239f3c8e6cacfd625e1715b9384",
+   "built_at": "2027-01-01T09:02:05+00:00",
+   "source": "tl_2026_41_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "42",
+   "path": "TRACT/state=42/tl_2026_42_tract.parquet",
+   "rows": 3446,
+   "bytes": 9819141,
+   "sha256": "4161bfa513297789d7d9d64ff5040560f9511a21dd0af934ff92717419c73546",
+   "built_at": "2027-01-01T09:02:06+00:00",
+   "source": "tl_2026_42_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "44",
+   "path": "TRACT/state=44/tl_2026_44_tract.parquet",
+   "rows": 250,
+   "bytes": 620957,
+   "sha256": "19ccef6f7f4c3c3079557c64517310490b0b8ebe33a50eac41b2f15ed3283096",
+   "built_at": "2027-01-01T09:02:05+00:00",
+   "source": "tl_2026_44_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "45",
+   "path": "TRACT/state=45/tl_2026_45_tract.parquet",
+   "rows": 1323,
+   "bytes": 7705374,
+   "sha256": "fedff11f41d7b89a67555bcd109b804634548615b479ab0ebb265e981e9dbb9d",
+   "built_at": "2027-01-01T09:02:06+00:00",
+   "source": "tl_2026_45_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "46",
+   "path": "TRACT/state=46/tl_2026_46_tract.parquet",
+   "rows": 242,
+   "bytes": 2391407,
+   "sha256": "62667063d44553d6faddf963b2037e12da7154f854ebb8af2f26d0016e8927c5",
+   "built_at": "2027-01-01T09:02:06+00:00",
+   "source": "tl_2026_46_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "47",
+   "path": "TRACT/state=47/tl_2026_47_tract.parquet",
+   "rows": 1701,
+   "bytes": 12313628,
+   "sha256": "3f28e094f26dc9455b0fc5ebea45a96514d6dd91ab92e869ab9afd8c480db789",
+   "built_at": "2027-01-01T09:02:07+00:00",
+   "source": "tl_2026_47_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "48",
+   "path": "TRACT/state=48/tl_2026_48_tract.parquet",
+   "rows": 6896,
+   "bytes": 25774866,
+   "sha256": "b1ab14aa0d8d79d898eb41e1f85dca0ab93714e8193e4da61de9426dc30d8dcd",
+   "built_at": "2027-01-01T09:02:07+00:00",
+   "source": "tl_2026_48_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "49",
+   "path": "TRACT/state=49/tl_2026_49_tract.parquet",
+   "rows": 716,
+   "bytes": 4682710,
+   "sha256": "90a2874c0062da2f31d9c6586dfe5fcd40d0e4046196ef10c0912759551bbddf",
+   "built_at": "2027-01-01T09:02:07+00:00",
+   "source": "tl_2026_49_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "50",
+   "path": "TRACT/state=50/tl_2026_50_tract.parquet",
+   "rows": 193,
+   "bytes": 673258,
+   "sha256": "5182048942b40dc86f336f3b60d12b75c09cfe22061a731fb8ad377c6cbb3527",
+   "built_at": "2027-01-01T09:02:06+00:00",
+   "source": "tl_2026_50_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "51",
+   "path": "TRACT/state=51/tl_2026_51_tract.parquet",
+   "rows": 2198,
+   "bytes": 13122194,
+   "sha256": "d7be2b752e16fc92f9e3526028a2e56881c97383f98c11dc324195e00db5f9ba",
+   "built_at": "2027-01-01T09:02:08+00:00",
+   "source": "tl_2026_51_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "53",
+   "path": "TRACT/state=53/tl_2026_53_tract.parquet",
+   "rows": 1784,
+   "bytes": 7732878,
+   "sha256": "e8374c89e10b49dfc39511518b0d2cf83e445c127b727b3ae8722a1cd34b2deb",
+   "built_at": "2027-01-01T09:02:09+00:00",
+   "source": "tl_2026_53_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "54",
+   "path": "TRACT/state=54/tl_2026_54_tract.parquet",
+   "rows": 546,
+   "bytes": 6502308,
+   "sha256": "34fada3071c398116cbbed2e16d8c12163edcd6ef1935c3072b425060d3058fe",
+   "built_at": "2027-01-01T09:02:07+00:00",
+   "source": "tl_2026_54_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "55",
+   "path": "TRACT/state=55/tl_2026_55_tract.parquet",
+   "rows": 1542,
+   "bytes": 6094479,
+   "sha256": "bf195a4d1dc7d89871d270fa133d3d749a7033a1baf906d42f33ca412e499a9e",
+   "built_at": "2027-01-01T09:02:08+00:00",
+   "source": "tl_2026_55_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "56",
+   "path": "TRACT/state=56/tl_2026_56_tract.parquet",
+   "rows": 160,
+   "bytes": 2258494,
+   "sha256": "6d207b3df614fccdf1b732c6c83cafe8ae386cacc7eb5e5ea96044c1191d4613",
+   "built_at": "2027-01-01T09:02:08+00:00",
+   "source": "tl_2026_56_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "60",
+   "path": "TRACT/state=60/tl_2026_60_tract.parquet",
+   "rows": 18,
+   "bytes": 38268,
+   "sha256": "63ecac4e2cd20e2e011e508206cd05bf10eca01593f2d89b4f54ad8db11b330c",
+   "built_at": "2027-01-01T09:02:08+00:00",
+   "source": "tl_2026_60_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "66",
+   "path": "TRACT/state=66/tl_2026_66_tract.parquet",
+   "rows": 57,
+   "bytes": 451561,
+   "sha256": "f096d680190587afb5283dbbf1b348e28b12abc644de430f23ae09fe2a6ad1cf",
+   "built_at": "2027-01-01T09:02:08+00:00",
+   "source": "tl_2026_66_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "69",
+   "path": "TRACT/state=69/tl_2026_69_tract.parquet",
+   "rows": 26,
+   "bytes": 284352,
+   "sha256": "ab67d4fdb3cf5f4c52cc28fd430172bb210a7ce6308bb9127f9fd20c6f427aa1",
+   "built_at": "2027-01-01T09:02:09+00:00",
+   "source": "tl_2026_69_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "72",
+   "path": "TRACT/state=72/tl_2026_72_tract.parquet",
+   "rows": 981,
+   "bytes": 2884147,
+   "sha256": "c993fef3ab2eb347e9bedaab3efb788859158025e93850367a6cdc0b8f337d95",
+   "built_at": "2027-01-01T09:02:09+00:00",
+   "source": "tl_2026_72_tract.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "78",
+   "path": "TRACT/state=78/tl_2026_78_tract.parquet",
+   "rows": 32,
+   "bytes": 303709,
+   "sha256": "3e2c9c4fa1958da5713adb90593a5b03d3ee709d98cb45ef1f9d643a0c37d9a7",
+   "built_at": "2027-01-01T09:02:09+00:00",
+   "source": "tl_2026_78_tract.zip",
+   "modified": "2026-10-06 19:36"
+  }
+ ]
+}

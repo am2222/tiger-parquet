@@ -1,0 +1,140 @@
+{
+ "layer": "ADDRFN",
+ "year": 2026,
+ "title": "Address range names",
+ "description": "Links address ranges to street names. A table without shapes: join ADDR on ARID and FEATNAMES on LINEARID.",
+ "key": [
+  "ARID",
+  "LINEARID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/ADDRFN/",
+ "expected_files": 3227,
+ "columns": [
+  {
+   "name": "ARID",
+   "type": "VARCHAR",
+   "description": "Address range identifier"
+  },
+  {
+   "name": "LINEARID",
+   "type": "VARCHAR",
+   "description": "Linear feature identifier"
+  }
+ ],
+ "example": {
+  "ARID": "40010865893867",
+  "LINEARID": "1102638083049"
+ },
+ "files": [
+  {
+   "area": "10001",
+   "path": "ADDRFN/state=10/county=001/tl_2026_10001_addrfn.parquet",
+   "rows": 18170,
+   "bytes": 111866,
+   "sha256": "194e2d7e17f5f5b151a0265e709e02f6463508172c5819308aa1e4b21c86a65f",
+   "built_at": "2027-01-01T09:01:41+00:00",
+   "source": "tl_2026_10001_addrfn.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10003",
+   "path": "ADDRFN/state=10/county=003/tl_2026_10003_addrfn.parquet",
+   "rows": 42166,
+   "bytes": 236706,
+   "sha256": "fcfdcd5fed32d71c0e089d4a067b4496e51ba80da9229e40b7d4532a9df60335",
+   "built_at": "2027-01-01T09:01:41+00:00",
+   "source": "tl_2026_10003_addrfn.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10005",
+   "path": "ADDRFN/state=10/county=005/tl_2026_10005_addrfn.parquet",
+   "rows": 41148,
+   "bytes": 274825,
+   "sha256": "e0fc98464ecb7a108a9049ad5112eb32ac8d383f6358036b592896833d71e19f",
+   "built_at": "2027-01-01T09:01:41+00:00",
+   "source": "tl_2026_10005_addrfn.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "44001",
+   "path": "ADDRFN/state=44/county=001/tl_2026_44001_addrfn.parquet",
+   "rows": 5527,
+   "bytes": 28722,
+   "sha256": "fd99ad7d5450bfe5ebcf484624fe55b86f7d3070057862b11ee71101ec4bf30f",
+   "built_at": "2027-01-01T09:01:41+00:00",
+   "source": "tl_2026_44001_addrfn.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44003",
+   "path": "ADDRFN/state=44/county=003/tl_2026_44003_addrfn.parquet",
+   "rows": 19031,
+   "bytes": 102757,
+   "sha256": "11ff64a977825e13727b22e83314e7426333935e90f662bd7f07694e75d14d09",
+   "built_at": "2027-01-01T09:01:41+00:00",
+   "source": "tl_2026_44003_addrfn.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44005",
+   "path": "ADDRFN/state=44/county=005/tl_2026_44005_addrfn.parquet",
+   "rows": 10463,
+   "bytes": 63856,
+   "sha256": "c1bf1b09d1b962d1bd2fe88b026467708132d8ae10fc60c80e0cc10a968b93a1",
+   "built_at": "2027-01-01T09:01:41+00:00",
+   "source": "tl_2026_44005_addrfn.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44007",
+   "path": "ADDRFN/state=44/county=007/tl_2026_44007_addrfn.parquet",
+   "rows": 51889,
+   "bytes": 305264,
+   "sha256": "4d1657efb2762f6a9b68b5bc92c8abc5d9a08a994dc7e7374b024c0e454ab3f5",
+   "built_at": "2027-01-01T09:01:42+00:00",
+   "source": "tl_2026_44007_addrfn.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44009",
+   "path": "ADDRFN/state=44/county=009/tl_2026_44009_addrfn.parquet",
+   "rows": 17274,
+   "bytes": 101936,
+   "sha256": "bbb2e7f1ad9ea89a2c9dea5ddbd6567e569c09959345b3e4d979d68b87f77532",
+   "built_at": "2027-01-01T09:01:41+00:00",
+   "source": "tl_2026_44009_addrfn.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78010",
+   "path": "ADDRFN/state=78/county=010/tl_2026_78010_addrfn.parquet",
+   "rows": 1284,
+   "bytes": 6531,
+   "sha256": "17e2c21b936048f887d0da015e984accbf07b097cde7355a9e9d4b0bb4ee3cf4",
+   "built_at": "2027-01-01T09:01:42+00:00",
+   "source": "tl_2026_78010_addrfn.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78020",
+   "path": "ADDRFN/state=78/county=020/tl_2026_78020_addrfn.parquet",
+   "rows": 299,
+   "bytes": 1834,
+   "sha256": "771fd89f361819019f75fd8d3eed8c7666f5fdcbb7799d65130f472c38e96f57",
+   "built_at": "2027-01-01T09:01:42+00:00",
+   "source": "tl_2026_78020_addrfn.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78030",
+   "path": "ADDRFN/state=78/county=030/tl_2026_78030_addrfn.parquet",
+   "rows": 1435,
+   "bytes": 7045,
+   "sha256": "12ebc1fcec558a55710422ea9651a5ec368166e19dac0dc51a8b2f5da659d12c",
+   "built_at": "2027-01-01T09:01:42+00:00",
+   "source": "tl_2026_78030_addrfn.zip",
+   "modified": "2026-10-06 19:31"
+  }
+ ]
+}

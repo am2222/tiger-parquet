@@ -1,0 +1,127 @@
+{
+ "layer": "AITSN",
+ "year": 2026,
+ "title": "Tribal subdivisions",
+ "description": "Subdivisions of American Indian areas.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/AITSN/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "AIANNHCE",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/Native Hawaiian area census code"
+  },
+  {
+   "name": "TRSUBCE",
+   "type": "VARCHAR",
+   "description": "Current American Indian tribal subdivision census code"
+  },
+  {
+   "name": "TRSUBNS",
+   "type": "VARCHAR",
+   "description": "Current American Indian tribal subdivision GNIS code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "American Indian tribal subdivision identifier; a concatenation of Current American Indian/Alaska Native/Native Hawaiian area census code and American Indian tribal subdivision census code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified american Indian tribal subdivision identifier; a concatenation of census survey summary level information with the american Indian tribal subdivision identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current American Indian tribal subdivision name"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for American Indian tribal subdivision"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for American Indian tribal subdivision"
+  },
+  {
+   "name": "CLASSFP",
+   "type": "VARCHAR",
+   "description": "Current Federal Information Processing Series (FIPS) class code"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "AIANNHCE": "0335",
+  "TRSUBCE": "100",
+  "TRSUBNS": "02418904",
+  "GEOID": "0335100",
+  "GEOIDFQ": "2510000US0335100",
+  "NAME": "Deer Creek",
+  "NAMELSAD": "Deer Creek Segment",
+  "LSAD": "T3",
+  "CLASSFP": "D7",
+  "MTFCC": "G2300",
+  "FUNCSTAT": "N",
+  "ALAND": 91039386,
+  "AWATER": 1744201,
+  "INTPTLAT": "+47.8454056",
+  "INTPTLON": "-093.5179324"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "AITSN/tl_2026_us_aitsn.parquet",
+   "rows": 484,
+   "bytes": 5385102,
+   "sha256": "7552c780133dcd67947bd425fac589ae2abef35f7f68bfc87f9c06fa46c2f433",
+   "built_at": "2027-01-01T09:03:07+00:00",
+   "source": "tl_2026_us_aitsn.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

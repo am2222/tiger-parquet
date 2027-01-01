@@ -1,0 +1,287 @@
+{
+ "layer": "ADDRFEAT",
+ "year": 2026,
+ "title": "Address range features",
+ "description": "Street segments with the address ranges on each side.",
+ "key": [
+  "TLID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/ADDRFEAT/",
+ "expected_files": 3227,
+ "columns": [
+  {
+   "name": "TLID",
+   "type": "BIGINT",
+   "description": "Permanent edge ID"
+  },
+  {
+   "name": "TFIDL",
+   "type": "BIGINT",
+   "description": "Permanent face ID on the left of the edge"
+  },
+  {
+   "name": "TFIDR",
+   "type": "BIGINT",
+   "description": "Permanent face ID on the right of the edge"
+  },
+  {
+   "name": "ARIDL",
+   "type": "VARCHAR",
+   "description": "Left side Address range identifier"
+  },
+  {
+   "name": "ARIDR",
+   "type": "VARCHAR",
+   "description": "Right side Address range identifier"
+  },
+  {
+   "name": "LINEARID",
+   "type": "VARCHAR",
+   "description": "Linear feature identifier"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix qualifier, prefix direction, prefix type, base name, suffix type, suffix direction, and suffix qualifier (as available) with a space between each expanded text field"
+  },
+  {
+   "name": "LFROMHN",
+   "type": "VARCHAR",
+   "description": "From house number associated with the address range on the left side of the edge; SIDE=L"
+  },
+  {
+   "name": "LTOHN",
+   "type": "VARCHAR",
+   "description": "To house number associated with the address range on the left side of the edge; SIDE=L"
+  },
+  {
+   "name": "RFROMHN",
+   "type": "VARCHAR",
+   "description": "From house number associated with the address range on the right side of the edge; SIDE=R"
+  },
+  {
+   "name": "RTOHN",
+   "type": "VARCHAR",
+   "description": "To house number associated with the address range on the right side of the edge; SIDE=R"
+  },
+  {
+   "name": "ZIPL",
+   "type": "VARCHAR",
+   "description": "ZIP code associated with the left address range"
+  },
+  {
+   "name": "ZIPR",
+   "type": "VARCHAR",
+   "description": "ZIP code associated with the right address range"
+  },
+  {
+   "name": "EDGE_MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code of related edge record"
+  },
+  {
+   "name": "ROAD_MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code of related linear feature record"
+  },
+  {
+   "name": "PARITYL",
+   "type": "VARCHAR",
+   "description": "Left side Address Range Parity"
+  },
+  {
+   "name": "PARITYR",
+   "type": "VARCHAR",
+   "description": "Right side Address Range Parity"
+  },
+  {
+   "name": "PLUS4L",
+   "type": "VARCHAR",
+   "description": "Left side ZIP + 4 code"
+  },
+  {
+   "name": "PLUS4R",
+   "type": "VARCHAR",
+   "description": "Right side ZIP + 4 code"
+  },
+  {
+   "name": "LFROMTYP",
+   "type": "VARCHAR",
+   "description": "Left side From address range end type"
+  },
+  {
+   "name": "LTOTYP",
+   "type": "VARCHAR",
+   "description": "Left side To address range end type"
+  },
+  {
+   "name": "RFROMTYP",
+   "type": "VARCHAR",
+   "description": "Right side From address range end type"
+  },
+  {
+   "name": "RTOTYP",
+   "type": "VARCHAR",
+   "description": "Right side To address range end type"
+  },
+  {
+   "name": "OFFSETL",
+   "type": "VARCHAR",
+   "description": "Left offset flag"
+  },
+  {
+   "name": "OFFSETR",
+   "type": "VARCHAR",
+   "description": "Right offset flag"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "TLID": 68081187,
+  "TFIDL": 211666885,
+  "TFIDR": 211664366,
+  "ARIDL": null,
+  "ARIDR": "400404719983",
+  "LINEARID": "1106087376532",
+  "FULLNAME": "Burnite Mill Rd",
+  "LFROMHN": null,
+  "LTOHN": null,
+  "RFROMHN": "5900",
+  "RTOHN": "5998",
+  "ZIPL": null,
+  "ZIPR": "19943",
+  "EDGE_MTFCC": "S1200",
+  "ROAD_MTFCC": "S1200",
+  "PARITYL": null,
+  "PARITYR": "E",
+  "PLUS4L": null,
+  "PLUS4R": null,
+  "LFROMTYP": null,
+  "LTOTYP": null,
+  "RFROMTYP": null,
+  "RTOTYP": null,
+  "OFFSETL": "N",
+  "OFFSETR": "N"
+ },
+ "files": [
+  {
+   "area": "10001",
+   "path": "ADDRFEAT/state=10/county=001/tl_2026_10001_addrfeat.parquet",
+   "rows": 11166,
+   "bytes": 1407099,
+   "sha256": "8cd9a62e02d220e351db5ab0dfbf2fdcb4b829feb3db6d31a55596dc68907e4a",
+   "built_at": "2027-01-01T09:01:42+00:00",
+   "source": "tl_2026_10001_addrfeat.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10003",
+   "path": "ADDRFEAT/state=10/county=003/tl_2026_10003_addrfeat.parquet",
+   "rows": 24889,
+   "bytes": 2946431,
+   "sha256": "b91b5f0d47cdf2de4082b30ad619a195f18c5703dda743d1ebdd36b035e581fa",
+   "built_at": "2027-01-01T09:01:42+00:00",
+   "source": "tl_2026_10003_addrfeat.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10005",
+   "path": "ADDRFEAT/state=10/county=005/tl_2026_10005_addrfeat.parquet",
+   "rows": 26496,
+   "bytes": 3165185,
+   "sha256": "71842b9979261f7c9f8e6cd6b5eec4bcd9ea13d99db34030362d093a222346b6",
+   "built_at": "2027-01-01T09:01:42+00:00",
+   "source": "tl_2026_10005_addrfeat.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "44001",
+   "path": "ADDRFEAT/state=44/county=001/tl_2026_44001_addrfeat.parquet",
+   "rows": 3204,
+   "bytes": 285032,
+   "sha256": "687b4b677b5de8c3a21358045fa7dc9a771f574785a930109aada7cf1b8e9686",
+   "built_at": "2027-01-01T09:01:41+00:00",
+   "source": "tl_2026_44001_addrfeat.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44003",
+   "path": "ADDRFEAT/state=44/county=003/tl_2026_44003_addrfeat.parquet",
+   "rows": 11096,
+   "bytes": 1245054,
+   "sha256": "d469753913fc59604a8db97278796d240ee7b111a72c9176e410df86bebf7715",
+   "built_at": "2027-01-01T09:01:42+00:00",
+   "source": "tl_2026_44003_addrfeat.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44005",
+   "path": "ADDRFEAT/state=44/county=005/tl_2026_44005_addrfeat.parquet",
+   "rows": 6354,
+   "bytes": 734576,
+   "sha256": "15452c12b50ef954224a999e8f931a846ab60f875bfdbb6fa19148fd89c8cb06",
+   "built_at": "2027-01-01T09:01:42+00:00",
+   "source": "tl_2026_44005_addrfeat.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44007",
+   "path": "ADDRFEAT/state=44/county=007/tl_2026_44007_addrfeat.parquet",
+   "rows": 30639,
+   "bytes": 2742208,
+   "sha256": "64b6c2762005368438264309e3da1a2a0c506e1d97900ce90294152a5a9c8637",
+   "built_at": "2027-01-01T09:01:43+00:00",
+   "source": "tl_2026_44007_addrfeat.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44009",
+   "path": "ADDRFEAT/state=44/county=009/tl_2026_44009_addrfeat.parquet",
+   "rows": 10575,
+   "bytes": 1268111,
+   "sha256": "8c36965a645e2a74306a38cb731b5056e0b05d5c4b751da27b60264bda02743f",
+   "built_at": "2027-01-01T09:01:43+00:00",
+   "source": "tl_2026_44009_addrfeat.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78010",
+   "path": "ADDRFEAT/state=78/county=010/tl_2026_78010_addrfeat.parquet",
+   "rows": 992,
+   "bytes": 89351,
+   "sha256": "bcfb1d31231614aa7db40900baa46778af1ffeeaebda8bc7773837c2fb331ebe",
+   "built_at": "2027-01-01T09:01:42+00:00",
+   "source": "tl_2026_78010_addrfeat.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78020",
+   "path": "ADDRFEAT/state=78/county=020/tl_2026_78020_addrfeat.parquet",
+   "rows": 231,
+   "bytes": 45652,
+   "sha256": "f140fc42fdc1db7129663a489c183ff37283fc52ec744839d14865bfde330240",
+   "built_at": "2027-01-01T09:01:43+00:00",
+   "source": "tl_2026_78020_addrfeat.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78030",
+   "path": "ADDRFEAT/state=78/county=030/tl_2026_78030_addrfeat.parquet",
+   "rows": 1069,
+   "bytes": 105437,
+   "sha256": "6d585d7f4fd30f5ebe7e12ff506ce7bab4294f2cabf75a22800b366cddb09d18",
+   "built_at": "2027-01-01T09:01:43+00:00",
+   "source": "tl_2026_78030_addrfeat.zip",
+   "modified": "2026-10-06 19:31"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "layer": "COASTLINE",
+ "year": 2026,
+ "title": "Coastline",
+ "description": "The coastline of the United States.",
+ "key": [
+  "NAME",
+  "MTFCC"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/COASTLINE/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current coastline name"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code of the primary feature for the edge"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "NAME": "Arctic",
+  "MTFCC": "L4150"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "COASTLINE/tl_2026_us_coastline.parquet",
+   "rows": 4244,
+   "bytes": 18726949,
+   "sha256": "d0c925e7f43778783b57edb960265ab94c2cdbdd9ae9d9f4e47e7c911442cdc7",
+   "built_at": "2027-01-01T09:01:54+00:00",
+   "source": "tl_2026_us_coastline.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

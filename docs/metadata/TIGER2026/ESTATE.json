@@ -1,0 +1,133 @@
+{
+ "layer": "ESTATE",
+ "year": 2026,
+ "title": "Estates",
+ "description": "Estates in the U.S. Virgin Islands.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/ESTATE/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) codes"
+  },
+  {
+   "name": "COUNTYFP",
+   "type": "VARCHAR",
+   "description": "Current county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "ESTATEFP",
+   "type": "VARCHAR",
+   "description": "Current estate Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "ESTATENS",
+   "type": "VARCHAR",
+   "description": "Current estate civil division GNIS code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Estate identifier; a concatenation of current state FIPS code, county FIPS code and estate FIPS code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified estate identifier; a concatenation of census survey summary level information with the estate identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current estate name"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for estates"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for estates"
+  },
+  {
+   "name": "CLASSFP",
+   "type": "VARCHAR",
+   "description": "Current Federal Information Processing Series (FIPS) class code"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "78",
+  "COUNTYFP": "010",
+  "ESTATEFP": "00620",
+  "ESTATENS": "01994099",
+  "GEOID": "7801000620",
+  "GEOIDFQ": "06V0000US7801000620",
+  "NAME": "Allandale",
+  "NAMELSAD": "Estate Allandale",
+  "LSAD": "52",
+  "CLASSFP": "Z1",
+  "MTFCC": "G4050",
+  "FUNCSTAT": "N",
+  "ALAND": 536656,
+  "AWATER": 0,
+  "INTPTLAT": "+17.7295775",
+  "INTPTLON": "-064.8405211"
+ },
+ "files": [
+  {
+   "area": "78",
+   "path": "ESTATE/state=78/tl_2026_78_estate.parquet",
+   "rows": 416,
+   "bytes": 613061,
+   "sha256": "9731663ce24657dac408c7c89bdfa8823568de5dac40ffd6c045725a205d69cc",
+   "built_at": "2027-01-01T09:01:52+00:00",
+   "source": "tl_2026_78_estate.zip",
+   "modified": "2026-10-06 19:32"
+  }
+ ]
+}

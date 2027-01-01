@@ -6,7 +6,7 @@
 
 TIGER/Line data is a work of the U.S. Government and is in the public domain. Please credit the source:
 
-> Source: U.S. Census Bureau, 2026 TIGER/Line Shapefiles.
+> Source: U.S. Census Bureau, TIGER/Line Shapefiles (2026).
 
 "TIGER/Line" is a registered trademark of the U.S. Census Bureau.
 

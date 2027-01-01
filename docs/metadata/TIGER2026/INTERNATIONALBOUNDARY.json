@@ -1,0 +1,56 @@
+{
+ "layer": "INTERNATIONALBOUNDARY",
+ "year": 2026,
+ "title": "International boundary",
+ "description": "The boundary between the United States and its neighbors.",
+ "key": [
+  "IBTYPE",
+  "MTFCC"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/INTERNATIONALBOUNDARY/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "IBTYPE",
+   "type": "VARCHAR",
+   "description": "International boundary type flag that indicates type of international boundary that the edge represents"
+  },
+  {
+   "name": "IBSTATUS",
+   "type": "VARCHAR",
+   "description": "International boundary status flag that indicates status of international boundary that the edge represents"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code of the primary feature for the international boundary edge"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "IBTYPE": "A",
+  "IBSTATUS": "V",
+  "MTFCC": "P0001"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "INTERNATIONALBOUNDARY/tl_2026_us_internationalboundary.parquet",
+   "rows": 4255,
+   "bytes": 949639,
+   "sha256": "df74bdf04b29b1996a485fa616bb44953a675583930364368aa4d4b4135b0e45",
+   "built_at": "2027-01-01T09:01:54+00:00",
+   "source": "tl_2026_us_internationalboundary.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

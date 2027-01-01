@@ -5,7 +5,10 @@ description = "US Census TIGER/Line as cloud-optimized GeoParquet"
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
-dependencies = ["duckdb==1.5.1"]
+dependencies = [
+    "duckdb==1.5.1",
+    "huggingface-hub>=2.9",
+]
 
 [project.scripts]
 tiger-parquet = "tiger_parquet.cli:main"

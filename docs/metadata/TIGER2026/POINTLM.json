@@ -1,0 +1,617 @@
+{
+ "layer": "POINTLM",
+ "year": 2026,
+ "title": "Point landmarks",
+ "description": "Landmarks recorded as a point.",
+ "key": [
+  "POINTID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/POINTLM/",
+ "expected_files": 56,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "ANSICODE",
+   "type": "VARCHAR",
+   "description": "Current official code for the point landmark for use by federal agencies for data transfer and dissemination, if applicable"
+  },
+  {
+   "name": "POINTID",
+   "type": "VARCHAR",
+   "description": "Point landmark identifier"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix type, base name, and suffix type with a space between each expanded text field"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "01",
+  "ANSICODE": null,
+  "POINTID": "110101126385",
+  "FULLNAME": null,
+  "MTFCC": "C3061"
+ },
+ "files": [
+  {
+   "area": "01",
+   "path": "POINTLM/state=01/tl_2026_01_pointlm.parquet",
+   "rows": 11238,
+   "bytes": 525531,
+   "sha256": "163ba8169e08f7f7deaf1ac409976c69aa4bac9d2c097094b23060551d2c0e37",
+   "built_at": "2027-01-01T09:03:23+00:00",
+   "source": "tl_2026_01_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "02",
+   "path": "POINTLM/state=02/tl_2026_02_pointlm.parquet",
+   "rows": 9270,
+   "bytes": 445357,
+   "sha256": "e1df55dd0d78fcc112808e097ca6f96783faa387bd03ad6a4c135419538a7bea",
+   "built_at": "2027-01-01T09:03:23+00:00",
+   "source": "tl_2026_02_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "04",
+   "path": "POINTLM/state=04/tl_2026_04_pointlm.parquet",
+   "rows": 25037,
+   "bytes": 1128691,
+   "sha256": "d8114b3f954cee583e003f2cd13fadecf3a67ca6d9d7ce6c5fbf12634dd4bf8e",
+   "built_at": "2027-01-01T09:03:24+00:00",
+   "source": "tl_2026_04_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "05",
+   "path": "POINTLM/state=05/tl_2026_05_pointlm.parquet",
+   "rows": 20437,
+   "bytes": 1040816,
+   "sha256": "64fb50024310509289bf9ec0361a53eef94592df43e32afa11b97b37e142dcc0",
+   "built_at": "2027-01-01T09:03:24+00:00",
+   "source": "tl_2026_05_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "06",
+   "path": "POINTLM/state=06/tl_2026_06_pointlm.parquet",
+   "rows": 99764,
+   "bytes": 4671441,
+   "sha256": "3aa0860ac73b833ad9c960f9a5ec25ba53314e619781ea6fccc86889e03c3b84",
+   "built_at": "2027-01-01T09:03:24+00:00",
+   "source": "tl_2026_06_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "08",
+   "path": "POINTLM/state=08/tl_2026_08_pointlm.parquet",
+   "rows": 22202,
+   "bytes": 1086411,
+   "sha256": "640b8f7ebad4a4404201d15f4948772914ace3089dd1ae3549d398496c592585",
+   "built_at": "2027-01-01T09:03:24+00:00",
+   "source": "tl_2026_08_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "09",
+   "path": "POINTLM/state=09/tl_2026_09_pointlm.parquet",
+   "rows": 10491,
+   "bytes": 519324,
+   "sha256": "0f01dfe8e80b9272d0e55d635f5e42aa8e558349b023aeaffaa68bcd734a478d",
+   "built_at": "2027-01-01T09:03:24+00:00",
+   "source": "tl_2026_09_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "10",
+   "path": "POINTLM/state=10/tl_2026_10_pointlm.parquet",
+   "rows": 5208,
+   "bytes": 251413,
+   "sha256": "2b789599706c62754788e07696752e3a75885f0bc84d5558ae54f5f1281c1648",
+   "built_at": "2027-01-01T09:03:24+00:00",
+   "source": "tl_2026_10_pointlm.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "11",
+   "path": "POINTLM/state=11/tl_2026_11_pointlm.parquet",
+   "rows": 501,
+   "bytes": 31053,
+   "sha256": "f8bf2575d6870ede769c4b6e4f2cb6c9459042738daaa9d54ce6f41cf0112250",
+   "built_at": "2027-01-01T09:03:24+00:00",
+   "source": "tl_2026_11_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "12",
+   "path": "POINTLM/state=12/tl_2026_12_pointlm.parquet",
+   "rows": 50495,
+   "bytes": 2427713,
+   "sha256": "236b18be0434b9856135f9c4f7af4534051feb7dd055c356bbd4d5a356edb3e6",
+   "built_at": "2027-01-01T09:03:25+00:00",
+   "source": "tl_2026_12_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "13",
+   "path": "POINTLM/state=13/tl_2026_13_pointlm.parquet",
+   "rows": 50607,
+   "bytes": 2486500,
+   "sha256": "4e0c7edc0797706b0cd05c60f299d048892ea202bd57203ccedabefcb6949dcb",
+   "built_at": "2027-01-01T09:03:25+00:00",
+   "source": "tl_2026_13_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "15",
+   "path": "POINTLM/state=15/tl_2026_15_pointlm.parquet",
+   "rows": 5785,
+   "bytes": 270743,
+   "sha256": "fe8a483e7063c551bf7e8e236f61eb69d229a9bdc68230bd9b405a2e07864dbe",
+   "built_at": "2027-01-01T09:03:25+00:00",
+   "source": "tl_2026_15_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "16",
+   "path": "POINTLM/state=16/tl_2026_16_pointlm.parquet",
+   "rows": 12226,
+   "bytes": 634394,
+   "sha256": "badd4d84db5a2f14db185c17d740a67685715b7378e2deef0afb62d47970bd95",
+   "built_at": "2027-01-01T09:03:25+00:00",
+   "source": "tl_2026_16_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "17",
+   "path": "POINTLM/state=17/tl_2026_17_pointlm.parquet",
+   "rows": 35992,
+   "bytes": 1813473,
+   "sha256": "a176cc5f2e59cc6a3001b22222e05387ab6e565da79d033e3d06de9bd2ff0a7c",
+   "built_at": "2027-01-01T09:03:25+00:00",
+   "source": "tl_2026_17_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "18",
+   "path": "POINTLM/state=18/tl_2026_18_pointlm.parquet",
+   "rows": 25109,
+   "bytes": 1234886,
+   "sha256": "fad20b4467b585c5f6e4e314253089ffe4be5f405681b2f9f0215720aff561f9",
+   "built_at": "2027-01-01T09:03:25+00:00",
+   "source": "tl_2026_18_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "19",
+   "path": "POINTLM/state=19/tl_2026_19_pointlm.parquet",
+   "rows": 15809,
+   "bytes": 821599,
+   "sha256": "b02520e68f020564915eb8c206b8fbf619e013765a476969e31dab619fe11671",
+   "built_at": "2027-01-01T09:03:25+00:00",
+   "source": "tl_2026_19_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "20",
+   "path": "POINTLM/state=20/tl_2026_20_pointlm.parquet",
+   "rows": 13450,
+   "bytes": 661737,
+   "sha256": "744b3228ace505c090420f55f4c6a99a5386b093831291cdeff416d14e286c79",
+   "built_at": "2027-01-01T09:03:26+00:00",
+   "source": "tl_2026_20_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "21",
+   "path": "POINTLM/state=21/tl_2026_21_pointlm.parquet",
+   "rows": 18590,
+   "bytes": 963894,
+   "sha256": "cad562251b15a4b3400958b2bb4a235b42849342f3af0f6e789c9dd72edf77dd",
+   "built_at": "2027-01-01T09:03:26+00:00",
+   "source": "tl_2026_21_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "22",
+   "path": "POINTLM/state=22/tl_2026_22_pointlm.parquet",
+   "rows": 12456,
+   "bytes": 654391,
+   "sha256": "af1c1cc0abec04e00a9f1394060de03eb103bbaf6d928ee994d3a89c2709c1f2",
+   "built_at": "2027-01-01T09:03:26+00:00",
+   "source": "tl_2026_22_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "23",
+   "path": "POINTLM/state=23/tl_2026_23_pointlm.parquet",
+   "rows": 4214,
+   "bytes": 226785,
+   "sha256": "8919ff631e1dcc6dba6573f3368c30325be4ed471b571781b3edc33a63e2de9a",
+   "built_at": "2027-01-01T09:03:26+00:00",
+   "source": "tl_2026_23_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "24",
+   "path": "POINTLM/state=24/tl_2026_24_pointlm.parquet",
+   "rows": 29705,
+   "bytes": 1457079,
+   "sha256": "155cc47c11371d00b305ec4106ecb9112d01fb8380401f528f5e87a5890b0f69",
+   "built_at": "2027-01-01T09:03:27+00:00",
+   "source": "tl_2026_24_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "25",
+   "path": "POINTLM/state=25/tl_2026_25_pointlm.parquet",
+   "rows": 14953,
+   "bytes": 743300,
+   "sha256": "3450a9cc804cbff5a0cb812ccf4c64cac68eb839835be9d9a7177287818f0a93",
+   "built_at": "2027-01-01T09:03:27+00:00",
+   "source": "tl_2026_25_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "26",
+   "path": "POINTLM/state=26/tl_2026_26_pointlm.parquet",
+   "rows": 18774,
+   "bytes": 955985,
+   "sha256": "223ef8e8a13c07c01630ae230d03d075ca4f9c46dc33ab813fc280a71bc0c514",
+   "built_at": "2027-01-01T09:03:27+00:00",
+   "source": "tl_2026_26_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "27",
+   "path": "POINTLM/state=27/tl_2026_27_pointlm.parquet",
+   "rows": 22112,
+   "bytes": 1087863,
+   "sha256": "e00c83f69238eaebc00627048031737bc168e5e37ae6904d58432c9c1931de76",
+   "built_at": "2027-01-01T09:03:27+00:00",
+   "source": "tl_2026_27_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "28",
+   "path": "POINTLM/state=28/tl_2026_28_pointlm.parquet",
+   "rows": 15178,
+   "bytes": 783201,
+   "sha256": "62930a0938bf0af7aa76003b5b1e9976c60eed9a0c9720157ee4e362d71fc9b9",
+   "built_at": "2027-01-01T09:03:28+00:00",
+   "source": "tl_2026_28_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "29",
+   "path": "POINTLM/state=29/tl_2026_29_pointlm.parquet",
+   "rows": 29748,
+   "bytes": 1475926,
+   "sha256": "ddca3d18bb4ff725077f1c1e653698e338fc670b2a7b685541348ebf94422089",
+   "built_at": "2027-01-01T09:03:28+00:00",
+   "source": "tl_2026_29_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "30",
+   "path": "POINTLM/state=30/tl_2026_30_pointlm.parquet",
+   "rows": 8620,
+   "bytes": 474638,
+   "sha256": "77fb66c5881f42ca80e6202e23387af7f1110764e218a285f38a04cda99c4ca4",
+   "built_at": "2027-01-01T09:03:28+00:00",
+   "source": "tl_2026_30_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "31",
+   "path": "POINTLM/state=31/tl_2026_31_pointlm.parquet",
+   "rows": 9453,
+   "bytes": 490711,
+   "sha256": "095eab3b744c18e26df7782efcb075d5a61db8a0299ee857d92b95b11561bb06",
+   "built_at": "2027-01-01T09:03:28+00:00",
+   "source": "tl_2026_31_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "32",
+   "path": "POINTLM/state=32/tl_2026_32_pointlm.parquet",
+   "rows": 13848,
+   "bytes": 685496,
+   "sha256": "1159344cd9f12f4184ca91c255abc0c8562209b58eabfa098e670fc17536f325",
+   "built_at": "2027-01-01T09:03:29+00:00",
+   "source": "tl_2026_32_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "33",
+   "path": "POINTLM/state=33/tl_2026_33_pointlm.parquet",
+   "rows": 6229,
+   "bytes": 329559,
+   "sha256": "6925d6e8ffa29559ef5a07be57a9b87c878454c51ffe874d3882cc49aeecf95a",
+   "built_at": "2027-01-01T09:03:28+00:00",
+   "source": "tl_2026_33_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "34",
+   "path": "POINTLM/state=34/tl_2026_34_pointlm.parquet",
+   "rows": 19934,
+   "bytes": 972783,
+   "sha256": "22fbddb55d1443757a3065166de1189d96d8d8f92ea137f732d401b75b200b1b",
+   "built_at": "2027-01-01T09:03:29+00:00",
+   "source": "tl_2026_34_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "35",
+   "path": "POINTLM/state=35/tl_2026_35_pointlm.parquet",
+   "rows": 13082,
+   "bytes": 687516,
+   "sha256": "298658804a58b9012226b1f2f6cbf22e798af239d3e2be7fbb227051bd090fd5",
+   "built_at": "2027-01-01T09:03:29+00:00",
+   "source": "tl_2026_35_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "36",
+   "path": "POINTLM/state=36/tl_2026_36_pointlm.parquet",
+   "rows": 25675,
+   "bytes": 1325007,
+   "sha256": "b21a07a571de211094acaec18b4190ce83485e5002617cb4c58ad43f60a43426",
+   "built_at": "2027-01-01T09:03:29+00:00",
+   "source": "tl_2026_36_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "37",
+   "path": "POINTLM/state=37/tl_2026_37_pointlm.parquet",
+   "rows": 46083,
+   "bytes": 2269970,
+   "sha256": "91b723c00f8f44cf6ac7f64316b991517416cbbd8249eda2c2229884b5b7d518",
+   "built_at": "2027-01-01T09:03:30+00:00",
+   "source": "tl_2026_37_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "38",
+   "path": "POINTLM/state=38/tl_2026_38_pointlm.parquet",
+   "rows": 2387,
+   "bytes": 127697,
+   "sha256": "3deecbf99aa5497ca62245fc953547d667ed18c8a8e2692dc68ee87e6b4d2e00",
+   "built_at": "2027-01-01T09:03:29+00:00",
+   "source": "tl_2026_38_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "39",
+   "path": "POINTLM/state=39/tl_2026_39_pointlm.parquet",
+   "rows": 37048,
+   "bytes": 1863409,
+   "sha256": "2ebfcb8150254372d4af4914cb1c8544ed879bf56f7966a7c96df15415c32fbd",
+   "built_at": "2027-01-01T09:03:30+00:00",
+   "source": "tl_2026_39_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "40",
+   "path": "POINTLM/state=40/tl_2026_40_pointlm.parquet",
+   "rows": 13486,
+   "bytes": 690017,
+   "sha256": "b8ca4631640e41f00c8018a0c22f74ee7ebfedb326b039e6dca9346843936dc4",
+   "built_at": "2027-01-01T09:03:30+00:00",
+   "source": "tl_2026_40_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "41",
+   "path": "POINTLM/state=41/tl_2026_41_pointlm.parquet",
+   "rows": 19379,
+   "bytes": 981478,
+   "sha256": "6e168566e9516b0f6d20b619f880250d95e6f769d19acf9b49108cb2f2d4f6ff",
+   "built_at": "2027-01-01T09:03:31+00:00",
+   "source": "tl_2026_41_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "42",
+   "path": "POINTLM/state=42/tl_2026_42_pointlm.parquet",
+   "rows": 35303,
+   "bytes": 1804824,
+   "sha256": "542f904ab3e6c76949dd0f235b6f4a6573d8c1c1144503f46c2a0dd5e4131a5c",
+   "built_at": "2027-01-01T09:03:31+00:00",
+   "source": "tl_2026_42_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "44",
+   "path": "POINTLM/state=44/tl_2026_44_pointlm.parquet",
+   "rows": 2379,
+   "bytes": 119649,
+   "sha256": "a5ea4cc0c3b6ebba8e9f246cf994d4e3d6e323b71098e485925fe066e7100b03",
+   "built_at": "2027-01-01T09:03:31+00:00",
+   "source": "tl_2026_44_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "45",
+   "path": "POINTLM/state=45/tl_2026_45_pointlm.parquet",
+   "rows": 22019,
+   "bytes": 1101576,
+   "sha256": "01dbe16b62d623bf2ffdcc9704e9105522bddb7221bc02986bd32dad1c98f53b",
+   "built_at": "2027-01-01T09:03:31+00:00",
+   "source": "tl_2026_45_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "46",
+   "path": "POINTLM/state=46/tl_2026_46_pointlm.parquet",
+   "rows": 2586,
+   "bytes": 133002,
+   "sha256": "2a193e8715d059d8aa8e2f16020ebd98fad397a3bda3e4d316d60fd36ef6edda",
+   "built_at": "2027-01-01T09:03:31+00:00",
+   "source": "tl_2026_46_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "47",
+   "path": "POINTLM/state=47/tl_2026_47_pointlm.parquet",
+   "rows": 38895,
+   "bytes": 1993196,
+   "sha256": "8e2b9a176e03772481c76d82bfdf807d98f98c4b1ea8cb68d31edcc933633242",
+   "built_at": "2027-01-01T09:03:32+00:00",
+   "source": "tl_2026_47_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "48",
+   "path": "POINTLM/state=48/tl_2026_48_pointlm.parquet",
+   "rows": 80481,
+   "bytes": 3839617,
+   "sha256": "5bd34ce2693140f1a5187b2d0939f42367127ef84a269ebf5f951be2d6a258e6",
+   "built_at": "2027-01-01T09:03:33+00:00",
+   "source": "tl_2026_48_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "49",
+   "path": "POINTLM/state=49/tl_2026_49_pointlm.parquet",
+   "rows": 13524,
+   "bytes": 658748,
+   "sha256": "8167f2c1c7ae021a3515c3357ec0bff034a0ae0ac706f70fdaa02647abe8235c",
+   "built_at": "2027-01-01T09:03:32+00:00",
+   "source": "tl_2026_49_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "50",
+   "path": "POINTLM/state=50/tl_2026_50_pointlm.parquet",
+   "rows": 4671,
+   "bytes": 254839,
+   "sha256": "a608d942a6597d5a41cfc8b59585c2e82cba6f7c4b096259c34e6e62d8bd1b46",
+   "built_at": "2027-01-01T09:03:32+00:00",
+   "source": "tl_2026_50_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "51",
+   "path": "POINTLM/state=51/tl_2026_51_pointlm.parquet",
+   "rows": 42622,
+   "bytes": 2121942,
+   "sha256": "e7d35b79632901c6543b340aa30896b67d2602946ea8f29800127500db509218",
+   "built_at": "2027-01-01T09:03:33+00:00",
+   "source": "tl_2026_51_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "53",
+   "path": "POINTLM/state=53/tl_2026_53_pointlm.parquet",
+   "rows": 27567,
+   "bytes": 1373480,
+   "sha256": "97cbf1b59d48be854bfcffe0ca5594e68ede2fd187b4542520007ea30e064984",
+   "built_at": "2027-01-01T09:03:33+00:00",
+   "source": "tl_2026_53_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "54",
+   "path": "POINTLM/state=54/tl_2026_54_pointlm.parquet",
+   "rows": 9952,
+   "bytes": 534411,
+   "sha256": "19a6ee8bfd477d168d5f3a0e193b7d97439527b096de6d823de9ea3b3f6c1c38",
+   "built_at": "2027-01-01T09:03:33+00:00",
+   "source": "tl_2026_54_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "55",
+   "path": "POINTLM/state=55/tl_2026_55_pointlm.parquet",
+   "rows": 19494,
+   "bytes": 989150,
+   "sha256": "560849041ce46fd06002d181e0271401e431807fe1efaba76d367da2865c3168",
+   "built_at": "2027-01-01T09:03:34+00:00",
+   "source": "tl_2026_55_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "56",
+   "path": "POINTLM/state=56/tl_2026_56_pointlm.parquet",
+   "rows": 2583,
+   "bytes": 131598,
+   "sha256": "e0e7dc72f36968b71541b16cb52c3200d0e07757e0ab2ab9eff8be9564f29438",
+   "built_at": "2027-01-01T09:03:34+00:00",
+   "source": "tl_2026_56_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "60",
+   "path": "POINTLM/state=60/tl_2026_60_pointlm.parquet",
+   "rows": 39,
+   "bytes": 7576,
+   "sha256": "e114832249671148113f413ca0b3e9296b8f01538d8d29ef0b12289248c26d6f",
+   "built_at": "2027-01-01T09:03:34+00:00",
+   "source": "tl_2026_60_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "66",
+   "path": "POINTLM/state=66/tl_2026_66_pointlm.parquet",
+   "rows": 578,
+   "bytes": 32870,
+   "sha256": "d8cec1ef8d3dc0149a5c9fefeca7e1cd3f464be84756d8f220f99102571a8f71",
+   "built_at": "2027-01-01T09:03:34+00:00",
+   "source": "tl_2026_66_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "69",
+   "path": "POINTLM/state=69/tl_2026_69_pointlm.parquet",
+   "rows": 78,
+   "bytes": 9374,
+   "sha256": "ef20cbba4038392e1b6779a9848f77fa0c6dc380953dea7c5c4cb1a21fc57efe",
+   "built_at": "2027-01-01T09:03:34+00:00",
+   "source": "tl_2026_69_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "72",
+   "path": "POINTLM/state=72/tl_2026_72_pointlm.parquet",
+   "rows": 1117,
+   "bytes": 57439,
+   "sha256": "849b3d78663ce271ff4eecffa22cacbca9218ad4b322dfa824ef944a38312626",
+   "built_at": "2027-01-01T09:03:34+00:00",
+   "source": "tl_2026_72_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "78",
+   "path": "POINTLM/state=78/tl_2026_78_pointlm.parquet",
+   "rows": 397,
+   "bytes": 26814,
+   "sha256": "57d34d608ea5d199536366882257f16f84dc73718acb98b1388a971554db404f",
+   "built_at": "2027-01-01T09:03:34+00:00",
+   "source": "tl_2026_78_pointlm.zip",
+   "modified": "2026-10-06 19:34"
+  }
+ ]
+}

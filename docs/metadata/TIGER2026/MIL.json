@@ -1,0 +1,79 @@
+{
+ "layer": "MIL",
+ "year": 2026,
+ "title": "Military installations",
+ "description": "Military bases and other installations.",
+ "key": [
+  "AREAID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/MIL/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "AREAID",
+   "type": "VARCHAR",
+   "description": "Area landmark identifier"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix qualifier, prefix direction, prefix type, base name, suffix type, suffix direction, and suffix qualifier (as available) with a space between each expanded text field"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Land area"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Water area"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "AREAID": "2899039483766167",
+  "FULLNAME": "Naval Construction Battalion Center Gulfport",
+  "MTFCC": "G6500",
+  "ALAND": 4503876,
+  "AWATER": 59727,
+  "INTPTLAT": "+30.3794012",
+  "INTPTLON": "-089.1250864"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "MIL/tl_2026_us_mil.parquet",
+   "rows": 706,
+   "bytes": 3373613,
+   "sha256": "ace051f40e2687abaaa5f1c34781055de71a504ba0e92416df9c783526f37e3e",
+   "built_at": "2027-01-01T09:03:24+00:00",
+   "source": "tl_2026_us_mil.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

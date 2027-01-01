@@ -1,0 +1,605 @@
+{
+ "layer": "SLDL",
+ "year": 2026,
+ "title": "State legislative districts, lower chamber",
+ "description": "State house districts. Nebraska and the District of Columbia have none.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/SLDL/",
+ "expected_files": 50,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "SLDLST",
+   "type": "VARCHAR",
+   "description": "Current state legislative district (lower chamber) code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "State legislative district lower chamber identifier; a concatenation of Current state FIPS code and state legislative district lower chamber code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified state legislative district lower chamber identifier; a concatenation of census survey summary level information with the state legislative district lower chamber identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for state legislative district (lower chamber)"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for state legislative district (lower chamber)"
+  },
+  {
+   "name": "LSY",
+   "type": "VARCHAR",
+   "description": "Legislative session year"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "01",
+  "SLDLST": "001",
+  "GEOID": "01001",
+  "GEOIDFQ": "620LA00US01001",
+  "NAMELSAD": "State House District 1",
+  "LSAD": "LL",
+  "LSY": "2026",
+  "MTFCC": "G5220",
+  "FUNCSTAT": "N",
+  "ALAND": 906847467,
+  "AWATER": 49076746,
+  "INTPTLAT": "+34.9443454",
+  "INTPTLON": "-087.8103942"
+ },
+ "files": [
+  {
+   "area": "01",
+   "path": "SLDL/state=01/tl_2026_01_sldl.parquet",
+   "rows": 105,
+   "bytes": 3120626,
+   "sha256": "8a3fb1fb9d02525558f7aecd5b0fcda3b0785b71d69ecc88506b72d4ae28f5eb",
+   "built_at": "2027-01-01T09:02:45+00:00",
+   "source": "tl_2026_01_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "02",
+   "path": "SLDL/state=02/tl_2026_02_sldl.parquet",
+   "rows": 40,
+   "bytes": 1170060,
+   "sha256": "75deb7a9744adf51d1b5e0679749c3e18d42dd50177f301d62e4f75483131640",
+   "built_at": "2027-01-01T09:02:45+00:00",
+   "source": "tl_2026_02_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "04",
+   "path": "SLDL/state=04/tl_2026_04_sldl.parquet",
+   "rows": 30,
+   "bytes": 1222907,
+   "sha256": "37ebfc355caec6c7ff721ca5b8781aa9a9212ce28d213f8d1c25ca5798a49d18",
+   "built_at": "2027-01-01T09:02:45+00:00",
+   "source": "tl_2026_04_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "05",
+   "path": "SLDL/state=05/tl_2026_05_sldl.parquet",
+   "rows": 100,
+   "bytes": 2790322,
+   "sha256": "79fa02ee4e2d4f14f799fba6965dcccedd8e9641b89dfa0a1a0c830d53d777a2",
+   "built_at": "2027-01-01T09:02:45+00:00",
+   "source": "tl_2026_05_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "06",
+   "path": "SLDL/state=06/tl_2026_06_sldl.parquet",
+   "rows": 80,
+   "bytes": 3753084,
+   "sha256": "d71576aaf4ce80fd9e9a17bee1fc7fce2b2f0b8bbfbb597db00d199a138ae843",
+   "built_at": "2027-01-01T09:02:46+00:00",
+   "source": "tl_2026_06_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "08",
+   "path": "SLDL/state=08/tl_2026_08_sldl.parquet",
+   "rows": 65,
+   "bytes": 1315109,
+   "sha256": "11a6f720efe8249413f65bd779e090163c453ea3015642ef6cfd2e62ba9efce8",
+   "built_at": "2027-01-01T09:02:46+00:00",
+   "source": "tl_2026_08_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "09",
+   "path": "SLDL/state=09/tl_2026_09_sldl.parquet",
+   "rows": 152,
+   "bytes": 1008943,
+   "sha256": "0bfd22cb306f0a12fdf2c84087ae042415b5ad4a74b69b8e65573ab97674a48c",
+   "built_at": "2027-01-01T09:02:46+00:00",
+   "source": "tl_2026_09_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "10",
+   "path": "SLDL/state=10/tl_2026_10_sldl.parquet",
+   "rows": 41,
+   "bytes": 396133,
+   "sha256": "e1e3c299ba077e8cbdc3cea61cec0b4dcc9d3e89f79e4c021e7a43e928a4cf5c",
+   "built_at": "2027-01-01T09:02:46+00:00",
+   "source": "tl_2026_10_sldl.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "12",
+   "path": "SLDL/state=12/tl_2026_12_sldl.parquet",
+   "rows": 120,
+   "bytes": 1946455,
+   "sha256": "28da6d9c96707d6e68b4057a077820f9c2e42a2ada1ed174a0e970ea203201db",
+   "built_at": "2027-01-01T09:02:47+00:00",
+   "source": "tl_2026_12_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "13",
+   "path": "SLDL/state=13/tl_2026_13_sldl.parquet",
+   "rows": 180,
+   "bytes": 4694582,
+   "sha256": "ca87557f4c37e6a8a6255178778f11c5bfe20d030cee0693c5f3842e0811615f",
+   "built_at": "2027-01-01T09:02:47+00:00",
+   "source": "tl_2026_13_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "15",
+   "path": "SLDL/state=15/tl_2026_15_sldl.parquet",
+   "rows": 51,
+   "bytes": 524649,
+   "sha256": "b6366c4f69297242e381a1ea30c0676035bb04cabca68887a74dd819f845bbce",
+   "built_at": "2027-01-01T09:02:47+00:00",
+   "source": "tl_2026_15_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "16",
+   "path": "SLDL/state=16/tl_2026_16_sldl.parquet",
+   "rows": 35,
+   "bytes": 1556783,
+   "sha256": "789d7b0fdde9e466579b414364c42a527f7999732245e2b629fcca82fbd3746d",
+   "built_at": "2027-01-01T09:02:47+00:00",
+   "source": "tl_2026_16_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "17",
+   "path": "SLDL/state=17/tl_2026_17_sldl.parquet",
+   "rows": 119,
+   "bytes": 2366892,
+   "sha256": "2f3e008357cc922826e35241ae376236b844305763af1befd99c6c61e0729b23",
+   "built_at": "2027-01-01T09:02:47+00:00",
+   "source": "tl_2026_17_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "18",
+   "path": "SLDL/state=18/tl_2026_18_sldl.parquet",
+   "rows": 100,
+   "bytes": 1366951,
+   "sha256": "bf135918df68e9949a37d6f14ead27ff712d99d5d716a119e6f576a3ea14b7a3",
+   "built_at": "2027-01-01T09:02:47+00:00",
+   "source": "tl_2026_18_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "19",
+   "path": "SLDL/state=19/tl_2026_19_sldl.parquet",
+   "rows": 100,
+   "bytes": 1331755,
+   "sha256": "4cfb477e2bf99d0db8c95ed6ed1d1c3577f27e183e06afc066aa6cc6efc7663e",
+   "built_at": "2027-01-01T09:02:47+00:00",
+   "source": "tl_2026_19_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "20",
+   "path": "SLDL/state=20/tl_2026_20_sldl.parquet",
+   "rows": 125,
+   "bytes": 1275452,
+   "sha256": "d83056416f3d43af065896ce5c5f0c0f07047fbc59c222d8e6a189e1aeb5eb39",
+   "built_at": "2027-01-01T09:02:48+00:00",
+   "source": "tl_2026_20_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "21",
+   "path": "SLDL/state=21/tl_2026_21_sldl.parquet",
+   "rows": 100,
+   "bytes": 2982330,
+   "sha256": "24c42ae8b36cb399c7ed6351d41db6e03981cd6959769e1ffba01f365de27163",
+   "built_at": "2027-01-01T09:02:48+00:00",
+   "source": "tl_2026_21_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "22",
+   "path": "SLDL/state=22/tl_2026_22_sldl.parquet",
+   "rows": 105,
+   "bytes": 2770934,
+   "sha256": "2e4132096ef5268600063821eeaa251808c260c272187b46e5cae9201a91bccf",
+   "built_at": "2027-01-01T09:02:48+00:00",
+   "source": "tl_2026_22_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "23",
+   "path": "SLDL/state=23/tl_2026_23_sldl.parquet",
+   "rows": 151,
+   "bytes": 2139531,
+   "sha256": "71b0ddee4b7e9a2fdc91e7aa2f79e2925ee099fe99f4b23d179cd12edd2ffe25",
+   "built_at": "2027-01-01T09:02:48+00:00",
+   "source": "tl_2026_23_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "24",
+   "path": "SLDL/state=24/tl_2026_24_sldl.parquet",
+   "rows": 71,
+   "bytes": 1780285,
+   "sha256": "5ad87e23b10b69492efa47f695e861bdc1a8f773619d788fa276f3ab17c433fd",
+   "built_at": "2027-01-01T09:02:49+00:00",
+   "source": "tl_2026_24_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "25",
+   "path": "SLDL/state=25/tl_2026_25_sldl.parquet",
+   "rows": 161,
+   "bytes": 1439547,
+   "sha256": "a482dd47fb92a23961ae61a38d585ff09d6c643d1427e7718cd9cec1553dbf39",
+   "built_at": "2027-01-01T09:02:49+00:00",
+   "source": "tl_2026_25_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "26",
+   "path": "SLDL/state=26/tl_2026_26_sldl.parquet",
+   "rows": 110,
+   "bytes": 883640,
+   "sha256": "62b958b2e6c6d3e1a1bbfd1042e29c479299703674f8ce9f17cea4b2f41254a9",
+   "built_at": "2027-01-01T09:02:49+00:00",
+   "source": "tl_2026_26_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "27",
+   "path": "SLDL/state=27/tl_2026_27_sldl.parquet",
+   "rows": 134,
+   "bytes": 1975028,
+   "sha256": "e3e15b1e9b48ee8a7d2a7e4b1770328c5c79ecca23f38aed25f9e1453fa0f14d",
+   "built_at": "2027-01-01T09:02:49+00:00",
+   "source": "tl_2026_27_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "28",
+   "path": "SLDL/state=28/tl_2026_28_sldl.parquet",
+   "rows": 122,
+   "bytes": 3459383,
+   "sha256": "0dbaeaa8b4af165d4c158c489c016a7ac78879a71f7d34905c6627ffc58b4a5c",
+   "built_at": "2027-01-01T09:02:50+00:00",
+   "source": "tl_2026_28_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "29",
+   "path": "SLDL/state=29/tl_2026_29_sldl.parquet",
+   "rows": 163,
+   "bytes": 2610956,
+   "sha256": "b9675edd84104009681bc4c2944e3f329e3579027620f97cf599832d36f3c5f8",
+   "built_at": "2027-01-01T09:02:50+00:00",
+   "source": "tl_2026_29_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "30",
+   "path": "SLDL/state=30/tl_2026_30_sldl.parquet",
+   "rows": 100,
+   "bytes": 2897659,
+   "sha256": "8f40cd7d800a509f2e6691c0cd1bd3c89a7a95b9ec4b25dd646ac3b12359dd73",
+   "built_at": "2027-01-01T09:02:50+00:00",
+   "source": "tl_2026_30_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "32",
+   "path": "SLDL/state=32/tl_2026_32_sldl.parquet",
+   "rows": 42,
+   "bytes": 651461,
+   "sha256": "8089dff58dad49924dfbe995d4df77c6d5ef2a5387472588b217ba157aaa8b04",
+   "built_at": "2027-01-01T09:02:50+00:00",
+   "source": "tl_2026_32_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "33",
+   "path": "SLDL/state=33/tl_2026_33_sldl.parquet",
+   "rows": 165,
+   "bytes": 851234,
+   "sha256": "8a4065cb3d9821f18f5b674031149499fd625dbc48a71c1c6da41560db9ec4f7",
+   "built_at": "2027-01-01T09:02:51+00:00",
+   "source": "tl_2026_33_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "34",
+   "path": "SLDL/state=34/tl_2026_34_sldl.parquet",
+   "rows": 40,
+   "bytes": 1458734,
+   "sha256": "24789ad7907ef43ad5a6718fc61a2375d919c17cd3578814a1ee0a7d7a0f6f50",
+   "built_at": "2027-01-01T09:02:51+00:00",
+   "source": "tl_2026_34_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "35",
+   "path": "SLDL/state=35/tl_2026_35_sldl.parquet",
+   "rows": 70,
+   "bytes": 2316003,
+   "sha256": "47696bc25bd924a6284ba318bbeebe6cc2808d4497a0bcb19bdbac9bf41b43e0",
+   "built_at": "2027-01-01T09:02:51+00:00",
+   "source": "tl_2026_35_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "36",
+   "path": "SLDL/state=36/tl_2026_36_sldl.parquet",
+   "rows": 150,
+   "bytes": 1425109,
+   "sha256": "23a55933796e56ae64c80bd24cc04355af84323552c0b79daadae3e36ec33eac",
+   "built_at": "2027-01-01T09:02:52+00:00",
+   "source": "tl_2026_36_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "37",
+   "path": "SLDL/state=37/tl_2026_37_sldl.parquet",
+   "rows": 120,
+   "bytes": 4284782,
+   "sha256": "8c7608dcaa1fc50e62bcedfb14124f3fb8c924503fbbf38b9289700995371555",
+   "built_at": "2027-01-01T09:02:52+00:00",
+   "source": "tl_2026_37_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "38",
+   "path": "SLDL/state=38/tl_2026_38_sldl.parquet",
+   "rows": 48,
+   "bytes": 948289,
+   "sha256": "a3a06fe5a843944ef5d7e7e69a640a5076cd966fc8a3ef94fece425457584e77",
+   "built_at": "2027-01-01T09:02:52+00:00",
+   "source": "tl_2026_38_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "39",
+   "path": "SLDL/state=39/tl_2026_39_sldl.parquet",
+   "rows": 99,
+   "bytes": 1704856,
+   "sha256": "ae12bdc2258cb5499b2874c01728ee0c3eb207b179aa06bcaa6bf6e5347d226b",
+   "built_at": "2027-01-01T09:02:52+00:00",
+   "source": "tl_2026_39_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "40",
+   "path": "SLDL/state=40/tl_2026_40_sldl.parquet",
+   "rows": 101,
+   "bytes": 1703240,
+   "sha256": "3cf947b751f0fc89586c4cdbb1f1e6a484205298f603f2304733725f83b0f190",
+   "built_at": "2027-01-01T09:02:53+00:00",
+   "source": "tl_2026_40_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "41",
+   "path": "SLDL/state=41/tl_2026_41_sldl.parquet",
+   "rows": 60,
+   "bytes": 1928021,
+   "sha256": "55a8d8100c6ec93e0fd9b10d32e4175a7e875403a6a0d9364b0991ba47e5fa3d",
+   "built_at": "2027-01-01T09:02:53+00:00",
+   "source": "tl_2026_41_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "42",
+   "path": "SLDL/state=42/tl_2026_42_sldl.parquet",
+   "rows": 203,
+   "bytes": 3074308,
+   "sha256": "177bf432f42940bc9e4de562cf86c66733c1f5f91f5146577a5c9d631333c0a6",
+   "built_at": "2027-01-01T09:02:53+00:00",
+   "source": "tl_2026_42_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "44",
+   "path": "SLDL/state=44/tl_2026_44_sldl.parquet",
+   "rows": 75,
+   "bytes": 496584,
+   "sha256": "b7b97e16a4acb286be9ac0cea24bdd22228f1b00e4201e099f48ed55da75846f",
+   "built_at": "2027-01-01T09:02:53+00:00",
+   "source": "tl_2026_44_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "45",
+   "path": "SLDL/state=45/tl_2026_45_sldl.parquet",
+   "rows": 124,
+   "bytes": 3177209,
+   "sha256": "78b2fc6c9d9e1aa81903b7704654c296b8fb7925d08a1475605baaf1e4fc3787",
+   "built_at": "2027-01-01T09:02:54+00:00",
+   "source": "tl_2026_45_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "46",
+   "path": "SLDL/state=46/tl_2026_46_sldl.parquet",
+   "rows": 37,
+   "bytes": 1168637,
+   "sha256": "9a91ea5e3c3339f4afdbcbad55e6bcf4b9e13b425d8668fe8c6621c92bd6ce42",
+   "built_at": "2027-01-01T09:02:53+00:00",
+   "source": "tl_2026_46_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "47",
+   "path": "SLDL/state=47/tl_2026_47_sldl.parquet",
+   "rows": 99,
+   "bytes": 3850581,
+   "sha256": "caab24bd60213c214e260e48a8142a116008868753a5af7959eb737fcd5095b3",
+   "built_at": "2027-01-01T09:02:54+00:00",
+   "source": "tl_2026_47_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "48",
+   "path": "SLDL/state=48/tl_2026_48_sldl.parquet",
+   "rows": 150,
+   "bytes": 5558133,
+   "sha256": "838e5e6a4b1683879c6bf689170903dbb63a0e53e5a1edb20b36e5934e38e672",
+   "built_at": "2027-01-01T09:02:54+00:00",
+   "source": "tl_2026_48_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "49",
+   "path": "SLDL/state=49/tl_2026_49_sldl.parquet",
+   "rows": 75,
+   "bytes": 1460098,
+   "sha256": "db5e852577caf050de82975580807fe0f222518871aec8043542d25775f8d6d0",
+   "built_at": "2027-01-01T09:02:54+00:00",
+   "source": "tl_2026_49_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "50",
+   "path": "SLDL/state=50/tl_2026_50_sldl.parquet",
+   "rows": 109,
+   "bytes": 578957,
+   "sha256": "452f4a7284468fb5503f4de562f9f8fc73c84ecd437a3cf38be692f2f554a8f1",
+   "built_at": "2027-01-01T09:02:54+00:00",
+   "source": "tl_2026_50_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "51",
+   "path": "SLDL/state=51/tl_2026_51_sldl.parquet",
+   "rows": 100,
+   "bytes": 4386280,
+   "sha256": "28831b7bc392cce976a609abbc8b7d79569e28577f4989fcd62e38d15859c535",
+   "built_at": "2027-01-01T09:02:55+00:00",
+   "source": "tl_2026_51_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "53",
+   "path": "SLDL/state=53/tl_2026_53_sldl.parquet",
+   "rows": 49,
+   "bytes": 1637354,
+   "sha256": "b1010068793dc1f8c4ce9862d957a5cc3bb89c43b2c2dcf79cd6a3fd544b7b9c",
+   "built_at": "2027-01-01T09:02:55+00:00",
+   "source": "tl_2026_53_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "54",
+   "path": "SLDL/state=54/tl_2026_54_sldl.parquet",
+   "rows": 100,
+   "bytes": 3120322,
+   "sha256": "ec7d5478f874bcf7394f7b84fdf2ac3480e11748e4f0efa28ab37501b52642aa",
+   "built_at": "2027-01-01T09:02:55+00:00",
+   "source": "tl_2026_54_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "55",
+   "path": "SLDL/state=55/tl_2026_55_sldl.parquet",
+   "rows": 100,
+   "bytes": 3642162,
+   "sha256": "7cd80151c8661f46f977150c12b6dd363dc966998b8a8a301aba7d2986c4c97e",
+   "built_at": "2027-01-01T09:02:55+00:00",
+   "source": "tl_2026_55_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "56",
+   "path": "SLDL/state=56/tl_2026_56_sldl.parquet",
+   "rows": 62,
+   "bytes": 1112344,
+   "sha256": "5abd5222994045405006a0a55e30dd9dc38fa74aaeab732fbb10c0f960266e88",
+   "built_at": "2027-01-01T09:02:55+00:00",
+   "source": "tl_2026_56_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "72",
+   "path": "SLDL/state=72/tl_2026_72_sldl.parquet",
+   "rows": 41,
+   "bytes": 1754766,
+   "sha256": "b92a9acc6be8a1b837b6bd25bf4fc9778566965a7069d58c803a270c6d696cc5",
+   "built_at": "2027-01-01T09:02:55+00:00",
+   "source": "tl_2026_72_sldl.zip",
+   "modified": "2026-10-06 19:34"
+  }
+ ]
+}

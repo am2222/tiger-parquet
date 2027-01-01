@@ -1,0 +1,103 @@
+{
+ "layer": "CSA",
+ "year": 2026,
+ "title": "Combined statistical areas",
+ "description": "Groups of adjacent metropolitan and micropolitan areas.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/CSA/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "CSAFP",
+   "type": "VARCHAR",
+   "description": "Current combined statistical area code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Combined statistical area identifier, combined statistical area code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified combined statistical area identifier; a concatenation of census survey summary level information with the combined statistical area identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current combined statistical area name"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for combined statistical area"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for combined statistical area"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "CSAFP": "101",
+  "GEOID": "101",
+  "GEOIDFQ": "330M700US101",
+  "NAME": "Abilene-Sweetwater, TX",
+  "NAMELSAD": "Abilene-Sweetwater, TX CSA",
+  "LSAD": "M0",
+  "MTFCC": "G3100",
+  "ALAND": 9467724163,
+  "AWATER": 41814456,
+  "INTPTLAT": "+32.4187969",
+  "INTPTLON": "-099.8902073"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "CSA/tl_2026_us_csa.parquet",
+   "rows": 184,
+   "bytes": 14085218,
+   "sha256": "63f393560270a6d4f4f7f22d9c93436ae54d4fec642805a39c55f913adc805d1",
+   "built_at": "2027-01-01T09:02:31+00:00",
+   "source": "tl_2026_us_csa.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "layer": "UAC20",
+ "year": 2026,
+ "title": "Urban areas",
+ "description": "Urban areas of the 2020 Census.",
+ "key": [
+  "GEOID20"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/UAC20/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "UACE20",
+   "type": "VARCHAR",
+   "description": "2020 Census urban area code"
+  },
+  {
+   "name": "GEOID20",
+   "type": "VARCHAR",
+   "description": "Urban area identifier, a concatenation of 2020 Census state Federal Information Processing Series (FIPS) code and urban area code"
+  },
+  {
+   "name": "GEOIDFQ20",
+   "type": "VARCHAR",
+   "description": "Fully Qualified Urban area identifier; a concatenation of census survey summary level information with the 2020 urban area identifier. The GEOID20 attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME20",
+   "type": "VARCHAR",
+   "description": "2020 Census urban area name"
+  },
+  {
+   "name": "NAMELSAD20",
+   "type": "VARCHAR",
+   "description": "2020 Census name and the translated legal/statistical area description for urban area"
+  },
+  {
+   "name": "LSAD20",
+   "type": "VARCHAR",
+   "description": "2020 Census legal/statistical area description code for urban area"
+  },
+  {
+   "name": "MTFCC20",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT20",
+   "type": "VARCHAR",
+   "description": "2020 Census functional status"
+  },
+  {
+   "name": "ALAND20",
+   "type": "BIGINT",
+   "description": "2020 Census land area (square meters)"
+  },
+  {
+   "name": "AWATER20",
+   "type": "BIGINT",
+   "description": "2020 Census water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT20",
+   "type": "VARCHAR",
+   "description": "2020 latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON20",
+   "type": "VARCHAR",
+   "description": "2020 Census longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "UACE20": "00037",
+  "GEOID20": "00037",
+  "GEOIDFQ20": "400C200US00037",
+  "NAME20": "Abbeville, LA",
+  "NAMELSAD20": "Abbeville, LA Urban Area",
+  "LSAD20": "67",
+  "MTFCC20": "G3500",
+  "FUNCSTAT20": "S",
+  "ALAND20": 28667901,
+  "AWATER20": 508382,
+  "INTPTLAT20": "+29.9696525",
+  "INTPTLON20": "-092.0957205"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "UAC20/tl_2026_us_uac20.parquet",
+   "rows": 2644,
+   "bytes": 81277335,
+   "sha256": "a9bf4024ecfaea5ded0216c288ccc4c87f8f247e8dd1d3b8f65325cc42933f26",
+   "built_at": "2027-01-01T09:02:20+00:00",
+   "source": "tl_2026_us_uac20.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

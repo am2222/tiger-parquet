@@ -1,0 +1,307 @@
+{
+ "layer": "SCSD",
+ "year": 2026,
+ "title": "Secondary school districts",
+ "description": "School districts for higher grades.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/SCSD/",
+ "expected_files": 19,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "SCSDLEA",
+   "type": "VARCHAR",
+   "description": "Current secondary school district local education agency code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "School district identifier; a concatenation of the current state Federal Information Processing Series (FIPS) code and secondary school district local education agency code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified secondary school district identifier; a concatenation of census survey summary level information with the secondary school district identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current secondary school district name"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for secondary school district"
+  },
+  {
+   "name": "LOGRADE",
+   "type": "VARCHAR",
+   "description": "Current lowest grade covered by school district"
+  },
+  {
+   "name": "HIGRADE",
+   "type": "VARCHAR",
+   "description": "Current highest grade covered by school district"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "SDTYP",
+   "type": "VARCHAR",
+   "description": "Current school district type"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "04",
+  "SCSDLEA": "00082",
+  "GEOID": "0400082",
+  "GEOIDFQ": "9600000US0400082",
+  "NAME": "Colorado River Union High School District",
+  "LSAD": "00",
+  "LOGRADE": "09",
+  "HIGRADE": "12",
+  "MTFCC": "G5410",
+  "SDTYP": null,
+  "FUNCSTAT": "E",
+  "ALAND": 2711182208,
+  "AWATER": 74627638,
+  "INTPTLAT": "+35.1052137",
+  "INTPTLON": "-114.4678343"
+ },
+ "files": [
+  {
+   "area": "04",
+   "path": "SCSD/state=04/tl_2026_04_scsd.parquet",
+   "rows": 15,
+   "bytes": 200753,
+   "sha256": "bdf9dc4a1f542029f855ef8b7a87646a1df3c9a9b1445af211057af22f6a9022",
+   "built_at": "2027-01-01T09:03:01+00:00",
+   "source": "tl_2026_04_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "06",
+   "path": "SCSD/state=06/tl_2026_06_scsd.parquet",
+   "rows": 112,
+   "bytes": 1957706,
+   "sha256": "6e7a3a671338f3c6304b0a9794887eff2e2d63ee2d345beab44b4979d7003e10",
+   "built_at": "2027-01-01T09:03:02+00:00",
+   "source": "tl_2026_06_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "09",
+   "path": "SCSD/state=09/tl_2026_09_scsd.parquet",
+   "rows": 8,
+   "bytes": 89148,
+   "sha256": "1a16fbcbc865de57a1daaf6313646778c29b6613640abe132d99c241864105ac",
+   "built_at": "2027-01-01T09:03:01+00:00",
+   "source": "tl_2026_09_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "13",
+   "path": "SCSD/state=13/tl_2026_13_scsd.parquet",
+   "rows": 2,
+   "bytes": 40406,
+   "sha256": "d3d1944911a0dc89bf3d2cd06364b2052b61392a0e84ddb76b76891f8bf579d2",
+   "built_at": "2027-01-01T09:03:01+00:00",
+   "source": "tl_2026_13_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "17",
+   "path": "SCSD/state=17/tl_2026_17_scsd.parquet",
+   "rows": 105,
+   "bytes": 1010651,
+   "sha256": "63bd8af82de3a9cc1bd18d2ca0d1452905473c41a92340243691f2e2a5b5dc89",
+   "built_at": "2027-01-01T09:03:02+00:00",
+   "source": "tl_2026_17_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "21",
+   "path": "SCSD/state=21/tl_2026_21_scsd.parquet",
+   "rows": 4,
+   "bytes": 34478,
+   "sha256": "05aa75cd8e1a0b1b0f16e02296a5602a032de9d2352246bf14f29c016e068a00",
+   "built_at": "2027-01-01T09:03:02+00:00",
+   "source": "tl_2026_21_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "23",
+   "path": "SCSD/state=23/tl_2026_23_scsd.parquet",
+   "rows": 3,
+   "bytes": 40957,
+   "sha256": "74fddd98320f0e5c5c8a4977e53cfc0c1d4d7095963657e0b153984c415acf84",
+   "built_at": "2027-01-01T09:03:02+00:00",
+   "source": "tl_2026_23_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "25",
+   "path": "SCSD/state=25/tl_2026_25_scsd.parquet",
+   "rows": 30,
+   "bytes": 288820,
+   "sha256": "906b4b35c57622730b910083d505475bd47589c39197469284bb2fbfb3c2c93b",
+   "built_at": "2027-01-01T09:03:02+00:00",
+   "source": "tl_2026_25_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "27",
+   "path": "SCSD/state=27/tl_2026_27_scsd.parquet",
+   "rows": 1,
+   "bytes": 7439,
+   "sha256": "c921eeac80b9b7eeb27acbaf70129ace505b673c2e3f4355e738a9b1570f5215",
+   "built_at": "2027-01-01T09:03:02+00:00",
+   "source": "tl_2026_27_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "30",
+   "path": "SCSD/state=30/tl_2026_30_scsd.parquet",
+   "rows": 97,
+   "bytes": 1851717,
+   "sha256": "375bdc7303887227014a7419cffe88b94a7ede4414ee77397677758ecea6de22",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_30_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "33",
+   "path": "SCSD/state=33/tl_2026_33_scsd.parquet",
+   "rows": 8,
+   "bytes": 79164,
+   "sha256": "2fb9dd9ab31d826859de005b66cd1cd1b86814626939d16f333226514726df6f",
+   "built_at": "2027-01-01T09:03:02+00:00",
+   "source": "tl_2026_33_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "34",
+   "path": "SCSD/state=34/tl_2026_34_scsd.parquet",
+   "rows": 45,
+   "bytes": 1141668,
+   "sha256": "710309f26d8cac881d85637d195a0a1a49de5d14be63b06a28fadee05d7aba0d",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_34_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "36",
+   "path": "SCSD/state=36/tl_2026_36_scsd.parquet",
+   "rows": 3,
+   "bytes": 24991,
+   "sha256": "7d62f6afdbbd00a85482275fb97cc54f8c0a0ff9d9a0f91fdeb5f769d259541a",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_36_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "41",
+   "path": "SCSD/state=41/tl_2026_41_scsd.parquet",
+   "rows": 1,
+   "bytes": 51627,
+   "sha256": "a8847fcbd3e7a410073e9e24a95c2c2c1819c0d72dc6ac4a6209539baa474dc8",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_41_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "44",
+   "path": "SCSD/state=44/tl_2026_44_scsd.parquet",
+   "rows": 1,
+   "bytes": 12542,
+   "sha256": "694e47279eafdaf429ab336aa199bebba01e71cde98334c3f27d9790f0b3dfd7",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_44_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "47",
+   "path": "SCSD/state=47/tl_2026_47_scsd.parquet",
+   "rows": 15,
+   "bytes": 339084,
+   "sha256": "b66bc027925d9462f49476a595cb9ff71135c62b63b99ff7fcc87279f8a6c39e",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_47_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "48",
+   "path": "SCSD/state=48/tl_2026_48_scsd.parquet",
+   "rows": 1,
+   "bytes": 12953,
+   "sha256": "315fed441a3fa01dd1970ca93d350b591f870df094115b1ef8dc90fbaf5ce7b2",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_48_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "50",
+   "path": "SCSD/state=50/tl_2026_50_scsd.parquet",
+   "rows": 11,
+   "bytes": 79495,
+   "sha256": "670c83821c3a4b66df9188a25a19fb73a65e0077a86cd0ef1208b7f2b3cf0cbf",
+   "built_at": "2027-01-01T09:03:04+00:00",
+   "source": "tl_2026_50_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "55",
+   "path": "SCSD/state=55/tl_2026_55_scsd.parquet",
+   "rows": 10,
+   "bytes": 144646,
+   "sha256": "476ea5242f050648be7946221b22632200c6520a808819c2e4afa5b914d779e9",
+   "built_at": "2027-01-01T09:03:04+00:00",
+   "source": "tl_2026_55_scsd.zip",
+   "modified": "2026-10-06 19:34"
+  }
+ ]
+}

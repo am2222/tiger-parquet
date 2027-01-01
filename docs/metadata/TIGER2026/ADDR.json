@@ -1,0 +1,187 @@
+{
+ "layer": "ADDR",
+ "year": 2026,
+ "title": "Address ranges",
+ "description": "Address ranges of each edge. A table without shapes: join EDGES on TLID.",
+ "key": [
+  "ARID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/ADDR/",
+ "expected_files": 3227,
+ "columns": [
+  {
+   "name": "TLID",
+   "type": "BIGINT",
+   "description": "Permanent edge ID"
+  },
+  {
+   "name": "FROMHN",
+   "type": "VARCHAR",
+   "description": "From house number"
+  },
+  {
+   "name": "TOHN",
+   "type": "VARCHAR",
+   "description": "To house number"
+  },
+  {
+   "name": "SIDE",
+   "type": "VARCHAR",
+   "description": "Side indicator flag"
+  },
+  {
+   "name": "ZIP",
+   "type": "VARCHAR",
+   "description": "5-digit ZIP code"
+  },
+  {
+   "name": "PLUS4",
+   "type": "VARCHAR",
+   "description": "ZIP + 4 code"
+  },
+  {
+   "name": "FROMTYP",
+   "type": "VARCHAR",
+   "description": "From address range end type"
+  },
+  {
+   "name": "TOTYP",
+   "type": "VARCHAR",
+   "description": "To address range end type"
+  },
+  {
+   "name": "ARID",
+   "type": "VARCHAR",
+   "description": "Address range identifier"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  }
+ ],
+ "example": {
+  "TLID": 647356598,
+  "FROMHN": "2",
+  "TOHN": "8",
+  "SIDE": "R",
+  "ZIP": "19977",
+  "PLUS4": null,
+  "FROMTYP": null,
+  "TOTYP": null,
+  "ARID": "40010865893867",
+  "MTFCC": "D1000"
+ },
+ "files": [
+  {
+   "area": "10001",
+   "path": "ADDR/state=10/county=001/tl_2026_10001_addr.parquet",
+   "rows": 17744,
+   "bytes": 184932,
+   "sha256": "3e80e636a2ee96d6b589067b49f236e3eb95ca70d33f40835f511d1206a4b6bc",
+   "built_at": "2027-01-01T09:01:38+00:00",
+   "source": "tl_2026_10001_addr.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10003",
+   "path": "ADDR/state=10/county=003/tl_2026_10003_addr.parquet",
+   "rows": 41595,
+   "bytes": 373014,
+   "sha256": "2b415a9428fe3b74132433a01938255c8e13b648b5e265659d1a1c9c6e55cfff",
+   "built_at": "2027-01-01T09:01:39+00:00",
+   "source": "tl_2026_10003_addr.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10005",
+   "path": "ADDR/state=10/county=005/tl_2026_10005_addr.parquet",
+   "rows": 39312,
+   "bytes": 474749,
+   "sha256": "e72d4c31434a34be83a9625766bfa5faa19eb74bfabf94737f015417705e5a75",
+   "built_at": "2027-01-01T09:01:39+00:00",
+   "source": "tl_2026_10005_addr.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "44001",
+   "path": "ADDR/state=44/county=001/tl_2026_44001_addr.parquet",
+   "rows": 5517,
+   "bytes": 48973,
+   "sha256": "851d4d7639e438f049f8e5adf0e7811476b9de38fbdb5d411d889c6f19f54eea",
+   "built_at": "2027-01-01T09:01:38+00:00",
+   "source": "tl_2026_44001_addr.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44003",
+   "path": "ADDR/state=44/county=003/tl_2026_44003_addr.parquet",
+   "rows": 18974,
+   "bytes": 176333,
+   "sha256": "b2ff513b1da75cfbcd47e2836f73572c5fc43ede49fb3203d8f8a05798a9adff",
+   "built_at": "2027-01-01T09:01:39+00:00",
+   "source": "tl_2026_44003_addr.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44005",
+   "path": "ADDR/state=44/county=005/tl_2026_44005_addr.parquet",
+   "rows": 10456,
+   "bytes": 102650,
+   "sha256": "0be2204a766ae4ce5cd919f97d413ce722b014780f6ed1a6de15984d0e4d450c",
+   "built_at": "2027-01-01T09:01:39+00:00",
+   "source": "tl_2026_44005_addr.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44007",
+   "path": "ADDR/state=44/county=007/tl_2026_44007_addr.parquet",
+   "rows": 51791,
+   "bytes": 463673,
+   "sha256": "be98e3a748934041d2ca3081a55fd1190b49107d821df7bd1ea142363c497d3f",
+   "built_at": "2027-01-01T09:01:40+00:00",
+   "source": "tl_2026_44007_addr.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44009",
+   "path": "ADDR/state=44/county=009/tl_2026_44009_addr.parquet",
+   "rows": 17259,
+   "bytes": 168987,
+   "sha256": "3930288717c517b4ddcc13f576d9e57750fcee0aab98dce898b73271f79a7c98",
+   "built_at": "2027-01-01T09:01:39+00:00",
+   "source": "tl_2026_44009_addr.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78010",
+   "path": "ADDR/state=78/county=010/tl_2026_78010_addr.parquet",
+   "rows": 1253,
+   "bytes": 14057,
+   "sha256": "db0343463b12c58387703ba529d491c75074cd117fbfc021bc1161278b6b8c14",
+   "built_at": "2027-01-01T09:01:40+00:00",
+   "source": "tl_2026_78010_addr.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78020",
+   "path": "ADDR/state=78/county=020/tl_2026_78020_addr.parquet",
+   "rows": 298,
+   "bytes": 5018,
+   "sha256": "91212b7b9221d6419f63c315c46851c0d531e9075e24697feabcb88902ac45cb",
+   "built_at": "2027-01-01T09:01:40+00:00",
+   "source": "tl_2026_78020_addr.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78030",
+   "path": "ADDR/state=78/county=030/tl_2026_78030_addr.parquet",
+   "rows": 1279,
+   "bytes": 15630,
+   "sha256": "0fbc10d45e2932d5b09dae524afcb22903fd6ae8ce358859f2898cb48835b4a2",
+   "built_at": "2027-01-01T09:01:40+00:00",
+   "source": "tl_2026_78030_addr.zip",
+   "modified": "2026-10-06 19:31"
+  }
+ ]
+}

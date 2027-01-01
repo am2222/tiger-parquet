@@ -1,0 +1,139 @@
+{
+ "layer": "SUBBARRIO",
+ "year": 2026,
+ "title": "Subbarrios",
+ "description": "Subdivisions of barrios in Puerto Rico.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/SUBBARRIO/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "COUNTYFP",
+   "type": "VARCHAR",
+   "description": "Current county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "COUSUBFP",
+   "type": "VARCHAR",
+   "description": "Current county subdivision Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "SUBMCDFP",
+   "type": "VARCHAR",
+   "description": "Current subminor civil division Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "SUBMCDNS",
+   "type": "VARCHAR",
+   "description": "Current subminor civil division GNIS code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "SubMinor civil division identifier; a concatenation of Current state FIPS code, county FIPS code, county subdivision FIPS code, and subminor civil division FIPS code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified SubMinor civil division identifier; a concatenation of census survey summary level information with the SubMinor civil division identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current subbarrio name"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for subbarrio"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for subbarrio"
+  },
+  {
+   "name": "CLASSFP",
+   "type": "VARCHAR",
+   "description": "Current Federal Information Processing Series (FIPS) class code"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "72",
+  "COUNTYFP": "003",
+  "COUSUBFP": "00659",
+  "SUBMCDFP": "10962",
+  "SUBMCDNS": "02415218",
+  "GEOID": "720030065910962",
+  "GEOIDFQ": "0670000US720030065910962",
+  "NAME": "California",
+  "NAMELSAD": "California subbarrio",
+  "LSAD": "51",
+  "CLASSFP": "Z6",
+  "MTFCC": "G4060",
+  "FUNCSTAT": "N",
+  "ALAND": 123878,
+  "AWATER": 0,
+  "INTPTLAT": "+18.3806993",
+  "INTPTLON": "-067.1902951"
+ },
+ "files": [
+  {
+   "area": "72",
+   "path": "SUBBARRIO/state=72/tl_2026_72_subbarrio.parquet",
+   "rows": 143,
+   "bytes": 129225,
+   "sha256": "ff38bda7c74229eeb0769264350a230d16ce3d78c141f38dc76da97bc79ed055",
+   "built_at": "2027-01-01T09:01:51+00:00",
+   "source": "tl_2026_72_subbarrio.zip",
+   "modified": "2026-10-06 19:34"
+  }
+ ]
+}

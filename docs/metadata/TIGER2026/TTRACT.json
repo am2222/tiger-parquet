@@ -1,0 +1,103 @@
+{
+ "layer": "TTRACT",
+ "year": 2026,
+ "title": "Tribal census tracts",
+ "description": "Census tracts defined within American Indian areas.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/TTRACT/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "AIANNHCE",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/ Native Hawaiian area census code. Legal federally recognized American Indian area code."
+  },
+  {
+   "name": "TTRACTCE",
+   "type": "VARCHAR",
+   "description": "Current tribal census tract code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Tribal census tract identifier; a concatenation of American Indian Area/Alaska Native/Native Hawaiian area census code and tribal census tract code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified tribal census tract identifier; a concatenation of census survey summary level information with the tribal census tract identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current tribal census tract name, consisting of the first four characters of the tribal census tract code"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for the tribal census tract"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "AIANNHCE": "0010",
+  "TTRACTCE": "T00100",
+  "GEOID": "0010T00100",
+  "GEOIDFQ": "2560000US0010T00100",
+  "NAME": "T001",
+  "NAMELSAD": "Tribal Census Tract T001",
+  "MTFCC": "G2400",
+  "ALAND": 1560890504,
+  "AWATER": 426646,
+  "INTPTLAT": "+34.8310685",
+  "INTPTLON": "-107.6651491"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "TTRACT/tl_2026_us_ttract.parquet",
+   "rows": 494,
+   "bytes": 7689793,
+   "sha256": "839a3d31e89977853ae2dede1c61adf39a20c8bfcb4dba500db0220c24ee5a4a",
+   "built_at": "2027-01-01T09:03:08+00:00",
+   "source": "tl_2026_us_ttract.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

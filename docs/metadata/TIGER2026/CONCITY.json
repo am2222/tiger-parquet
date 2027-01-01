@@ -1,0 +1,187 @@
+{
+ "layer": "CONCITY",
+ "year": 2026,
+ "title": "Consolidated cities",
+ "description": "Cities whose government is merged with a county's.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/CONCITY/",
+ "expected_files": 7,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "CONCTYFP",
+   "type": "VARCHAR",
+   "description": "Current consolidated city Federal Information Processing Series (FIPS) code. Refer to the domain values codes that appear in NAMELSAD."
+  },
+  {
+   "name": "CONCTYNS",
+   "type": "VARCHAR",
+   "description": "Current consolidated city GNIS code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Consolidated city identifier; a concatenation of Current state FIPS code and consolidated city FIPS code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified consolidated city identifier; a concatenation of census survey summary level information with the consolidated city identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current consolidated city name"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for consolidated city"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for consolidated city"
+  },
+  {
+   "name": "CLASSFP",
+   "type": "VARCHAR",
+   "description": "Current Federal Information Processing Series (FIPS) class code"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "09",
+  "CONCTYFP": "47500",
+  "CONCTYNS": "02378334",
+  "GEOID": "0947500",
+  "GEOIDFQ": "1700000US0947500",
+  "NAME": "Milford",
+  "NAMELSAD": "Milford city",
+  "LSAD": "25",
+  "CLASSFP": "C3",
+  "MTFCC": "G4120",
+  "FUNCSTAT": "A",
+  "ALAND": 57444042,
+  "AWATER": 10216677,
+  "INTPTLAT": "+41.2252413",
+  "INTPTLON": "-073.0606117"
+ },
+ "files": [
+  {
+   "area": "09",
+   "path": "CONCITY/state=09/tl_2026_09_concity.parquet",
+   "rows": 1,
+   "bytes": 16940,
+   "sha256": "81b6f88e609d685180bcf44c769401fce1d4e0e3f952536bc716dceda79eda1e",
+   "built_at": "2027-01-01T09:02:33+00:00",
+   "source": "tl_2026_09_concity.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "13",
+   "path": "CONCITY/state=13/tl_2026_13_concity.parquet",
+   "rows": 2,
+   "bytes": 78972,
+   "sha256": "f44de624ebe198fae3b6421e3282ec83f4d4630ec6490992bae9436690cb4723",
+   "built_at": "2027-01-01T09:02:33+00:00",
+   "source": "tl_2026_13_concity.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "18",
+   "path": "CONCITY/state=18/tl_2026_18_concity.parquet",
+   "rows": 1,
+   "bytes": 41697,
+   "sha256": "a6e24583a563136c232195ed841be4cfcf6d672188ed995c2436d8502e96af6a",
+   "built_at": "2027-01-01T09:02:33+00:00",
+   "source": "tl_2026_18_concity.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "20",
+   "path": "CONCITY/state=20/tl_2026_20_concity.parquet",
+   "rows": 1,
+   "bytes": 15481,
+   "sha256": "3c055790ab747e61b0af140db844cd675a5a4860a181a7c044041520ecb4ce55",
+   "built_at": "2027-01-01T09:02:33+00:00",
+   "source": "tl_2026_20_concity.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "21",
+   "path": "CONCITY/state=21/tl_2026_21_concity.parquet",
+   "rows": 1,
+   "bytes": 33749,
+   "sha256": "a5b2b44d3fb4645755ecbef959753b969da6e169362edba3deab86ebd1243c7e",
+   "built_at": "2027-01-01T09:02:33+00:00",
+   "source": "tl_2026_21_concity.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "30",
+   "path": "CONCITY/state=30/tl_2026_30_concity.parquet",
+   "rows": 1,
+   "bytes": 89378,
+   "sha256": "531d96632cb3977dc47369879f3162b621254efcccb5b4033b1b5d1854c99cdf",
+   "built_at": "2027-01-01T09:02:33+00:00",
+   "source": "tl_2026_30_concity.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "47",
+   "path": "CONCITY/state=47/tl_2026_47_concity.parquet",
+   "rows": 1,
+   "bytes": 63311,
+   "sha256": "9c9b0d9d4f833ffc03a03c08e2f012ecea616e78fa9af4e090ecf9614d5b04b7",
+   "built_at": "2027-01-01T09:02:33+00:00",
+   "source": "tl_2026_47_concity.zip",
+   "modified": "2026-10-06 19:31"
+  }
+ ]
+}

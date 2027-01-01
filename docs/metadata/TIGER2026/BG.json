@@ -1,0 +1,665 @@
+{
+ "layer": "BG",
+ "year": 2026,
+ "title": "Block groups",
+ "description": "Statistical divisions of census tracts, made of census blocks.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/BG/",
+ "expected_files": 56,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "COUNTYFP",
+   "type": "VARCHAR",
+   "description": "Current county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "TRACTCE",
+   "type": "VARCHAR",
+   "description": "Current census tract code"
+  },
+  {
+   "name": "BLKGRPCE",
+   "type": "VARCHAR",
+   "description": "Current block group number. A block group number of 0 represents a water block group."
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Census block group identifier; a concatenation of the current state Federal Information Processing Series (FIPS) code, county FIPS code, census tract code, and block group number"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified census block group identifier; a concatenation of census survey summary level information with the census block group identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current translated legal/statistical area description and the block group number"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "01",
+  "COUNTYFP": "001",
+  "TRACTCE": "020100",
+  "BLKGRPCE": "1",
+  "GEOID": "010010201001",
+  "GEOIDFQ": "1500000US010010201001",
+  "NAMELSAD": "Block Group 1",
+  "MTFCC": "G5030",
+  "FUNCSTAT": "S",
+  "ALAND": 4264298,
+  "AWATER": 28435,
+  "INTPTLAT": "+32.4658320",
+  "INTPTLON": "-086.4896607"
+ },
+ "files": [
+  {
+   "area": "01",
+   "path": "BG/state=01/tl_2026_01_bg.parquet",
+   "rows": 3925,
+   "bytes": 13987764,
+   "sha256": "60d2ce973d3b534958627fa6591ed42f3b69c3db286310b45b59dbd60539d577",
+   "built_at": "2027-01-01T09:01:59+00:00",
+   "source": "tl_2026_01_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "02",
+   "path": "BG/state=02/tl_2026_02_bg.parquet",
+   "rows": 504,
+   "bytes": 5638602,
+   "sha256": "c59e00dc5db1d98f3ea3a52f6e82e0f72bd1ce3406f3d4ef7ede1d94a6370dff",
+   "built_at": "2027-01-01T09:01:58+00:00",
+   "source": "tl_2026_02_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "04",
+   "path": "BG/state=04/tl_2026_04_bg.parquet",
+   "rows": 4773,
+   "bytes": 10437475,
+   "sha256": "c3ddd8279471130ccb9460dc8be9076e868a3247f8365df456f878e3aa202ac8",
+   "built_at": "2027-01-01T09:01:58+00:00",
+   "source": "tl_2026_04_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "05",
+   "path": "BG/state=05/tl_2026_05_bg.parquet",
+   "rows": 2294,
+   "bytes": 13259557,
+   "sha256": "f403f96c788d10dfe83fe0acd064fb9225fabc113b9f2bae4282828611ab0911",
+   "built_at": "2027-01-01T09:01:58+00:00",
+   "source": "tl_2026_05_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "06",
+   "path": "BG/state=06/tl_2026_06_bg.parquet",
+   "rows": 25607,
+   "bytes": 40258027,
+   "sha256": "b0c7ab778252e8bdcb6513715dbe497f21ff3c5d99d76b0a2334c633306b2fab",
+   "built_at": "2027-01-01T09:02:01+00:00",
+   "source": "tl_2026_06_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "08",
+   "path": "BG/state=08/tl_2026_08_bg.parquet",
+   "rows": 4058,
+   "bytes": 10530484,
+   "sha256": "72dd1895ecb5fe160adc27c27fbb7cab3c81e03c8f1751f2e52b41a69174b885",
+   "built_at": "2027-01-01T09:02:00+00:00",
+   "source": "tl_2026_08_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "09",
+   "path": "BG/state=09/tl_2026_09_bg.parquet",
+   "rows": 2717,
+   "bytes": 4214070,
+   "sha256": "d0b40fac5debd94679149e562f29d14ff8cac92e48a60158cd48080e71f02fa1",
+   "built_at": "2027-01-01T09:01:59+00:00",
+   "source": "tl_2026_09_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "10",
+   "path": "BG/state=10/tl_2026_10_bg.parquet",
+   "rows": 706,
+   "bytes": 1349676,
+   "sha256": "63ed557bd51ad56e3d75c0d138c227e32036eb657eab707ea320f0ce9bc64627",
+   "built_at": "2027-01-01T09:01:59+00:00",
+   "source": "tl_2026_10_bg.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "11",
+   "path": "BG/state=11/tl_2026_11_bg.parquet",
+   "rows": 571,
+   "bytes": 447117,
+   "sha256": "bf52538b9e079deb257209a2fdf50ac5246193b562623d9186ce6ecc2021bd51",
+   "built_at": "2027-01-01T09:02:00+00:00",
+   "source": "tl_2026_11_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "12",
+   "path": "BG/state=12/tl_2026_12_bg.parquet",
+   "rows": 13388,
+   "bytes": 17018189,
+   "sha256": "24cc99fe062214e8c8a0c93e9c452c9d4cc3c9d9b8510b0f48a9e4df13b36c57",
+   "built_at": "2027-01-01T09:02:01+00:00",
+   "source": "tl_2026_12_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "13",
+   "path": "BG/state=13/tl_2026_13_bg.parquet",
+   "rows": 7446,
+   "bytes": 18578860,
+   "sha256": "1824445b059608c0686f7234f3ffca3cdfc671c5423cfe7cf8bfcb08f221d86b",
+   "built_at": "2027-01-01T09:02:01+00:00",
+   "source": "tl_2026_13_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "15",
+   "path": "BG/state=15/tl_2026_15_bg.parquet",
+   "rows": 1083,
+   "bytes": 2095552,
+   "sha256": "85fcc0d44f01947159d84080065f14fcf121eef554634f2b62a7988a3101b5e3",
+   "built_at": "2027-01-01T09:02:01+00:00",
+   "source": "tl_2026_15_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "16",
+   "path": "BG/state=16/tl_2026_16_bg.parquet",
+   "rows": 1284,
+   "bytes": 6444940,
+   "sha256": "c8d1347055468faad6f662d2376f46be98f4f95762768a612f4fc8a706e0dd7e",
+   "built_at": "2027-01-01T09:02:01+00:00",
+   "source": "tl_2026_16_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "17",
+   "path": "BG/state=17/tl_2026_17_bg.parquet",
+   "rows": 9898,
+   "bytes": 14257722,
+   "sha256": "c3775a68d12caf527160e0d38492de879bcd0f1ba2472f3ba27429c73385b5b9",
+   "built_at": "2027-01-01T09:02:03+00:00",
+   "source": "tl_2026_17_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "18",
+   "path": "BG/state=18/tl_2026_18_bg.parquet",
+   "rows": 5290,
+   "bytes": 9465868,
+   "sha256": "58d5406bc5f6448b25b26971c85c22b7fa7121c6f05cdcabb83b3444e54c59a3",
+   "built_at": "2027-01-01T09:02:02+00:00",
+   "source": "tl_2026_18_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "19",
+   "path": "BG/state=19/tl_2026_19_bg.parquet",
+   "rows": 2703,
+   "bytes": 6032719,
+   "sha256": "3f404776ef437de4567cac73b7d02e33f34b6984c3a67b4b28f47228dd526d73",
+   "built_at": "2027-01-01T09:02:03+00:00",
+   "source": "tl_2026_19_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "20",
+   "path": "BG/state=20/tl_2026_20_bg.parquet",
+   "rows": 2461,
+   "bytes": 4575069,
+   "sha256": "bf6726805ea21394699a2b0daf2eb72e341ab7b711bfc5e2e81046ef00616a2f",
+   "built_at": "2027-01-01T09:02:02+00:00",
+   "source": "tl_2026_20_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "21",
+   "path": "BG/state=21/tl_2026_21_bg.parquet",
+   "rows": 3581,
+   "bytes": 17666008,
+   "sha256": "1aedb6b966618a80e3c63349ce07105ef461bf6048ef0ead310efd932aca5091",
+   "built_at": "2027-01-01T09:02:04+00:00",
+   "source": "tl_2026_21_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "22",
+   "path": "BG/state=22/tl_2026_22_bg.parquet",
+   "rows": 4294,
+   "bytes": 10798051,
+   "sha256": "26c9d6b407f705df7c617b418aa0b2cb5470eac3f34d18727f2842f017d29ade",
+   "built_at": "2027-01-01T09:02:05+00:00",
+   "source": "tl_2026_22_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "23",
+   "path": "BG/state=23/tl_2026_23_bg.parquet",
+   "rows": 1184,
+   "bytes": 4172944,
+   "sha256": "d3bb684885684674dac806737b5933d1214470e7bc421cfdc751639693642a15",
+   "built_at": "2027-01-01T09:02:03+00:00",
+   "source": "tl_2026_23_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "24",
+   "path": "BG/state=24/tl_2026_24_bg.parquet",
+   "rows": 4079,
+   "bytes": 7116569,
+   "sha256": "4d6c820ad66deaed1b994b9eb612a45337bbd86ccad9a7c5db501a2521623c28",
+   "built_at": "2027-01-01T09:02:04+00:00",
+   "source": "tl_2026_24_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "25",
+   "path": "BG/state=25/tl_2026_25_bg.parquet",
+   "rows": 5116,
+   "bytes": 6485303,
+   "sha256": "b63cfca016b3bf27106473366e061914de88d0bd2aa7807bde46c97d03d2c251",
+   "built_at": "2027-01-01T09:02:05+00:00",
+   "source": "tl_2026_25_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "26",
+   "path": "BG/state=26/tl_2026_26_bg.parquet",
+   "rows": 8386,
+   "bytes": 7965948,
+   "sha256": "980208779b96bc7585157a3771d6dea44cade299202b91994960ceee7d3bccbb",
+   "built_at": "2027-01-01T09:02:05+00:00",
+   "source": "tl_2026_26_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "27",
+   "path": "BG/state=27/tl_2026_27_bg.parquet",
+   "rows": 4706,
+   "bytes": 10443972,
+   "sha256": "8514ae58b2af0a258b5e54d77b3ebd6bce1a52b79e5cdcedd734aa4622980266",
+   "built_at": "2027-01-01T09:02:05+00:00",
+   "source": "tl_2026_27_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "28",
+   "path": "BG/state=28/tl_2026_28_bg.parquet",
+   "rows": 2445,
+   "bytes": 12688433,
+   "sha256": "1fa8c2e75177e9476d56dee55303a0c64355290796cc3d6d6ae45bb60a38b04e",
+   "built_at": "2027-01-01T09:02:06+00:00",
+   "source": "tl_2026_28_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "29",
+   "path": "BG/state=29/tl_2026_29_bg.parquet",
+   "rows": 5031,
+   "bytes": 14878537,
+   "sha256": "bdae44769c1f6c354564eb3be463f57ff4ebf8f65f9589d2f86aae7ba0f95152",
+   "built_at": "2027-01-01T09:02:06+00:00",
+   "source": "tl_2026_29_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "30",
+   "path": "BG/state=30/tl_2026_30_bg.parquet",
+   "rows": 900,
+   "bytes": 8609802,
+   "sha256": "600c46d124e66f11a5132972b7f1762cd1bd3a73623e70d3f12b4bc244b6d71c",
+   "built_at": "2027-01-01T09:02:06+00:00",
+   "source": "tl_2026_30_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "31",
+   "path": "BG/state=31/tl_2026_31_bg.parquet",
+   "rows": 1648,
+   "bytes": 3295565,
+   "sha256": "1fd11be0079ddc02c2c433d46f84cda283abdb6c309394867ef38e42a6e98136",
+   "built_at": "2027-01-01T09:02:06+00:00",
+   "source": "tl_2026_31_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "32",
+   "path": "BG/state=32/tl_2026_32_bg.parquet",
+   "rows": 1963,
+   "bytes": 3804768,
+   "sha256": "09e06b295e799f7ad63c73757aa27d54d513398efe3626f20a78e1a67628fa30",
+   "built_at": "2027-01-01T09:02:07+00:00",
+   "source": "tl_2026_32_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "33",
+   "path": "BG/state=33/tl_2026_33_bg.parquet",
+   "rows": 997,
+   "bytes": 2324311,
+   "sha256": "bcc573c9f90c57aa21de1a3bab1e0a2247328ebb6796c8e6b588d93a806dd8a2",
+   "built_at": "2027-01-01T09:02:07+00:00",
+   "source": "tl_2026_33_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "34",
+   "path": "BG/state=34/tl_2026_34_bg.parquet",
+   "rows": 6599,
+   "bytes": 8257933,
+   "sha256": "440845251ce5db3f1f8abfb8f2ff5bf1ab0d10cb8f246686dcd792837a53f57b",
+   "built_at": "2027-01-01T09:02:07+00:00",
+   "source": "tl_2026_34_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "35",
+   "path": "BG/state=35/tl_2026_35_bg.parquet",
+   "rows": 1614,
+   "bytes": 6289263,
+   "sha256": "111a478ac373b00d53d7e3c20be65f925af7183102b947281edb9f2ec89de63e",
+   "built_at": "2027-01-01T09:02:07+00:00",
+   "source": "tl_2026_35_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "36",
+   "path": "BG/state=36/tl_2026_36_bg.parquet",
+   "rows": 16070,
+   "bytes": 13364407,
+   "sha256": "04e48968d09587e071ea46bfd859d319626cfe0f4881952b5f449b0a3baebf26",
+   "built_at": "2027-01-01T09:02:08+00:00",
+   "source": "tl_2026_36_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "37",
+   "path": "BG/state=37/tl_2026_37_bg.parquet",
+   "rows": 7111,
+   "bytes": 24155517,
+   "sha256": "29050212a2f5de64a7da7c4e42ca4c7c129f55621f2cc68e81f6c25f1fbe5d12",
+   "built_at": "2027-01-01T09:02:09+00:00",
+   "source": "tl_2026_37_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "38",
+   "path": "BG/state=38/tl_2026_38_bg.parquet",
+   "rows": 632,
+   "bytes": 2149826,
+   "sha256": "d966750098644db77b175f38c03e4280c97203e7a82f142e82c68eb04278ecc0",
+   "built_at": "2027-01-01T09:02:08+00:00",
+   "source": "tl_2026_38_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "39",
+   "path": "BG/state=39/tl_2026_39_bg.parquet",
+   "rows": 9472,
+   "bytes": 14482889,
+   "sha256": "084abe4bc6034c6bc30b317bfc872ac6e7d33b7b92a46fe86d9387edbd7b504c",
+   "built_at": "2027-01-01T09:02:09+00:00",
+   "source": "tl_2026_39_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "40",
+   "path": "BG/state=40/tl_2026_40_bg.parquet",
+   "rows": 3374,
+   "bytes": 8492740,
+   "sha256": "7b9e1d2081b4432086c58740c89d0dc2821b8f10a33dc2a4a6f52fbc7282de54",
+   "built_at": "2027-01-01T09:02:09+00:00",
+   "source": "tl_2026_40_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "41",
+   "path": "BG/state=41/tl_2026_41_bg.parquet",
+   "rows": 2970,
+   "bytes": 13324187,
+   "sha256": "35ab51aa3692fe80b8fa2d004c81a348209dcfe7493a7b8b8bd3abbd15dd8b17",
+   "built_at": "2027-01-01T09:02:10+00:00",
+   "source": "tl_2026_41_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "42",
+   "path": "BG/state=42/tl_2026_42_bg.parquet",
+   "rows": 10173,
+   "bytes": 18505464,
+   "sha256": "18da3a93a7adbaa04c5b134d21835a6fef3842de84c4b16ca29f549ef40cb89e",
+   "built_at": "2027-01-01T09:02:10+00:00",
+   "source": "tl_2026_42_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44",
+   "path": "BG/state=44/tl_2026_44_bg.parquet",
+   "rows": 792,
+   "bytes": 1042937,
+   "sha256": "f18315d270cb51aea48889d571bbd1051372eb2eefae08cae6197081514a5fb7",
+   "built_at": "2027-01-01T09:02:10+00:00",
+   "source": "tl_2026_44_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "45",
+   "path": "BG/state=45/tl_2026_45_bg.parquet",
+   "rows": 3408,
+   "bytes": 11856348,
+   "sha256": "ee4b8c4a75f658a54944af865e0b905600231dff4651e4ef14f121d4690065a5",
+   "built_at": "2027-01-01T09:02:11+00:00",
+   "source": "tl_2026_45_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "46",
+   "path": "BG/state=46/tl_2026_46_bg.parquet",
+   "rows": 694,
+   "bytes": 3895761,
+   "sha256": "0e75dfbd3e54723b8511607e2eb83e0f3816a73586efed28e879318c3c8ccedc",
+   "built_at": "2027-01-01T09:02:10+00:00",
+   "source": "tl_2026_46_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "47",
+   "path": "BG/state=47/tl_2026_47_bg.parquet",
+   "rows": 4562,
+   "bytes": 19338078,
+   "sha256": "5a620177e2802e35a8960b906e71e1e9e9f3f430d8da0b8173cd0081f434f485",
+   "built_at": "2027-01-01T09:02:12+00:00",
+   "source": "tl_2026_47_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "48",
+   "path": "BG/state=48/tl_2026_48_bg.parquet",
+   "rows": 18638,
+   "bytes": 38700583,
+   "sha256": "a5ef81fd6871b57791b0fb2a456184f8cdfeb91493879e9e5638b7c5a373c32d",
+   "built_at": "2027-01-01T09:02:14+00:00",
+   "source": "tl_2026_48_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "49",
+   "path": "BG/state=49/tl_2026_49_bg.parquet",
+   "rows": 2020,
+   "bytes": 7004998,
+   "sha256": "9d3fec99b6644193eff54e45b1bdac9e78580311c8e02f5b8e69ecaa8c9b806c",
+   "built_at": "2027-01-01T09:02:12+00:00",
+   "source": "tl_2026_49_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "50",
+   "path": "BG/state=50/tl_2026_50_bg.parquet",
+   "rows": 552,
+   "bytes": 1430547,
+   "sha256": "3c9be0fad8f31647de4f80666eaff69d013942da051db8f2624f73377259dfbb",
+   "built_at": "2027-01-01T09:02:11+00:00",
+   "source": "tl_2026_50_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "51",
+   "path": "BG/state=51/tl_2026_51_bg.parquet",
+   "rows": 5963,
+   "bytes": 20903667,
+   "sha256": "2edc43bf26a297d706db30a43494702c175f94d07ed8a2d6d8eb67063e8aecf5",
+   "built_at": "2027-01-01T09:02:13+00:00",
+   "source": "tl_2026_51_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "53",
+   "path": "BG/state=53/tl_2026_53_bg.parquet",
+   "rows": 5311,
+   "bytes": 12603478,
+   "sha256": "e854bd9ea0256a835ef122acf65fca37633f149834ef676aac0e580ed7c2cced",
+   "built_at": "2027-01-01T09:02:14+00:00",
+   "source": "tl_2026_53_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "54",
+   "path": "BG/state=54/tl_2026_54_bg.parquet",
+   "rows": 1639,
+   "bytes": 11762197,
+   "sha256": "f658342062df9a0f084eba23c1688af70cd992b29ce1c1b417e97ad38e62f6b5",
+   "built_at": "2027-01-01T09:02:13+00:00",
+   "source": "tl_2026_54_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "55",
+   "path": "BG/state=55/tl_2026_55_bg.parquet",
+   "rows": 4692,
+   "bytes": 10821683,
+   "sha256": "cd83ce15d89c4eb3802f769259abf9492172c982635912676f2353697061d5ef",
+   "built_at": "2027-01-01T09:02:14+00:00",
+   "source": "tl_2026_55_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "56",
+   "path": "BG/state=56/tl_2026_56_bg.parquet",
+   "rows": 457,
+   "bytes": 3852182,
+   "sha256": "91108263df7280be126b71d27210cb268ac460714c122f9e292c0e5316d9624d",
+   "built_at": "2027-01-01T09:02:14+00:00",
+   "source": "tl_2026_56_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "60",
+   "path": "BG/state=60/tl_2026_60_bg.parquet",
+   "rows": 43,
+   "bytes": 67655,
+   "sha256": "be63b893f0a1c50c469888e55410fbf1ab7b5ea1630853ba11df14219bcf41fb",
+   "built_at": "2027-01-01T09:02:14+00:00",
+   "source": "tl_2026_60_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "66",
+   "path": "BG/state=66/tl_2026_66_bg.parquet",
+   "rows": 219,
+   "bytes": 618484,
+   "sha256": "f8d56e31c430db2818e2d772a5f5c382af004a5627ee19e317b69f6a78193a75",
+   "built_at": "2027-01-01T09:02:14+00:00",
+   "source": "tl_2026_66_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "69",
+   "path": "BG/state=69/tl_2026_69_bg.parquet",
+   "rows": 58,
+   "bytes": 324496,
+   "sha256": "d02c46fce3374f9fd8a064bcfc56b9a3b0f0fd266c90768d0fa4fddd7e500ee8",
+   "built_at": "2027-01-01T09:02:14+00:00",
+   "source": "tl_2026_69_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "72",
+   "path": "BG/state=72/tl_2026_72_bg.parquet",
+   "rows": 2555,
+   "bytes": 4423387,
+   "sha256": "2092fb25878e816534cf7dd74a09bca8799b33baea97f6976883a15999358bd2",
+   "built_at": "2027-01-01T09:02:15+00:00",
+   "source": "tl_2026_72_bg.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78",
+   "path": "BG/state=78/tl_2026_78_bg.parquet",
+   "rows": 92,
+   "bytes": 373069,
+   "sha256": "0cb9f475d2f01d37eeee6ae624abe041440f7dc1c7350fea3b546b1b8f43f65b",
+   "built_at": "2027-01-01T09:02:15+00:00",
+   "source": "tl_2026_78_bg.zip",
+   "modified": "2026-10-06 19:31"
+  }
+ ]
+}

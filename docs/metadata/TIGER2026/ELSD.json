@@ -1,0 +1,367 @@
+{
+ "layer": "ELSD",
+ "year": 2026,
+ "title": "Elementary school districts",
+ "description": "School districts for lower grades.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/ELSD/",
+ "expected_files": 25,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "ELSDLEA",
+   "type": "VARCHAR",
+   "description": "Current elementary school district local education agency code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "School district identifier; a concatenation of the current state FIPS code and elementary school district local education agency code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified elementary school district identifier; a concatenation of census survey summary level information with the elementary school district identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current elementary school district name"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for elementary school district"
+  },
+  {
+   "name": "LOGRADE",
+   "type": "VARCHAR",
+   "description": "Current lowest grade covered by school district"
+  },
+  {
+   "name": "HIGRADE",
+   "type": "VARCHAR",
+   "description": "Current highest grade covered by school district"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "SDTYP",
+   "type": "VARCHAR",
+   "description": "Current school district type"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "04",
+  "ELSDLEA": "00004",
+  "GEOID": "0400004",
+  "GEOIDFQ": "9500000US0400004",
+  "NAME": "Clarkdale-Jerome Elementary District",
+  "LSAD": "00",
+  "LOGRADE": "PK",
+  "HIGRADE": "08",
+  "MTFCC": "G5400",
+  "SDTYP": null,
+  "FUNCSTAT": "E",
+  "ALAND": 211291226,
+  "AWATER": 380983,
+  "INTPTLAT": "+34.7482057",
+  "INTPTLON": "-112.1107018"
+ },
+ "files": [
+  {
+   "area": "04",
+   "path": "ELSD/state=04/tl_2026_04_elsd.parquet",
+   "rows": 102,
+   "bytes": 750662,
+   "sha256": "cbd637a5e86196112b7c0f98d671b900af454f33bba9e84a33a6a778023bb1ec",
+   "built_at": "2027-01-01T09:02:56+00:00",
+   "source": "tl_2026_04_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "06",
+   "path": "ELSD/state=06/tl_2026_06_elsd.parquet",
+   "rows": 517,
+   "bytes": 3354682,
+   "sha256": "3db0dfd45001958e38da22a979e03293e63a2e66a97e807ef8b5e174f7d1bcd4",
+   "built_at": "2027-01-01T09:02:57+00:00",
+   "source": "tl_2026_06_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "09",
+   "path": "ELSD/state=09/tl_2026_09_elsd.parquet",
+   "rows": 44,
+   "bytes": 191052,
+   "sha256": "1e499ac0f66d24d73badf092f6732daf5ebdd3bf74650442fb6dfb0b68136418",
+   "built_at": "2027-01-01T09:02:56+00:00",
+   "source": "tl_2026_09_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "13",
+   "path": "ELSD/state=13/tl_2026_13_elsd.parquet",
+   "rows": 1,
+   "bytes": 24576,
+   "sha256": "6ba21b304943c75a3d1fa9165a4bc7b2b31b50ad10638fce480324534510c38b",
+   "built_at": "2027-01-01T09:02:56+00:00",
+   "source": "tl_2026_13_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "17",
+   "path": "ELSD/state=17/tl_2026_17_elsd.parquet",
+   "rows": 371,
+   "bytes": 1658711,
+   "sha256": "c700ea54170da1c82beda200263fdc93cb170746b94996c86ccd00063d81a9b8",
+   "built_at": "2027-01-01T09:02:57+00:00",
+   "source": "tl_2026_17_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "21",
+   "path": "ELSD/state=21/tl_2026_21_elsd.parquet",
+   "rows": 4,
+   "bytes": 34394,
+   "sha256": "d46e364c79a36dfbc4c240e3c1bc48edfdb01234091e10ce87d17351909bd277",
+   "built_at": "2027-01-01T09:02:57+00:00",
+   "source": "tl_2026_21_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "23",
+   "path": "ELSD/state=23/tl_2026_23_elsd.parquet",
+   "rows": 74,
+   "bytes": 493125,
+   "sha256": "efbf7b392615672331476ded2e314a6988361c78751ba829880b8243f9b79645",
+   "built_at": "2027-01-01T09:02:57+00:00",
+   "source": "tl_2026_23_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "25",
+   "path": "ELSD/state=25/tl_2026_25_elsd.parquet",
+   "rows": 64,
+   "bytes": 372669,
+   "sha256": "6a3f6dc9387afd9b068ea8deb388d9abb0558e12236ff90db9487d78eb722f13",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_25_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "26",
+   "path": "ELSD/state=26/tl_2026_26_elsd.parquet",
+   "rows": 27,
+   "bytes": 91019,
+   "sha256": "6130504599e3fed683b1fc75df8aab5554ae916f840aa609786a797060375b69",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_26_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "27",
+   "path": "ELSD/state=27/tl_2026_27_elsd.parquet",
+   "rows": 8,
+   "bytes": 65236,
+   "sha256": "815e0de18c9e0a0d6df3103d48d34414198a3bb2e0c4e352809f78b289793927",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_27_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "29",
+   "path": "ELSD/state=29/tl_2026_29_elsd.parquet",
+   "rows": 71,
+   "bytes": 484617,
+   "sha256": "152f76052adc5417b0804d6f1c4d5e858a87b6a681b7f349eb5d7f5821f82053",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_29_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "30",
+   "path": "ELSD/state=30/tl_2026_30_elsd.parquet",
+   "rows": 233,
+   "bytes": 2547728,
+   "sha256": "fdfe3dd9303f570c950a9765f01d9aee972dbc4add22e3295b9d9d399cca6fb6",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_30_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "33",
+   "path": "ELSD/state=33/tl_2026_33_elsd.parquet",
+   "rows": 90,
+   "bytes": 402162,
+   "sha256": "69fc7f551f239a5276653b7dfca9cea85b5e3efb6f48c726c9202119b278aafd",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_33_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "34",
+   "path": "ELSD/state=34/tl_2026_34_elsd.parquet",
+   "rows": 168,
+   "bytes": 1663339,
+   "sha256": "d5c5eb9daa79418a982ea9b31fe826d11a43d7cfd4d51b915c092077aa4561de",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_34_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "36",
+   "path": "ELSD/state=36/tl_2026_36_elsd.parquet",
+   "rows": 14,
+   "bytes": 42206,
+   "sha256": "d90bcb8e77915be1af1caa548d88a18964aa9e0392b8e23e38b61cd22b202d27",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_36_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "38",
+   "path": "ELSD/state=38/tl_2026_38_elsd.parquet",
+   "rows": 20,
+   "bytes": 159780,
+   "sha256": "75239206ca46b5e13a5e609bc1899b59ad627cdbeb97c18904bcf3b2c6af287d",
+   "built_at": "2027-01-01T09:02:59+00:00",
+   "source": "tl_2026_38_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "40",
+   "path": "ELSD/state=40/tl_2026_40_elsd.parquet",
+   "rows": 91,
+   "bytes": 590947,
+   "sha256": "fb8594361897222a7753ab7293984a23b2115c51625d6acc137b96509acbbc33",
+   "built_at": "2027-01-01T09:02:59+00:00",
+   "source": "tl_2026_40_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "41",
+   "path": "ELSD/state=41/tl_2026_41_elsd.parquet",
+   "rows": 9,
+   "bytes": 85668,
+   "sha256": "d8a694883764efbb4f4c7b768bb02830e052f0c8e9a9c20263c81abee2b9235d",
+   "built_at": "2027-01-01T09:02:59+00:00",
+   "source": "tl_2026_41_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "44",
+   "path": "ELSD/state=44/tl_2026_44_elsd.parquet",
+   "rows": 5,
+   "bytes": 38838,
+   "sha256": "0cc7ace3ebf777677f0e9d637302539abe41a7789d7aaab4ba5f1d783f9ee3a8",
+   "built_at": "2027-01-01T09:02:59+00:00",
+   "source": "tl_2026_44_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "47",
+   "path": "ELSD/state=47/tl_2026_47_elsd.parquet",
+   "rows": 15,
+   "bytes": 338953,
+   "sha256": "fd9e4d8352e000b9bf5c9e72ef574ae99f0a9ba552b9a006ed7fdc11bf042af3",
+   "built_at": "2027-01-01T09:03:00+00:00",
+   "source": "tl_2026_47_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "48",
+   "path": "ELSD/state=48/tl_2026_48_elsd.parquet",
+   "rows": 1,
+   "bytes": 12811,
+   "sha256": "8f3ecf8d8758fe5d0c0d1e13e98b08d6338ab014e6e127ffac6fd3652c111cde",
+   "built_at": "2027-01-01T09:02:59+00:00",
+   "source": "tl_2026_48_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "50",
+   "path": "ELSD/state=50/tl_2026_50_elsd.parquet",
+   "rows": 56,
+   "bytes": 214906,
+   "sha256": "382e282a15965fb23c9bda0dd48539599141a0018bd8bb91ae71e993c8195ba6",
+   "built_at": "2027-01-01T09:03:00+00:00",
+   "source": "tl_2026_50_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "51",
+   "path": "ELSD/state=51/tl_2026_51_elsd.parquet",
+   "rows": 1,
+   "bytes": 12776,
+   "sha256": "b67791087c1d6a0817d86c0bbc88f27d3cf777ffeadc3ae59e40f4d753766bc4",
+   "built_at": "2027-01-01T09:03:00+00:00",
+   "source": "tl_2026_51_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "55",
+   "path": "ELSD/state=55/tl_2026_55_elsd.parquet",
+   "rows": 43,
+   "bytes": 241702,
+   "sha256": "0b940410c4fb5e8e1d43431f1900d0be305adc32ec9ec92c9b56cb9e740c2c40",
+   "built_at": "2027-01-01T09:03:00+00:00",
+   "source": "tl_2026_55_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "56",
+   "path": "ELSD/state=56/tl_2026_56_elsd.parquet",
+   "rows": 1,
+   "bytes": 29235,
+   "sha256": "47e0c0b10a800833007e0f480514b0e47509df8c97632c49d59f5fb6b765bb53",
+   "built_at": "2027-01-01T09:03:00+00:00",
+   "source": "tl_2026_56_elsd.zip",
+   "modified": "2026-10-06 19:32"
+  }
+ ]
+}
