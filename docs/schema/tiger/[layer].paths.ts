@@ -1,32 +1,41 @@
-import { BASE, cell, latest, size } from '../../.vitepress/datasets'
+import { hf, https, cell, latest, size, type Dataset } from '../../.vitepress/datasets'
+
+/** An example that reads one area only: a place on the map, a county's table, or the whole of a small file. */
+function query(d: Dataset): string {
+  const file = d.files[0], county = file.area.length === 5, state = file.area !== 'us'
+  const from = state
+    ? `read_parquet('${hf(d.year)}/${d.glob}', hive_types_autocast = false)`
+    : `'${hf(d.year)}/${d.glob}'`
+  const where = state ? `\nWHERE state = '${file.area.slice(0, 2)}'${county ? ` AND county = '${file.area.slice(2)}'` : ''}` : ''
+  const shape = d.columns.some((c) => c.name === 'geometry') ? ', geometry' : ''
+  return `SELECT ${d.key.join(', ')}${shape}\nFROM ${from}${where};`
+}
 
 export default {
   watch: ['../../metadata/**/*.json'],
-  paths: () => latest.filter((d) => d.product === 'tiger').map((d) => ({
+  paths: () => latest.map((d) => ({
     params: { layer: d.layer, title: d.title },
     content: `${d.description}
 
 | | |
 |---|---|
+| Census folder | [${d.layer}](${d.source}) |
 | Year | ${d.year} |
+| Files | ${d.files.length === d.expected_files ? d.expected_files : `${d.files.length} of ${d.expected_files}`} |
 | Rows | ${d.rows.toLocaleString('en-US')} |
 | Size | ${size(d.bytes)} |
-| Identifier | \`${d.id}\` |
-| Census source | [${d.sources.length === 1 ? d.sources[0].name : `${d.sources.length} files`}](${d.sources[0].url.replace(/[^/]+$/, '')}) |
+| Identifier | ${d.key.map((k) => `\`${k}\``).join(', ')} |
 
 ## Data access
 
 \`\`\`text
-${BASE}/${d.key}
+${https(d.year)}/${d.files[0].path}
 \`\`\`
 
 \`\`\`sql
 LOAD spatial;
 
-SELECT ${d.id}, geometry
-FROM '${BASE}/${d.key}'
-WHERE bbox.xmin <= -90.05 AND bbox.xmax >= -90.35   -- Jackson, Mississippi
-  AND bbox.ymin <= 32.45 AND bbox.ymax >= 32.20;
+${query(d)}
 \`\`\`
 
 ## Fields

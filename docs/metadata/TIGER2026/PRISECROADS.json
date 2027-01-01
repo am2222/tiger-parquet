@@ -1,0 +1,611 @@
+{
+ "layer": "PRISECROADS",
+ "year": 2026,
+ "title": "Primary and secondary roads",
+ "description": "Limited-access highways and main roads. A road that crosses a state line can be listed in both states.",
+ "key": [
+  "LINEARID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/PRISECROADS/",
+ "expected_files": 56,
+ "columns": [
+  {
+   "name": "LINEARID",
+   "type": "VARCHAR",
+   "description": "Linear feature identifier"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix qualifier, prefix direction, prefix type, base name, suffix type, suffix direction, and suffix qualifier (as available) with a space between each expanded text field"
+  },
+  {
+   "name": "RTTYP",
+   "type": "VARCHAR",
+   "description": "Route type code"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "LINEARID": "11010865883921",
+  "FULLNAME": "US Hwy 45",
+  "RTTYP": "U",
+  "MTFCC": "S1200"
+ },
+ "files": [
+  {
+   "area": "01",
+   "path": "PRISECROADS/state=01/tl_2026_01_prisecroads.parquet",
+   "rows": 6749,
+   "bytes": 4160325,
+   "sha256": "b236bb3d200678555d663024551ef832cea08d3f976f2530577ce2bb060324d7",
+   "built_at": "2027-01-01T09:03:10+00:00",
+   "source": "tl_2026_01_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "02",
+   "path": "PRISECROADS/state=02/tl_2026_02_prisecroads.parquet",
+   "rows": 297,
+   "bytes": 920537,
+   "sha256": "dfd72f97b242d056dd2e2c276c1e25023eaf531b2152aef2a3451cb6934ae83b",
+   "built_at": "2027-01-01T09:03:10+00:00",
+   "source": "tl_2026_02_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "04",
+   "path": "PRISECROADS/state=04/tl_2026_04_prisecroads.parquet",
+   "rows": 1320,
+   "bytes": 1980282,
+   "sha256": "daae7b74dd64e364748aca39a6e1b3b7da7d5bafed8727970ba091c23d4dc6b8",
+   "built_at": "2027-01-01T09:03:10+00:00",
+   "source": "tl_2026_04_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "05",
+   "path": "PRISECROADS/state=05/tl_2026_05_prisecroads.parquet",
+   "rows": 5911,
+   "bytes": 6267919,
+   "sha256": "7b5cee3739c5d0a501225fc312a905ff14048abe3473d845d366689946cc5943",
+   "built_at": "2027-01-01T09:03:10+00:00",
+   "source": "tl_2026_05_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "06",
+   "path": "PRISECROADS/state=06/tl_2026_06_prisecroads.parquet",
+   "rows": 7350,
+   "bytes": 8510154,
+   "sha256": "d168a369edad796f1e66cab61a5f52f7b99f3620cf64cc820afb8304fa64b330",
+   "built_at": "2027-01-01T09:03:11+00:00",
+   "source": "tl_2026_06_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "08",
+   "path": "PRISECROADS/state=08/tl_2026_08_prisecroads.parquet",
+   "rows": 2935,
+   "bytes": 3048681,
+   "sha256": "7579dc1147984b3464bfa93d7bc759bced68bc1daca85781b3d5b2c54666c9f2",
+   "built_at": "2027-01-01T09:03:10+00:00",
+   "source": "tl_2026_08_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "09",
+   "path": "PRISECROADS/state=09/tl_2026_09_prisecroads.parquet",
+   "rows": 3262,
+   "bytes": 2294790,
+   "sha256": "8eceacda81bbdcc9fe4289d52ef43fdbadac6a2f4c2190c53bddec1de87a8ea4",
+   "built_at": "2027-01-01T09:03:11+00:00",
+   "source": "tl_2026_09_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "10",
+   "path": "PRISECROADS/state=10/tl_2026_10_prisecroads.parquet",
+   "rows": 1165,
+   "bytes": 685726,
+   "sha256": "6905ef5b952b6f206361fabf97bc092cf62eaabb5cfe8fede207bd73d61e4ddc",
+   "built_at": "2027-01-01T09:03:10+00:00",
+   "source": "tl_2026_10_prisecroads.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "11",
+   "path": "PRISECROADS/state=11/tl_2026_11_prisecroads.parquet",
+   "rows": 171,
+   "bytes": 64681,
+   "sha256": "5977fa6c1ff9a6cfb4d73eb7a0c62f0023d00d67afdce125f87438d4d74cade3",
+   "built_at": "2027-01-01T09:03:11+00:00",
+   "source": "tl_2026_11_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "12",
+   "path": "PRISECROADS/state=12/tl_2026_12_prisecroads.parquet",
+   "rows": 9040,
+   "bytes": 4966857,
+   "sha256": "3834c4bc0690299d75eaf8857d82d24060d4eec7b605d570052b13fc76e0a6e8",
+   "built_at": "2027-01-01T09:03:11+00:00",
+   "source": "tl_2026_12_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "13",
+   "path": "PRISECROADS/state=13/tl_2026_13_prisecroads.parquet",
+   "rows": 11857,
+   "bytes": 5972041,
+   "sha256": "906fdeb88227f92c6941b971f5032b7c5ab40b50b1e822db11ce9bc45730d66c",
+   "built_at": "2027-01-01T09:03:12+00:00",
+   "source": "tl_2026_13_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "15",
+   "path": "PRISECROADS/state=15/tl_2026_15_prisecroads.parquet",
+   "rows": 824,
+   "bytes": 830291,
+   "sha256": "e64269d632dc33a82bbc74ce7208e2c3745fc07bcb1810c7abf57bcfc04f58d2",
+   "built_at": "2027-01-01T09:03:11+00:00",
+   "source": "tl_2026_15_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "16",
+   "path": "PRISECROADS/state=16/tl_2026_16_prisecroads.parquet",
+   "rows": 1491,
+   "bytes": 1624101,
+   "sha256": "7ffa0e13d019a737f37078f513612f0980430968e94bc21b4dfb749f5696ed7a",
+   "built_at": "2027-01-01T09:03:11+00:00",
+   "source": "tl_2026_16_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "17",
+   "path": "PRISECROADS/state=17/tl_2026_17_prisecroads.parquet",
+   "rows": 9029,
+   "bytes": 4719235,
+   "sha256": "84d2b6b62e61647deb63064e0b548a935ac5fbda18a0a0d93257789be9947a09",
+   "built_at": "2027-01-01T09:03:12+00:00",
+   "source": "tl_2026_17_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "18",
+   "path": "PRISECROADS/state=18/tl_2026_18_prisecroads.parquet",
+   "rows": 6889,
+   "bytes": 4104639,
+   "sha256": "190353ce181723f7fa1a33a5e90b81f88bbec2cab9ffee2d1f7201d16c1f0abf",
+   "built_at": "2027-01-01T09:03:12+00:00",
+   "source": "tl_2026_18_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "19",
+   "path": "PRISECROADS/state=19/tl_2026_19_prisecroads.parquet",
+   "rows": 4280,
+   "bytes": 2450520,
+   "sha256": "c8ff496c9f326d3f6719070e510441fe3b704bdd9a4c121a316f928bd2aba7e5",
+   "built_at": "2027-01-01T09:03:12+00:00",
+   "source": "tl_2026_19_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "20",
+   "path": "PRISECROADS/state=20/tl_2026_20_prisecroads.parquet",
+   "rows": 4036,
+   "bytes": 2218902,
+   "sha256": "b902ff0cd9ba847f3d80ccd97212feb89e3cb00a7651a84bf0a99f501367727d",
+   "built_at": "2027-01-01T09:03:12+00:00",
+   "source": "tl_2026_20_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "21",
+   "path": "PRISECROADS/state=21/tl_2026_21_prisecroads.parquet",
+   "rows": 13123,
+   "bytes": 16259730,
+   "sha256": "bc860f5c54cbd5cfac6686436c3e8e1f90d112184a565a39476ef6099b9bff01",
+   "built_at": "2027-01-01T09:03:13+00:00",
+   "source": "tl_2026_21_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "22",
+   "path": "PRISECROADS/state=22/tl_2026_22_prisecroads.parquet",
+   "rows": 9098,
+   "bytes": 5925165,
+   "sha256": "fba1d980d0fa5861bac1bc39a36a336b2006b512e7ee047234b972c4ae3df930",
+   "built_at": "2027-01-01T09:03:13+00:00",
+   "source": "tl_2026_22_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "23",
+   "path": "PRISECROADS/state=23/tl_2026_23_prisecroads.parquet",
+   "rows": 5010,
+   "bytes": 3348375,
+   "sha256": "667558d0ba04ffcd07f7c18665b32f880f2066515c8975e9169a9f8290ca3cc3",
+   "built_at": "2027-01-01T09:03:13+00:00",
+   "source": "tl_2026_23_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "24",
+   "path": "PRISECROADS/state=24/tl_2026_24_prisecroads.parquet",
+   "rows": 5197,
+   "bytes": 3035461,
+   "sha256": "498ccf72c926a0bfc7bef6d8f0a06f2d8c561e150eb045dfb764eda4ca827c5e",
+   "built_at": "2027-01-01T09:03:13+00:00",
+   "source": "tl_2026_24_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "25",
+   "path": "PRISECROADS/state=25/tl_2026_25_prisecroads.parquet",
+   "rows": 5990,
+   "bytes": 2746341,
+   "sha256": "576edd10d4cd64be6eee85f9d5f43b16afeaf09509bfb606e84670496eea1992",
+   "built_at": "2027-01-01T09:03:14+00:00",
+   "source": "tl_2026_25_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "26",
+   "path": "PRISECROADS/state=26/tl_2026_26_prisecroads.parquet",
+   "rows": 4932,
+   "bytes": 2362199,
+   "sha256": "b3cad044913f97f5b784a13e63e4177531d364586e1feb2109171aedc06d64e7",
+   "built_at": "2027-01-01T09:03:14+00:00",
+   "source": "tl_2026_26_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "27",
+   "path": "PRISECROADS/state=27/tl_2026_27_prisecroads.parquet",
+   "rows": 4359,
+   "bytes": 3391708,
+   "sha256": "e92ebf32b1cda7c12ef023f23c903d62ee33bcd8991dad3fff128f138477ac0b",
+   "built_at": "2027-01-01T09:03:14+00:00",
+   "source": "tl_2026_27_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "28",
+   "path": "PRISECROADS/state=28/tl_2026_28_prisecroads.parquet",
+   "rows": 4612,
+   "bytes": 4479308,
+   "sha256": "f9b3adff22bcb8c1a625ec78c63ae8b082a26e1c11dbfc2e7be388bbc6aa8a93",
+   "built_at": "2027-01-01T09:03:14+00:00",
+   "source": "tl_2026_28_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "29",
+   "path": "PRISECROADS/state=29/tl_2026_29_prisecroads.parquet",
+   "rows": 5990,
+   "bytes": 5126658,
+   "sha256": "ebbcb079652ecb3ee5fbabfdde2c409729b0ca11f74ca80eaf7a713aabf1b66e",
+   "built_at": "2027-01-01T09:03:15+00:00",
+   "source": "tl_2026_29_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "30",
+   "path": "PRISECROADS/state=30/tl_2026_30_prisecroads.parquet",
+   "rows": 1252,
+   "bytes": 2185743,
+   "sha256": "51aa0907cfc6401846cd3fea97e2f79e7cebb9f7d861da954007430442329395",
+   "built_at": "2027-01-01T09:03:14+00:00",
+   "source": "tl_2026_30_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "31",
+   "path": "PRISECROADS/state=31/tl_2026_31_prisecroads.parquet",
+   "rows": 3174,
+   "bytes": 1969026,
+   "sha256": "8d43fce355b930e89302f3e1e067f15a4645c576eb8cd9765a49992ac1256c30",
+   "built_at": "2027-01-01T09:03:15+00:00",
+   "source": "tl_2026_31_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "32",
+   "path": "PRISECROADS/state=32/tl_2026_32_prisecroads.parquet",
+   "rows": 1059,
+   "bytes": 1577449,
+   "sha256": "0a3571c396b55ec4acfe4413d0feae2ced7a95eaf6d68b3ab3d4714d5c934dbc",
+   "built_at": "2027-01-01T09:03:15+00:00",
+   "source": "tl_2026_32_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "33",
+   "path": "PRISECROADS/state=33/tl_2026_33_prisecroads.parquet",
+   "rows": 2734,
+   "bytes": 1586016,
+   "sha256": "2546ee68b5997c2703b5f676131fad25b1edec6b5d495dd3bfa823c1352a5ef5",
+   "built_at": "2027-01-01T09:03:15+00:00",
+   "source": "tl_2026_33_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "34",
+   "path": "PRISECROADS/state=34/tl_2026_34_prisecroads.parquet",
+   "rows": 3126,
+   "bytes": 1799405,
+   "sha256": "e68e40663e35a84ec57d70d4d8c761e6a1be56b6f19c5f135c2e99af7128fff2",
+   "built_at": "2027-01-01T09:03:16+00:00",
+   "source": "tl_2026_34_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "35",
+   "path": "PRISECROADS/state=35/tl_2026_35_prisecroads.parquet",
+   "rows": 2747,
+   "bytes": 3194223,
+   "sha256": "9e7507ec911e29b10c7ace293cf8ef376c52f03cb3ca180d81b61cd7cf3ac4e6",
+   "built_at": "2027-01-01T09:03:16+00:00",
+   "source": "tl_2026_35_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "36",
+   "path": "PRISECROADS/state=36/tl_2026_36_prisecroads.parquet",
+   "rows": 9004,
+   "bytes": 6062134,
+   "sha256": "d1dd8e695936951e9ed7f995341bb65651c7f865109f6e59f26db765ed586945",
+   "built_at": "2027-01-01T09:03:16+00:00",
+   "source": "tl_2026_36_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "37",
+   "path": "PRISECROADS/state=37/tl_2026_37_prisecroads.parquet",
+   "rows": 8137,
+   "bytes": 7093240,
+   "sha256": "0178c1924986ed1940cc7153e0e2ebe6bce3f7c1f9c8c615fc1d854c7502a0d0",
+   "built_at": "2027-01-01T09:03:17+00:00",
+   "source": "tl_2026_37_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "38",
+   "path": "PRISECROADS/state=38/tl_2026_38_prisecroads.parquet",
+   "rows": 2007,
+   "bytes": 1299845,
+   "sha256": "22f957a7aef7cfc10e0c4747be942a7eb6a2b2c89262e968e0dc4dfd558b3ca3",
+   "built_at": "2027-01-01T09:03:16+00:00",
+   "source": "tl_2026_38_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "39",
+   "path": "PRISECROADS/state=39/tl_2026_39_prisecroads.parquet",
+   "rows": 10333,
+   "bytes": 7757158,
+   "sha256": "3ceaa5f0a8b85f8e847d598c748866f1635481bc315a5a20b7328145b86d3585",
+   "built_at": "2027-01-01T09:03:17+00:00",
+   "source": "tl_2026_39_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "40",
+   "path": "PRISECROADS/state=40/tl_2026_40_prisecroads.parquet",
+   "rows": 5820,
+   "bytes": 3378141,
+   "sha256": "e009911228245c661a5cd7ad229df603104dc153c9de27c61b778d59dac65de7",
+   "built_at": "2027-01-01T09:03:17+00:00",
+   "source": "tl_2026_40_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "41",
+   "path": "PRISECROADS/state=41/tl_2026_41_prisecroads.parquet",
+   "rows": 3134,
+   "bytes": 3340222,
+   "sha256": "97dfa71eb622b0b336db69df56e31fbce2bac6a189b330491d9e1517bc328705",
+   "built_at": "2027-01-01T09:03:18+00:00",
+   "source": "tl_2026_41_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "42",
+   "path": "PRISECROADS/state=42/tl_2026_42_prisecroads.parquet",
+   "rows": 13466,
+   "bytes": 10451197,
+   "sha256": "298db56e87ec9239e2c7dc634caa0784f2c898b76ec52fa6aa1f5892fb2690d3",
+   "built_at": "2027-01-01T09:03:19+00:00",
+   "source": "tl_2026_42_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "44",
+   "path": "PRISECROADS/state=44/tl_2026_44_prisecroads.parquet",
+   "rows": 1270,
+   "bytes": 483546,
+   "sha256": "358db57eed6ec8f17bfd837ab822dba9a52a40e9194374ee909da3433930fe94",
+   "built_at": "2027-01-01T09:03:18+00:00",
+   "source": "tl_2026_44_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "45",
+   "path": "PRISECROADS/state=45/tl_2026_45_prisecroads.parquet",
+   "rows": 6206,
+   "bytes": 4391974,
+   "sha256": "b9e54ed327c13280fcbeea309f85d7249d85cff2ecccdbf5358ff041ee058e60",
+   "built_at": "2027-01-01T09:03:19+00:00",
+   "source": "tl_2026_45_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "46",
+   "path": "PRISECROADS/state=46/tl_2026_46_prisecroads.parquet",
+   "rows": 2108,
+   "bytes": 2322805,
+   "sha256": "dcbd880600bc1a18cbec8fa05ff35b298ddea6bc36e8d1e8c99dc336b6d04e24",
+   "built_at": "2027-01-01T09:03:18+00:00",
+   "source": "tl_2026_46_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "47",
+   "path": "PRISECROADS/state=47/tl_2026_47_prisecroads.parquet",
+   "rows": 9189,
+   "bytes": 8193429,
+   "sha256": "6902b62fd64bd262da3130cc8fb6adcd776a570fb9d7f678342c81810f2c962c",
+   "built_at": "2027-01-01T09:03:20+00:00",
+   "source": "tl_2026_47_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "48",
+   "path": "PRISECROADS/state=48/tl_2026_48_prisecroads.parquet",
+   "rows": 15583,
+   "bytes": 9126529,
+   "sha256": "a72cfecc11d60177c816700643e115b30f408bb9ea85e7360c7a87fa31071311",
+   "built_at": "2027-01-01T09:03:20+00:00",
+   "source": "tl_2026_48_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "49",
+   "path": "PRISECROADS/state=49/tl_2026_49_prisecroads.parquet",
+   "rows": 2016,
+   "bytes": 2111198,
+   "sha256": "2aff5403922bb3797b63e3c71005c632ca2cc2200c36d0951ab5424e5ead8619",
+   "built_at": "2027-01-01T09:03:20+00:00",
+   "source": "tl_2026_49_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "50",
+   "path": "PRISECROADS/state=50/tl_2026_50_prisecroads.parquet",
+   "rows": 1434,
+   "bytes": 1515482,
+   "sha256": "50a53ffb27f240ab7c205e9ce3036f9fe20a71d2ae0140b06cf8b47f90c192f9",
+   "built_at": "2027-01-01T09:03:19+00:00",
+   "source": "tl_2026_50_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "51",
+   "path": "PRISECROADS/state=51/tl_2026_51_prisecroads.parquet",
+   "rows": 9347,
+   "bytes": 6355628,
+   "sha256": "8f4a5bc04048ed7a407af10730721af62587477ec4fbdb949ed13299b722f5ba",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_51_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "53",
+   "path": "PRISECROADS/state=53/tl_2026_53_prisecroads.parquet",
+   "rows": 3006,
+   "bytes": 2905702,
+   "sha256": "d9f0424dcaab1d4aede2303ea90c8866a48e76f7f2f1cf233e1742d9a4744e48",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_53_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "54",
+   "path": "PRISECROADS/state=54/tl_2026_54_prisecroads.parquet",
+   "rows": 4219,
+   "bytes": 4421291,
+   "sha256": "914a00c55b6d71f70530f2c1db2700d19afb9faa2c76f61cdbdff308dc774d29",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_54_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "55",
+   "path": "PRISECROADS/state=55/tl_2026_55_prisecroads.parquet",
+   "rows": 6351,
+   "bytes": 3952208,
+   "sha256": "9f46b0944b620ffcfda75af63d9b6f28d7efb59813030b29f8e640111d833f71",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_55_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "56",
+   "path": "PRISECROADS/state=56/tl_2026_56_prisecroads.parquet",
+   "rows": 1343,
+   "bytes": 1897242,
+   "sha256": "1ab777fe337a82d1c25071439177ab85e3945a8cf135cb46bfa9785b85d70ca1",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_56_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "60",
+   "path": "PRISECROADS/state=60/tl_2026_60_prisecroads.parquet",
+   "rows": 47,
+   "bytes": 140473,
+   "sha256": "96de582b0e5e68b5fd1a6bff185ad8835383e919c906ff2bdf05e6518272250f",
+   "built_at": "2027-01-01T09:03:21+00:00",
+   "source": "tl_2026_60_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "66",
+   "path": "PRISECROADS/state=66/tl_2026_66_prisecroads.parquet",
+   "rows": 347,
+   "bytes": 137063,
+   "sha256": "d77abb144796d98ab6755dee054086d2d6b322cbc69c0e501e505f2245807662",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_66_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "69",
+   "path": "PRISECROADS/state=69/tl_2026_69_prisecroads.parquet",
+   "rows": 31,
+   "bytes": 43793,
+   "sha256": "00094f9cf835cf193102facafc5e263949e8b344a86b8f90b136e55217036fb6",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_69_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "72",
+   "path": "PRISECROADS/state=72/tl_2026_72_prisecroads.parquet",
+   "rows": 2173,
+   "bytes": 922774,
+   "sha256": "769ecaf7a46fcd5e627254246a6ae72e4c9eb40dc891df456baf21ab3a8a29c3",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_72_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "78",
+   "path": "PRISECROADS/state=78/tl_2026_78_prisecroads.parquet",
+   "rows": 383,
+   "bytes": 253616,
+   "sha256": "4ff2e7f2b3222b063a084da45c4fe5cb735834c8e491fe8b5f01a34949553849",
+   "built_at": "2027-01-01T09:03:22+00:00",
+   "source": "tl_2026_78_prisecroads.zip",
+   "modified": "2026-10-06 19:34"
+  }
+ ]
+}

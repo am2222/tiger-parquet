@@ -1,0 +1,127 @@
+{
+ "layer": "ANRC",
+ "year": 2026,
+ "title": "Alaska Native Regional Corporations",
+ "description": "Regional corporations in Alaska.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/ANRC/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "ANRCFP",
+   "type": "VARCHAR",
+   "description": "Current Alaska Native Regional Corporation Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "ANRCNS",
+   "type": "VARCHAR",
+   "description": "Current Alaska Native Regional Corporation GNIS code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Alaska Native Regional Corporation identifier; a concatenation of Current State FIPS code and Alaska Native Regional Corporation code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified Alaska Native Regional Corporation identifier; a concatenation of census survey summary level information with the Alaska Native Regional Corporation identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current Alaska Native Regional Corporation name"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for Alaska Native Regional Corporation"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for Alaska Native Regional Corporation"
+  },
+  {
+   "name": "CLASSFP",
+   "type": "VARCHAR",
+   "description": "Current Federal Information Processing Series (FIPS) class code"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "02",
+  "ANRCFP": "00590",
+  "ANRCNS": "02419295",
+  "GEOID": "0200590",
+  "GEOIDFQ": "2300000US0200590",
+  "NAME": "Ahtna",
+  "NAMELSAD": "Ahtna Alaska Native Regional Corporation",
+  "LSAD": "77",
+  "CLASSFP": "E7",
+  "MTFCC": "G2200",
+  "FUNCSTAT": "N",
+  "ALAND": 73907425312,
+  "AWATER": 1395240206,
+  "INTPTLAT": "+61.9170968",
+  "INTPTLON": "-144.3768352"
+ },
+ "files": [
+  {
+   "area": "02",
+   "path": "ANRC/state=02/tl_2026_02_anrc.parquet",
+   "rows": 12,
+   "bytes": 622774,
+   "sha256": "7bf76ec7d38d76526464a890b7b33c8c1656e78d8ff8746fd777c6ab6c0c1329",
+   "built_at": "2027-01-01T09:03:07+00:00",
+   "source": "tl_2026_02_anrc.zip",
+   "modified": "2026-10-08 14:30"
+  }
+ ]
+}

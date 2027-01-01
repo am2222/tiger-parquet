@@ -14,7 +14,7 @@ concurrency:
   group: docs
 jobs:
   build:
-    if: github.event_name != 'workflow_run' || vars.BUCKET != ''
+    if: github.event_name != 'workflow_run' || vars.HF_OWNER != ''
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -24,12 +24,21 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
-      # cp, not sync: sync keeps the checked-out copy when the size is the same
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Use the metadata of the published files
-        if: vars.BUCKET != ''
+        if: vars.HF_OWNER != ''
         env:
-          BUCKET: ${{ vars.BUCKET }}
-        run: aws s3 cp --recursive --no-sign-request --region us-west-2 "s3://$BUCKET/metadata/" docs/metadata/
+          HF_OWNER: ${{ vars.HF_OWNER }}
+        shell: bash # stops when the list cannot be read
+        run: |
+          mkdir published
+          datasets=$(curl -fsS --retry 3 "https://huggingface.co/api/datasets?author=$HF_OWNER&limit=1000" | jq -r '.[].id | select(test("/TIGER[0-9]{4}$"))')
+          for dataset in $datasets; do
+            uv run --locked --no-dev hf download "$dataset" --repo-type dataset --include "metadata/*" --local-dir download
+            if [ -d download/metadata ]; then mv download/metadata "published/${dataset#*/}"; fi
+            rm -rf download
+          done
+          if [ -n "$(ls published)" ]; then rm -r docs/metadata && mv published docs/metadata; fi
       - run: npm ci
         working-directory: docs
       - run: npm run build

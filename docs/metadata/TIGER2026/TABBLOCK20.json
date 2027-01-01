@@ -1,0 +1,149 @@
+{
+ "layer": "TABBLOCK20",
+ "year": 2026,
+ "title": "2020 Census blocks",
+ "description": "Census blocks of the 2020 Census, with their population and housing unit counts.",
+ "key": [
+  "GEOID20"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/TABBLOCK20/",
+ "expected_files": 56,
+ "columns": [
+  {
+   "name": "STATEFP20",
+   "type": "VARCHAR",
+   "description": "2020 Census state Federal Information Processing Series (FIPS) codes"
+  },
+  {
+   "name": "COUNTYFP20",
+   "type": "VARCHAR",
+   "description": "2020 Census county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "TRACTCE20",
+   "type": "VARCHAR",
+   "description": "2020 Census census tract code."
+  },
+  {
+   "name": "BLOCKCE20",
+   "type": "VARCHAR",
+   "description": "2020 Census tabulation block number"
+  },
+  {
+   "name": "GEOID20",
+   "type": "VARCHAR",
+   "description": "Block identifier; a concatenation of 2020 Census state Federal Information Processing Series (FIPS) code, county FIPS code, census tract code, and tabulation block number"
+  },
+  {
+   "name": "GEOIDFQ20",
+   "type": "VARCHAR",
+   "description": "Fully Qualified Block identifier; a concatenation of census survey summary level information with the GEOID20 block identifier code. The GEOIDFQ20 attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME20",
+   "type": "VARCHAR",
+   "description": "2020 Census tabulation block name; a concatenation of 'Block', and the current tabulation block number"
+  },
+  {
+   "name": "MTFCC20",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "UR20",
+   "type": "VARCHAR",
+   "description": "2020 Census urban/rural indicator"
+  },
+  {
+   "name": "UACE20",
+   "type": "VARCHAR",
+   "description": "2020 Census urban area code"
+  },
+  {
+   "name": "FUNCSTAT20",
+   "type": "VARCHAR",
+   "description": "2020 Census functional status"
+  },
+  {
+   "name": "ALAND20",
+   "type": "BIGINT",
+   "description": "2020 Census land area (square meters)"
+  },
+  {
+   "name": "AWATER20",
+   "type": "BIGINT",
+   "description": "2020 Census water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT20",
+   "type": "VARCHAR",
+   "description": "2020 Census latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON20",
+   "type": "VARCHAR",
+   "description": "2020 Census longitude of the internal point"
+  },
+  {
+   "name": "HOUSING20",
+   "type": "BIGINT",
+   "description": "2020 Census Housing Unit Count"
+  },
+  {
+   "name": "POP20",
+   "type": "BIGINT",
+   "description": "2020 Census Population Count Adjusted By Disclosure Avoidance System (DAS)"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP20": "10",
+  "COUNTYFP20": "001",
+  "TRACTCE20": "040100",
+  "BLOCKCE20": "1000",
+  "GEOID20": "100010401001000",
+  "GEOIDFQ20": "1000000US100010401001000",
+  "NAME20": "Block 1000",
+  "MTFCC20": "G5040",
+  "UR20": "R",
+  "UACE20": null,
+  "FUNCSTAT20": "S",
+  "ALAND20": 748145,
+  "AWATER20": 0,
+  "INTPTLAT20": "+39.2349454",
+  "INTPTLON20": "-075.6411354",
+  "HOUSING20": 41,
+  "POP20": 108
+ },
+ "files": [
+  {
+   "area": "10",
+   "path": "TABBLOCK20/state=10/tl_2026_10_tabblock20.parquet",
+   "rows": 20198,
+   "bytes": 8564161,
+   "sha256": "9302ed720be23795a4f5586be2188791c8a9fee9def11d10f535c4344afb69d5",
+   "built_at": "2027-01-01T09:03:35+00:00",
+   "source": "tl_2026_10_tabblock20.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "48",
+   "path": "TABBLOCK20/state=48/tl_2026_48_tabblock20.parquet",
+   "rows": 668757,
+   "bytes": 297550916,
+   "sha256": "e6c4044c5705ffadccf80b33cffd16922946d6e06a32a3ca1c162b595485c0e0",
+   "built_at": "2027-01-01T09:03:52+00:00",
+   "source": "tl_2026_48_tabblock20.zip",
+   "modified": "2026-10-06 19:35"
+  }
+ ]
+}

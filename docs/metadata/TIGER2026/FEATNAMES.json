@@ -1,0 +1,236 @@
+{
+ "layer": "FEATNAMES",
+ "year": 2026,
+ "title": "Feature names",
+ "description": "All names of each edge. A table without shapes: join EDGES on TLID.",
+ "key": [
+  "TLID",
+  "LINEARID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/FEATNAMES/",
+ "expected_files": 3235,
+ "columns": [
+  {
+   "name": "TLID",
+   "type": "BIGINT",
+   "description": "Permanent edge ID"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix qualifier, prefix direction, prefix type, base name, suffix type, suffix direction, and suffix qualifier (as available) with a space between each expanded text field"
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Base name portion of the standardized name"
+  },
+  {
+   "name": "PREDIRABRV",
+   "type": "VARCHAR",
+   "description": "Prefix direction description component of the feature name"
+  },
+  {
+   "name": "PRETYPABRV",
+   "type": "VARCHAR",
+   "description": "Prefix type description component of the feature name"
+  },
+  {
+   "name": "PREQUALABR",
+   "type": "VARCHAR",
+   "description": "Prefix qualifier description component of the feature name"
+  },
+  {
+   "name": "SUFDIRABRV",
+   "type": "VARCHAR",
+   "description": "Suffix direction description component of the feature name"
+  },
+  {
+   "name": "SUFTYPABRV",
+   "type": "VARCHAR",
+   "description": "Suffix type description component of the feature name"
+  },
+  {
+   "name": "SUFQUALABR",
+   "type": "VARCHAR",
+   "description": "Suffix qualifier description component of the feature name"
+  },
+  {
+   "name": "PREDIR",
+   "type": "VARCHAR",
+   "description": "Prefix direction code component of the feature name. Numeric code indicating the Direction stored in the Feature Name Standardizer Direction table."
+  },
+  {
+   "name": "PRETYP",
+   "type": "VARCHAR",
+   "description": "Prefix type code description component of the feature name. Numeric code indicating the Feature Type stored in the Feature Name Standardizer FEATURETYPES table."
+  },
+  {
+   "name": "PREQUAL",
+   "type": "VARCHAR",
+   "description": "Prefix qualifier code component of the feature name. Numeric code indicating the Qualifier stored in the Feature Name Standardizer QUALIFIER table."
+  },
+  {
+   "name": "SUFDIR",
+   "type": "VARCHAR",
+   "description": "Suffix direction code component of the feature name. Numeric code indicating the Direction stored in the Feature Name Standardizer DIRECTION table."
+  },
+  {
+   "name": "SUFTYP",
+   "type": "VARCHAR",
+   "description": "Suffix type code description component of the feature name. Numeric code indicating the Feature Type stored in the Feature Name Standardizer FEATURETYPES table."
+  },
+  {
+   "name": "SUFQUAL",
+   "type": "VARCHAR",
+   "description": "Suffix qualifier code component of the feature name. Numeric code indicating the Direction stored in the Feature Name Standardizer DIRECTION table."
+  },
+  {
+   "name": "LINEARID",
+   "type": "VARCHAR",
+   "description": "Linear feature identifier"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "PAFLAG",
+   "type": "VARCHAR",
+   "description": "Primary/alternate flag"
+  }
+ ],
+ "example": {
+  "TLID": 68081187,
+  "FULLNAME": "Rd 57",
+  "NAME": "57",
+  "PREDIRABRV": null,
+  "PRETYPABRV": "Rd",
+  "PREQUALABR": null,
+  "SUFDIRABRV": null,
+  "SUFTYPABRV": null,
+  "SUFQUALABR": null,
+  "PREDIR": null,
+  "PRETYP": "531",
+  "PREQUAL": null,
+  "SUFDIR": null,
+  "SUFTYP": null,
+  "SUFQUAL": null,
+  "LINEARID": "1102215183394",
+  "MTFCC": "S1200",
+  "PAFLAG": "A"
+ },
+ "files": [
+  {
+   "area": "10001",
+   "path": "FEATNAMES/state=10/county=001/tl_2026_10001_featnames.parquet",
+   "rows": 23198,
+   "bytes": 267777,
+   "sha256": "178058d8ac762f9fbae17acd657b224b51c0585326bdcab5b4528e6abe4594f5",
+   "built_at": "2027-01-01T09:01:38+00:00",
+   "source": "tl_2026_10001_featnames.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10003",
+   "path": "FEATNAMES/state=10/county=003/tl_2026_10003_featnames.parquet",
+   "rows": 42895,
+   "bytes": 509263,
+   "sha256": "8a874762dcdcd2c7d5632cfb2d584cce4448bd4fb1bd9ea8a780bd12fe70ec8d",
+   "built_at": "2027-01-01T09:01:39+00:00",
+   "source": "tl_2026_10003_featnames.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10005",
+   "path": "FEATNAMES/state=10/county=005/tl_2026_10005_featnames.parquet",
+   "rows": 50731,
+   "bytes": 570447,
+   "sha256": "d317fed3282a3efffc536c0e0a6d0b7d27a6f5ee024300db4756253ca28e7e0b",
+   "built_at": "2027-01-01T09:01:39+00:00",
+   "source": "tl_2026_10005_featnames.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "44001",
+   "path": "FEATNAMES/state=44/county=001/tl_2026_44001_featnames.parquet",
+   "rows": 4688,
+   "bytes": 54829,
+   "sha256": "f9a3f329f23e0d64b747fb17f3f6b0130c79224c318d8e2f9c53278f8d7647a6",
+   "built_at": "2027-01-01T09:01:38+00:00",
+   "source": "tl_2026_44001_featnames.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44003",
+   "path": "FEATNAMES/state=44/county=003/tl_2026_44003_featnames.parquet",
+   "rows": 20046,
+   "bytes": 211332,
+   "sha256": "b7e60aeda764ff0407860fe1e47f3acc8c2d24ff5ca27476081d6d08d2cef301",
+   "built_at": "2027-01-01T09:01:39+00:00",
+   "source": "tl_2026_44003_featnames.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44005",
+   "path": "FEATNAMES/state=44/county=005/tl_2026_44005_featnames.parquet",
+   "rows": 11312,
+   "bytes": 130661,
+   "sha256": "1ed7126dbcb0f5f5b3d9cddf3ab8c3cc7ac8061b279af6124221fd35fdc8921e",
+   "built_at": "2027-01-01T09:01:39+00:00",
+   "source": "tl_2026_44005_featnames.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44007",
+   "path": "FEATNAMES/state=44/county=007/tl_2026_44007_featnames.parquet",
+   "rows": 56677,
+   "bytes": 554116,
+   "sha256": "ae29297daaa7e79c068e18833a609392b1c11a1ecd593ae993f7a5c2946b08a4",
+   "built_at": "2027-01-01T09:01:40+00:00",
+   "source": "tl_2026_44007_featnames.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44009",
+   "path": "FEATNAMES/state=44/county=009/tl_2026_44009_featnames.parquet",
+   "rows": 24636,
+   "bytes": 247679,
+   "sha256": "f7ce778d7942caf064d087b5897e356d259e3ac61ee3380d7f510b8d38cbc923",
+   "built_at": "2027-01-01T09:01:40+00:00",
+   "source": "tl_2026_44009_featnames.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "78010",
+   "path": "FEATNAMES/state=78/county=010/tl_2026_78010_featnames.parquet",
+   "rows": 16153,
+   "bytes": 112223,
+   "sha256": "8af6c81818a3e0dabe782471df454081599d20cf8b2b3dadfe5838e4de3c1576",
+   "built_at": "2027-01-01T09:01:40+00:00",
+   "source": "tl_2026_78010_featnames.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "78020",
+   "path": "FEATNAMES/state=78/county=020/tl_2026_78020_featnames.parquet",
+   "rows": 2804,
+   "bytes": 24978,
+   "sha256": "531933edbaf6cdc906ef9dc3d5ee1e34571f239f2a034e30f8f773172ae9b63b",
+   "built_at": "2027-01-01T09:01:40+00:00",
+   "source": "tl_2026_78020_featnames.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "78030",
+   "path": "FEATNAMES/state=78/county=030/tl_2026_78030_featnames.parquet",
+   "rows": 9131,
+   "bytes": 75404,
+   "sha256": "340263783b68692ad334ea3b09e0f2b380ef75738ff35473c73ded3901d06dd2",
+   "built_at": "2027-01-01T09:01:40+00:00",
+   "source": "tl_2026_78030_featnames.zip",
+   "modified": "2026-10-06 19:34"
+  }
+ ]
+}

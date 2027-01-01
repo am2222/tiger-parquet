@@ -1,0 +1,665 @@
+{
+ "layer": "CD",
+ "year": 2026,
+ "title": "Congressional districts",
+ "description": "Districts of the U.S. House of Representatives.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/CD/",
+ "expected_files": 56,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS)code"
+  },
+  {
+   "name": "CD120FP",
+   "type": "VARCHAR",
+   "description": "120th congressional district Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "120th congressional district identifier, a concatenation of state Federal Information Processing Series (FIPS) code and the 120th congressional district FIPS code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified 120th congressional district identifier; a concatenation of census survey summary level information with the 120th congressional district identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for congressional district"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for congressional district"
+  },
+  {
+   "name": "CDSESSN",
+   "type": "VARCHAR",
+   "description": "120th congressional session code"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "01",
+  "CD120FP": "01",
+  "GEOID": "0101",
+  "GEOIDFQ": "5002000US0101",
+  "NAMELSAD": "Congressional District 1",
+  "LSAD": "C2",
+  "CDSESSN": "120",
+  "MTFCC": "G5200",
+  "FUNCSTAT": "N",
+  "ALAND": 12154551080,
+  "AWATER": 2259534687,
+  "INTPTLAT": "+30.4903481",
+  "INTPTLON": "-087.8709147"
+ },
+ "files": [
+  {
+   "area": "01",
+   "path": "CD/state=01/tl_2026_01_cd120.parquet",
+   "rows": 7,
+   "bytes": 689586,
+   "sha256": "64f44022298abe7c4d6da38c3dd1aea20ebe361fcc9354fc33b44f863fa9012a",
+   "built_at": "2027-01-01T09:02:34+00:00",
+   "source": "tl_2026_01_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "02",
+   "path": "CD/state=02/tl_2026_02_cd120.parquet",
+   "rows": 1,
+   "bytes": 205367,
+   "sha256": "3c287e56fa4be29ad018083d4564c24f8538f4343bf8f3ae481c21f0638067eb",
+   "built_at": "2027-01-01T09:02:34+00:00",
+   "source": "tl_2026_02_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "04",
+   "path": "CD/state=04/tl_2026_04_cd120.parquet",
+   "rows": 9,
+   "bytes": 686872,
+   "sha256": "e51a5538c27bcfda7784f7a12284d28cafd281d2aa42931f82a2ecbed6550fa3",
+   "built_at": "2027-01-01T09:02:34+00:00",
+   "source": "tl_2026_04_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "05",
+   "path": "CD/state=05/tl_2026_05_cd120.parquet",
+   "rows": 4,
+   "bytes": 789148,
+   "sha256": "be3709dca612401504f716beeb9fc08952ec91d9c3b7299c2868cced52b2e4dd",
+   "built_at": "2027-01-01T09:02:34+00:00",
+   "source": "tl_2026_05_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "06",
+   "path": "CD/state=06/tl_2026_06_cd120.parquet",
+   "rows": 52,
+   "bytes": 3984050,
+   "sha256": "4724304b7ccc528de9196533cced741961722ce5b5a4482fc93c88976327a1fb",
+   "built_at": "2027-01-01T09:02:35+00:00",
+   "source": "tl_2026_06_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "08",
+   "path": "CD/state=08/tl_2026_08_cd120.parquet",
+   "rows": 8,
+   "bytes": 572865,
+   "sha256": "6a14978ab89690ea8976d78f436c1f28edd2e28de60c66fbd973b676403ccfa8",
+   "built_at": "2027-01-01T09:02:35+00:00",
+   "source": "tl_2026_08_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "09",
+   "path": "CD/state=09/tl_2026_09_cd120.parquet",
+   "rows": 6,
+   "bytes": 211138,
+   "sha256": "cc7f99df69747a7998c98c950897f6880c5879dff8e8d4f0558171cde44a4d6c",
+   "built_at": "2027-01-01T09:02:35+00:00",
+   "source": "tl_2026_09_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "10",
+   "path": "CD/state=10/tl_2026_10_cd120.parquet",
+   "rows": 1,
+   "bytes": 75449,
+   "sha256": "06184e70c3cea636991443e27fe7f45527783c5b2313c74e13b3c07bc2dbedc2",
+   "built_at": "2027-01-01T09:02:35+00:00",
+   "source": "tl_2026_10_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "11",
+   "path": "CD/state=11/tl_2026_11_cd120.parquet",
+   "rows": 1,
+   "bytes": 98798,
+   "sha256": "8619bf465bb3dfdd9291aa748f681418eda66eba09d94b4fb99786755e075e71",
+   "built_at": "2027-01-01T09:02:35+00:00",
+   "source": "tl_2026_11_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "12",
+   "path": "CD/state=12/tl_2026_12_cd120.parquet",
+   "rows": 28,
+   "bytes": 1005279,
+   "sha256": "f286185b9eea938f57331a39e68451cf8ce1729e9ac1ccf78f77ef9199b74b70",
+   "built_at": "2027-01-01T09:02:36+00:00",
+   "source": "tl_2026_12_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "13",
+   "path": "CD/state=13/tl_2026_13_cd120.parquet",
+   "rows": 14,
+   "bytes": 1697639,
+   "sha256": "bead239ba9018e0957a4b7ca018ff6eaa4b795b9df89298acee4ce4f64031a4e",
+   "built_at": "2027-01-01T09:02:36+00:00",
+   "source": "tl_2026_13_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "15",
+   "path": "CD/state=15/tl_2026_15_cd120.parquet",
+   "rows": 2,
+   "bytes": 85471,
+   "sha256": "eeda8fe5a0a732cb7530c62774bad1c9dc6e3d0dd5fb4f730f5295a10bbdeafa",
+   "built_at": "2027-01-01T09:02:36+00:00",
+   "source": "tl_2026_15_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "16",
+   "path": "CD/state=16/tl_2026_16_cd120.parquet",
+   "rows": 2,
+   "bytes": 668802,
+   "sha256": "fe28c11c07c0f65f4267ef8c1cfb8c617fb3369e09c0ab7a95f3b86b132afc4c",
+   "built_at": "2027-01-01T09:02:36+00:00",
+   "source": "tl_2026_16_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "17",
+   "path": "CD/state=17/tl_2026_17_cd120.parquet",
+   "rows": 18,
+   "bytes": 1342290,
+   "sha256": "9c18e97c61c73ab1d6fb0d41f057bb8c4958840d88fb32b01d5697f5fa61bd95",
+   "built_at": "2027-01-01T09:02:36+00:00",
+   "source": "tl_2026_17_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "18",
+   "path": "CD/state=18/tl_2026_18_cd120.parquet",
+   "rows": 9,
+   "bytes": 432466,
+   "sha256": "80a1a5eff437b5db02c0d0cfe8ff63c0ce46838d18b099456d56b2172dc04a18",
+   "built_at": "2027-01-01T09:02:37+00:00",
+   "source": "tl_2026_18_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "19",
+   "path": "CD/state=19/tl_2026_19_cd120.parquet",
+   "rows": 4,
+   "bytes": 470259,
+   "sha256": "862582b9b3e4b7bed916dc36550d55faa22bad0e3e81e75d0f3cd58ca5cc025c",
+   "built_at": "2027-01-01T09:02:37+00:00",
+   "source": "tl_2026_19_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "20",
+   "path": "CD/state=20/tl_2026_20_cd120.parquet",
+   "rows": 4,
+   "bytes": 369521,
+   "sha256": "2d8d2f3030de76447d599800a3528be3e30fe584e2f84596dd2b6e2a6de04404",
+   "built_at": "2027-01-01T09:02:37+00:00",
+   "source": "tl_2026_20_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "21",
+   "path": "CD/state=21/tl_2026_21_cd120.parquet",
+   "rows": 6,
+   "bytes": 1049678,
+   "sha256": "4e8d5b590a76bbb44d3d0c3119e121fb169c5cd8a9a39ae84a319e584ee76842",
+   "built_at": "2027-01-01T09:02:37+00:00",
+   "source": "tl_2026_21_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "22",
+   "path": "CD/state=22/tl_2026_22_cd120.parquet",
+   "rows": 6,
+   "bytes": 1004428,
+   "sha256": "84c5a907125b6911bcc90dce0844c61f6d16da370fd4a82ad95773f8a4b1d15c",
+   "built_at": "2027-01-01T09:02:37+00:00",
+   "source": "tl_2026_22_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "23",
+   "path": "CD/state=23/tl_2026_23_cd120.parquet",
+   "rows": 2,
+   "bytes": 346390,
+   "sha256": "90b5a1e9bc3acb388eaa3c2f3071320f48916eed4f3e7d340d3e05a621e59ff0",
+   "built_at": "2027-01-01T09:02:37+00:00",
+   "source": "tl_2026_23_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "24",
+   "path": "CD/state=24/tl_2026_24_cd120.parquet",
+   "rows": 8,
+   "bytes": 693536,
+   "sha256": "f05b3b130a773e6341b204c221879a4fb5e870de4a8aef7077535af4fb5f928e",
+   "built_at": "2027-01-01T09:02:37+00:00",
+   "source": "tl_2026_24_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "25",
+   "path": "CD/state=25/tl_2026_25_cd120.parquet",
+   "rows": 9,
+   "bytes": 431927,
+   "sha256": "d658370e976f2deff320584c2bac32c33dccadd265664fbd30a488f5bd8f9f70",
+   "built_at": "2027-01-01T09:02:38+00:00",
+   "source": "tl_2026_25_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "26",
+   "path": "CD/state=26/tl_2026_26_cd120.parquet",
+   "rows": 13,
+   "bytes": 361621,
+   "sha256": "b3d2595ed2ec8aa708208104ac886efd1c101279c8ab1bcb3d300afbb85e291b",
+   "built_at": "2027-01-01T09:02:38+00:00",
+   "source": "tl_2026_26_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "27",
+   "path": "CD/state=27/tl_2026_27_cd120.parquet",
+   "rows": 8,
+   "bytes": 880715,
+   "sha256": "76e2b297b047f882ee52cea6243188055c15fa8fe74e4cb12e45c092ff4b8a53",
+   "built_at": "2027-01-01T09:02:38+00:00",
+   "source": "tl_2026_27_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "28",
+   "path": "CD/state=28/tl_2026_28_cd120.parquet",
+   "rows": 4,
+   "bytes": 587928,
+   "sha256": "9641648b556fd46b5bae4d8c1b678fd4bd0196575ae69815ae5d3cef34d0a7f5",
+   "built_at": "2027-01-01T09:02:38+00:00",
+   "source": "tl_2026_28_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "29",
+   "path": "CD/state=29/tl_2026_29_cd120.parquet",
+   "rows": 8,
+   "bytes": 684588,
+   "sha256": "1544760bdacb5f1e057f9095adc20e0c8f12fc7f854c6b847d56ec55df90c92d",
+   "built_at": "2027-01-01T09:02:39+00:00",
+   "source": "tl_2026_29_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "30",
+   "path": "CD/state=30/tl_2026_30_cd120.parquet",
+   "rows": 2,
+   "bytes": 649523,
+   "sha256": "6c37c7517c88ed7ca9a5a7257b5626e5dcea6c4110b573d3f8c5cfce800dc04a",
+   "built_at": "2027-01-01T09:02:39+00:00",
+   "source": "tl_2026_30_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "31",
+   "path": "CD/state=31/tl_2026_31_cd120.parquet",
+   "rows": 3,
+   "bytes": 295431,
+   "sha256": "d080346ec534f1cf8af01dd2f8c6d5f7c65af23dd61c5748f6d3155a800a435a",
+   "built_at": "2027-01-01T09:02:39+00:00",
+   "source": "tl_2026_31_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "32",
+   "path": "CD/state=32/tl_2026_32_cd120.parquet",
+   "rows": 4,
+   "bytes": 272309,
+   "sha256": "2d90997105a2b9d7fc7b8edc526b19cded4625e55df00a2d5dce1baf8b8cd032",
+   "built_at": "2027-01-01T09:02:39+00:00",
+   "source": "tl_2026_32_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "33",
+   "path": "CD/state=33/tl_2026_33_cd120.parquet",
+   "rows": 3,
+   "bytes": 289463,
+   "sha256": "370bde94cb214cb06068a23ca59db3ad868195192bcb0109a5e78783fcfb6935",
+   "built_at": "2027-01-01T09:02:39+00:00",
+   "source": "tl_2026_33_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "34",
+   "path": "CD/state=34/tl_2026_34_cd120.parquet",
+   "rows": 12,
+   "bytes": 807097,
+   "sha256": "96605848c689a68df06cbccfd9c298d54fd38676dfedcd1ddf1e43585906beef",
+   "built_at": "2027-01-01T09:02:39+00:00",
+   "source": "tl_2026_34_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "35",
+   "path": "CD/state=35/tl_2026_35_cd120.parquet",
+   "rows": 3,
+   "bytes": 298224,
+   "sha256": "ea661f3ca8e26262d928f6e424ec20ada7fe36b49d752ef0e2183164667b10d2",
+   "built_at": "2027-01-01T09:02:39+00:00",
+   "source": "tl_2026_35_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "36",
+   "path": "CD/state=36/tl_2026_36_cd120.parquet",
+   "rows": 26,
+   "bytes": 676986,
+   "sha256": "aa65f2deadafc892bc0034d7910ba4f9c1b4d477d76c4c7f0a02293f23419a83",
+   "built_at": "2027-01-01T09:02:39+00:00",
+   "source": "tl_2026_36_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "37",
+   "path": "CD/state=37/tl_2026_37_cd120.parquet",
+   "rows": 14,
+   "bytes": 2039032,
+   "sha256": "9661982ee7983aa7e1c4c4aaa85159d6b0aba78d5ffdf4a0dd89e80897a41288",
+   "built_at": "2027-01-01T09:02:40+00:00",
+   "source": "tl_2026_37_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "38",
+   "path": "CD/state=38/tl_2026_38_cd120.parquet",
+   "rows": 1,
+   "bytes": 386032,
+   "sha256": "7a2c7bae8e886a52f3d711f2103b1d7df218cc8d6eda3809917ccbc9de59ca68",
+   "built_at": "2027-01-01T09:02:40+00:00",
+   "source": "tl_2026_38_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "39",
+   "path": "CD/state=39/tl_2026_39_cd120.parquet",
+   "rows": 15,
+   "bytes": 834316,
+   "sha256": "91ac8b6d103f6f030c493661866078c290650bff5feb7f316ee1dbcafd4a207d",
+   "built_at": "2027-01-01T09:02:40+00:00",
+   "source": "tl_2026_39_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "40",
+   "path": "CD/state=40/tl_2026_40_cd120.parquet",
+   "rows": 5,
+   "bytes": 593812,
+   "sha256": "d96cb2c07d73ca218fc91cfd362cf74dd9b8cf39f8155fb5868c618b1c55aa13",
+   "built_at": "2027-01-01T09:02:40+00:00",
+   "source": "tl_2026_40_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "41",
+   "path": "CD/state=41/tl_2026_41_cd120.parquet",
+   "rows": 6,
+   "bytes": 843797,
+   "sha256": "183526495c90799bc266b0b65c960485e6b7fac675f17221992926c7a5149a57",
+   "built_at": "2027-01-01T09:02:41+00:00",
+   "source": "tl_2026_41_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "42",
+   "path": "CD/state=42/tl_2026_42_cd120.parquet",
+   "rows": 17,
+   "bytes": 1076257,
+   "sha256": "f0faf82085ba760a033624a4310016febfbe33d6dc91c00238eab376c445b1e2",
+   "built_at": "2027-01-01T09:02:41+00:00",
+   "source": "tl_2026_42_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "44",
+   "path": "CD/state=44/tl_2026_44_cd120.parquet",
+   "rows": 2,
+   "bytes": 84727,
+   "sha256": "bf93c680458f8e166f3aa425ca42f7d94c3f82e80b7dc8f0d662ed0d54809e10",
+   "built_at": "2027-01-01T09:02:41+00:00",
+   "source": "tl_2026_44_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "45",
+   "path": "CD/state=45/tl_2026_45_cd120.parquet",
+   "rows": 7,
+   "bytes": 1173067,
+   "sha256": "17a901cd6b3a5615a54a51fc8e488cb2d8296eafdaf380a342ea10eaa89ac6ef",
+   "built_at": "2027-01-01T09:02:41+00:00",
+   "source": "tl_2026_45_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "46",
+   "path": "CD/state=46/tl_2026_46_cd120.parquet",
+   "rows": 1,
+   "bytes": 237837,
+   "sha256": "f528493f56d82822c1d834c89794454bb57ea5403324feb00d09bc3b9e3c63b6",
+   "built_at": "2027-01-01T09:02:41+00:00",
+   "source": "tl_2026_46_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "47",
+   "path": "CD/state=47/tl_2026_47_cd120.parquet",
+   "rows": 9,
+   "bytes": 1386088,
+   "sha256": "fc368990884292aa9023bbdde1caf04e396f6ee89e7b8836a95ca2d4dc10a612",
+   "built_at": "2027-01-01T09:02:41+00:00",
+   "source": "tl_2026_47_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "48",
+   "path": "CD/state=48/tl_2026_48_cd120.parquet",
+   "rows": 38,
+   "bytes": 4194315,
+   "sha256": "d67d8b4370b85bf4764ec723a42e5399cddca2b801fa0efc5a26c75f79328138",
+   "built_at": "2027-01-01T09:02:42+00:00",
+   "source": "tl_2026_48_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "49",
+   "path": "CD/state=49/tl_2026_49_cd120.parquet",
+   "rows": 4,
+   "bytes": 368421,
+   "sha256": "e69f933467d6be8b895f57f3f09d6e3456cc3b95ed76d7f0971e2a537118eebc",
+   "built_at": "2027-01-01T09:02:41+00:00",
+   "source": "tl_2026_49_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "50",
+   "path": "CD/state=50/tl_2026_50_cd120.parquet",
+   "rows": 1,
+   "bytes": 153846,
+   "sha256": "bc65caf7a85143fd8856365acbf4f322dbbe7dacf058822db6694dcb43b7ddbd",
+   "built_at": "2027-01-01T09:02:42+00:00",
+   "source": "tl_2026_50_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "51",
+   "path": "CD/state=51/tl_2026_51_cd120.parquet",
+   "rows": 11,
+   "bytes": 1811743,
+   "sha256": "f94beeb4d01611b21ffb0398248558abfa5c7a6460f2a8ffb668043e8b2b8f10",
+   "built_at": "2027-01-01T09:02:42+00:00",
+   "source": "tl_2026_51_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "53",
+   "path": "CD/state=53/tl_2026_53_cd120.parquet",
+   "rows": 10,
+   "bytes": 590239,
+   "sha256": "7ea1658c56365925fc5be6cf7b0ed448f2a0e41ab9e43da5074e9c91993e2d80",
+   "built_at": "2027-01-01T09:02:42+00:00",
+   "source": "tl_2026_53_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "54",
+   "path": "CD/state=54/tl_2026_54_cd120.parquet",
+   "rows": 2,
+   "bytes": 547393,
+   "sha256": "ee6a45382c6d7021bdf617f3cd62ef742a2cbb52b3a1ffdf215133bbd53a29af",
+   "built_at": "2027-01-01T09:02:42+00:00",
+   "source": "tl_2026_54_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "55",
+   "path": "CD/state=55/tl_2026_55_cd120.parquet",
+   "rows": 8,
+   "bytes": 527041,
+   "sha256": "860987b481e456ca935ff4e861ed7f7284dc71684574527daaf11834fe23c52c",
+   "built_at": "2027-01-01T09:02:42+00:00",
+   "source": "tl_2026_55_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "56",
+   "path": "CD/state=56/tl_2026_56_cd120.parquet",
+   "rows": 1,
+   "bytes": 95870,
+   "sha256": "f9dcb0d1c4b66a1059f2cd1ecd0f9ad4936148178d1c435fd93b8f37a043d9fe",
+   "built_at": "2027-01-01T09:02:43+00:00",
+   "source": "tl_2026_56_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "60",
+   "path": "CD/state=60/tl_2026_60_cd120.parquet",
+   "rows": 1,
+   "bytes": 12930,
+   "sha256": "97211e9933dbea90a1627fbe822deea8e6bfa0384a31d0a098a99e43c23c5604",
+   "built_at": "2027-01-01T09:02:43+00:00",
+   "source": "tl_2026_60_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "66",
+   "path": "CD/state=66/tl_2026_66_cd120.parquet",
+   "rows": 1,
+   "bytes": 14405,
+   "sha256": "fd85c0ee2437026491d8524c136326539292f33234c53980cf616f234d6b6902",
+   "built_at": "2027-01-01T09:02:43+00:00",
+   "source": "tl_2026_66_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "69",
+   "path": "CD/state=69/tl_2026_69_cd120.parquet",
+   "rows": 1,
+   "bytes": 17269,
+   "sha256": "e501d20021cb709dbad5ca409e6a41af41beb6e36f20d50943d8e5eef2290e5a",
+   "built_at": "2027-01-01T09:02:43+00:00",
+   "source": "tl_2026_69_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "72",
+   "path": "CD/state=72/tl_2026_72_cd120.parquet",
+   "rows": 1,
+   "bytes": 28137,
+   "sha256": "85bce19d102382fcb906b39756f34e3650f782b3a7520c2da82954994df1d6e1",
+   "built_at": "2027-01-01T09:02:43+00:00",
+   "source": "tl_2026_72_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  },
+  {
+   "area": "78",
+   "path": "CD/state=78/tl_2026_78_cd120.parquet",
+   "rows": 1,
+   "bytes": 12987,
+   "sha256": "28b072179dfe232a58807b06dc60f40a9d16b076c41b18023dcb76bbc4aa6c65",
+   "built_at": "2027-01-01T09:02:43+00:00",
+   "source": "tl_2026_78_cd120.zip",
+   "modified": "2026-11-09 15:30"
+  }
+ ]
+}

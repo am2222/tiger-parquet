@@ -1,0 +1,161 @@
+{
+ "layer": "ROADS",
+ "year": 2026,
+ "title": "All roads",
+ "description": "Every road, street and trail. A road in two counties is listed in both.",
+ "key": [
+  "LINEARID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/ROADS/",
+ "expected_files": 3233,
+ "columns": [
+  {
+   "name": "LINEARID",
+   "type": "VARCHAR",
+   "description": "Linear feature identifier"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix qualifier, prefix direction, prefix type, base name, suffix type, suffix direction, and suffix qualifier (as available) with a space between each expanded text field"
+  },
+  {
+   "name": "RTTYP",
+   "type": "VARCHAR",
+   "description": "Route type code"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "LINEARID": "11010865892563",
+  "FULLNAME": "Dry Creek Rd",
+  "RTTYP": "M",
+  "MTFCC": "S1400"
+ },
+ "files": [
+  {
+   "area": "10001",
+   "path": "ROADS/state=10/county=001/tl_2026_10001_roads.parquet",
+   "rows": 5865,
+   "bytes": 1228709,
+   "sha256": "eff8d9f293162d34e7d144f73dcb3bbc2e9f17e08e69da9850b49f3db7c9fd46",
+   "built_at": "2027-01-01T09:01:32+00:00",
+   "source": "tl_2026_10001_roads.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10003",
+   "path": "ROADS/state=10/county=003/tl_2026_10003_roads.parquet",
+   "rows": 13182,
+   "bytes": 2619415,
+   "sha256": "b787d9528c446a31344a49a8f8d505ae181fade9c672186cc26b0f1630dc2393",
+   "built_at": "2027-01-01T09:01:32+00:00",
+   "source": "tl_2026_10003_roads.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10005",
+   "path": "ROADS/state=10/county=005/tl_2026_10005_roads.parquet",
+   "rows": 14343,
+   "bytes": 2783887,
+   "sha256": "ff937882f19413f21cf391862b809861bcc1b99179c6d86ea67367b88c465002",
+   "built_at": "2027-01-01T09:01:33+00:00",
+   "source": "tl_2026_10005_roads.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "44001",
+   "path": "ROADS/state=44/county=001/tl_2026_44001_roads.parquet",
+   "rows": 1495,
+   "bytes": 206673,
+   "sha256": "e09d164fad71005e855b541eb9a90a706dc87dcb94a1831d3b330d6dae856a83",
+   "built_at": "2027-01-01T09:01:32+00:00",
+   "source": "tl_2026_44001_roads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "44003",
+   "path": "ROADS/state=44/county=003/tl_2026_44003_roads.parquet",
+   "rows": 5579,
+   "bytes": 1065612,
+   "sha256": "415fd7526959ceac30d86c7e07f25a45c1c9a0e3250b72dccab232c916bc074f",
+   "built_at": "2027-01-01T09:01:33+00:00",
+   "source": "tl_2026_44003_roads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "44005",
+   "path": "ROADS/state=44/county=005/tl_2026_44005_roads.parquet",
+   "rows": 3745,
+   "bytes": 650200,
+   "sha256": "7a9ace5fc39c31134b140b94d64c2c76b3b9eba6f0fcbf28f471d0c5dfd35634",
+   "built_at": "2027-01-01T09:01:33+00:00",
+   "source": "tl_2026_44005_roads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "44007",
+   "path": "ROADS/state=44/county=007/tl_2026_44007_roads.parquet",
+   "rows": 13141,
+   "bytes": 1907989,
+   "sha256": "aa4dbe5fd17695a7d4d2810f753f392250cc2839fb50d685a51daf7f0cc1804b",
+   "built_at": "2027-01-01T09:01:33+00:00",
+   "source": "tl_2026_44007_roads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "44009",
+   "path": "ROADS/state=44/county=009/tl_2026_44009_roads.parquet",
+   "rows": 6712,
+   "bytes": 1304667,
+   "sha256": "54f316f9f406001d9b55d0c8566426adf0e2a3f9c7ca4acee3ebeb578aa0aee7",
+   "built_at": "2027-01-01T09:01:33+00:00",
+   "source": "tl_2026_44009_roads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "78010",
+   "path": "ROADS/state=78/county=010/tl_2026_78010_roads.parquet",
+   "rows": 7080,
+   "bytes": 954466,
+   "sha256": "fa673060511e25b5fcfedcef3592f13ffb0684f59e58092535e9a6172ff4ffbd",
+   "built_at": "2027-01-01T09:01:33+00:00",
+   "source": "tl_2026_78010_roads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "78020",
+   "path": "ROADS/state=78/county=020/tl_2026_78020_roads.parquet",
+   "rows": 1194,
+   "bytes": 259513,
+   "sha256": "9d58e30736b29a3b92267712804ecfcec5510761d12368714005178103495db8",
+   "built_at": "2027-01-01T09:01:34+00:00",
+   "source": "tl_2026_78020_roads.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "78030",
+   "path": "ROADS/state=78/county=030/tl_2026_78030_roads.parquet",
+   "rows": 4072,
+   "bytes": 625762,
+   "sha256": "21f76f277cf580221fc9c426ce61b574f3ebdbe48d0c8a5aba94d4754806e542",
+   "built_at": "2027-01-01T09:01:34+00:00",
+   "source": "tl_2026_78030_roads.zip",
+   "modified": "2026-10-06 19:34"
+  }
+ ]
+}

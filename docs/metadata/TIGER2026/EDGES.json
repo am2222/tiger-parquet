@@ -1,0 +1,317 @@
+{
+ "layer": "EDGES",
+ "year": 2026,
+ "title": "All edges",
+ "description": "Every line in TIGER: roads, rails, water and boundaries. An edge between two counties is listed in both.",
+ "key": [
+  "TLID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/EDGES/",
+ "expected_files": 3235,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "COUNTYFP",
+   "type": "VARCHAR",
+   "description": "Current county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "TLID",
+   "type": "BIGINT",
+   "description": "Permanent edge ID"
+  },
+  {
+   "name": "TFIDL",
+   "type": "BIGINT",
+   "description": "Permanent face ID on the left of the edge"
+  },
+  {
+   "name": "TFIDR",
+   "type": "BIGINT",
+   "description": "Permanent face ID on the right of the edge"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code of the primary feature for the edge"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix qualifier, prefix direction, prefix type, base name, suffix type, suffix direction, and suffix qualifier (as available) with a space between each expanded text field"
+  },
+  {
+   "name": "SMID",
+   "type": "VARCHAR",
+   "description": "Spatial metadata identifier"
+  },
+  {
+   "name": "LFROMADD",
+   "type": "VARCHAR",
+   "description": "From house number associated with the most inclusive address range on the left side of the edge"
+  },
+  {
+   "name": "LTOADD",
+   "type": "VARCHAR",
+   "description": "To house number associated with the most inclusive address range on the left side of the edge"
+  },
+  {
+   "name": "RFROMADD",
+   "type": "VARCHAR",
+   "description": "From house number associated with the most inclusive address range on the right side of the edge"
+  },
+  {
+   "name": "RTOADD",
+   "type": "VARCHAR",
+   "description": "To house number associated with the most inclusive address range on the right side of the edge"
+  },
+  {
+   "name": "ZIPL",
+   "type": "VARCHAR",
+   "description": "ZIP code associated with the most inclusive address range on the left side"
+  },
+  {
+   "name": "ZIPR",
+   "type": "VARCHAR",
+   "description": "ZIP code associated with the most inclusive address range on the right side"
+  },
+  {
+   "name": "FEATCAT",
+   "type": "VARCHAR",
+   "description": "General feature classification category"
+  },
+  {
+   "name": "HYDROFLG",
+   "type": "VARCHAR",
+   "description": "Hydrography feature indicator"
+  },
+  {
+   "name": "RAILFLG",
+   "type": "VARCHAR",
+   "description": "Rail feature indicator"
+  },
+  {
+   "name": "ROADFLG",
+   "type": "VARCHAR",
+   "description": "Road feature indicator"
+  },
+  {
+   "name": "OLFFLG",
+   "type": "VARCHAR",
+   "description": "Other linear feature indicator"
+  },
+  {
+   "name": "PASSFLG",
+   "type": "VARCHAR",
+   "description": "Special passage flag"
+  },
+  {
+   "name": "EXTTYP",
+   "type": "VARCHAR",
+   "description": "Extension type"
+  },
+  {
+   "name": "TTYP",
+   "type": "VARCHAR",
+   "description": "Track type"
+  },
+  {
+   "name": "DECKEDROAD",
+   "type": "VARCHAR",
+   "description": "Decked road indicator"
+  },
+  {
+   "name": "ARTPATH",
+   "type": "VARCHAR",
+   "description": "Artificial path indicator"
+  },
+  {
+   "name": "PERSIST",
+   "type": "VARCHAR",
+   "description": "Hydrographic persistence flag"
+  },
+  {
+   "name": "GCSEFLG",
+   "type": "VARCHAR",
+   "description": "Short lines flag for geographic corridors"
+  },
+  {
+   "name": "OFFSETL",
+   "type": "VARCHAR",
+   "description": "Left offset flag"
+  },
+  {
+   "name": "OFFSETR",
+   "type": "VARCHAR",
+   "description": "Right offset flag"
+  },
+  {
+   "name": "TNIDF",
+   "type": "BIGINT",
+   "description": "From TIGER node identifier"
+  },
+  {
+   "name": "TNIDT",
+   "type": "BIGINT",
+   "description": "To TIGER node identifier"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "10",
+  "COUNTYFP": "001",
+  "TLID": 68046736,
+  "TFIDL": 211663118,
+  "TFIDR": 211550582,
+  "MTFCC": "P0001",
+  "FULLNAME": null,
+  "SMID": null,
+  "LFROMADD": null,
+  "LTOADD": null,
+  "RFROMADD": null,
+  "RTOADD": null,
+  "ZIPL": null,
+  "ZIPR": null,
+  "FEATCAT": null,
+  "HYDROFLG": "N",
+  "RAILFLG": "N",
+  "ROADFLG": "N",
+  "OLFFLG": "N",
+  "PASSFLG": null,
+  "EXTTYP": "N",
+  "TTYP": null,
+  "DECKEDROAD": null,
+  "ARTPATH": null,
+  "PERSIST": null,
+  "GCSEFLG": "N",
+  "OFFSETL": "N",
+  "OFFSETR": "N",
+  "TNIDF": 99153389,
+  "TNIDT": 99153390
+ },
+ "files": [
+  {
+   "area": "10001",
+   "path": "EDGES/state=10/county=001/tl_2026_10001_edges.parquet",
+   "rows": 19478,
+   "bytes": 2788164,
+   "sha256": "72aa6af3e6affc20ab7bdcd2748ed03537dcbe97a9cf1903e587149fb875abfd",
+   "built_at": "2027-01-01T09:01:33+00:00",
+   "source": "tl_2026_10001_edges.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10003",
+   "path": "EDGES/state=10/county=003/tl_2026_10003_edges.parquet",
+   "rows": 38849,
+   "bytes": 4627093,
+   "sha256": "5c76fb1cf02c4b7875d6584b133e247e38de4229cc68235a289e8c9acd35ce1c",
+   "built_at": "2027-01-01T09:01:33+00:00",
+   "source": "tl_2026_10003_edges.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10005",
+   "path": "EDGES/state=10/county=005/tl_2026_10005_edges.parquet",
+   "rows": 40277,
+   "bytes": 5655578,
+   "sha256": "8af0c5c0b4da2429f5c566fad6fd1aa9386bc7728230a7726f878f3d11ff768b",
+   "built_at": "2027-01-01T09:01:34+00:00",
+   "source": "tl_2026_10005_edges.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "44001",
+   "path": "EDGES/state=44/county=001/tl_2026_44001_edges.parquet",
+   "rows": 5062,
+   "bytes": 608020,
+   "sha256": "e5260d697617b585dde4f94195b53439306b86bd6fea2a3c235b52f009cd0fec",
+   "built_at": "2027-01-01T09:01:32+00:00",
+   "source": "tl_2026_44001_edges.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "44003",
+   "path": "EDGES/state=44/county=003/tl_2026_44003_edges.parquet",
+   "rows": 21920,
+   "bytes": 3117015,
+   "sha256": "7c422583adfecce91fbc2ae02793e253706f0d1e71a13f3f39f76e51b93ab49c",
+   "built_at": "2027-01-01T09:01:34+00:00",
+   "source": "tl_2026_44003_edges.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "44005",
+   "path": "EDGES/state=44/county=005/tl_2026_44005_edges.parquet",
+   "rows": 12762,
+   "bytes": 1981346,
+   "sha256": "08bf8779773bfe76143bfd6971974cc85e470c3a96a8aa3eabb5ad8020d66cef",
+   "built_at": "2027-01-01T09:01:34+00:00",
+   "source": "tl_2026_44005_edges.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "44007",
+   "path": "EDGES/state=44/county=007/tl_2026_44007_edges.parquet",
+   "rows": 59843,
+   "bytes": 7428983,
+   "sha256": "35ba19c72aafaaf44f4b870bce61bfb1d661c4b96dbb9e3fbcb241a8cf042aaa",
+   "built_at": "2027-01-01T09:01:35+00:00",
+   "source": "tl_2026_44007_edges.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "44009",
+   "path": "EDGES/state=44/county=009/tl_2026_44009_edges.parquet",
+   "rows": 27622,
+   "bytes": 4907692,
+   "sha256": "d4cfd279bb3331787ced17ffbf09d155c1accad66fe5389a2a70699fbe55ab8b",
+   "built_at": "2027-01-01T09:01:35+00:00",
+   "source": "tl_2026_44009_edges.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "78010",
+   "path": "EDGES/state=78/county=010/tl_2026_78010_edges.parquet",
+   "rows": 14518,
+   "bytes": 1561671,
+   "sha256": "1bf7bfed2defc0c7f77d5c99ebd5c44fe469447f7737bceb371465cf6ce5cad4",
+   "built_at": "2027-01-01T09:01:35+00:00",
+   "source": "tl_2026_78010_edges.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "78020",
+   "path": "EDGES/state=78/county=020/tl_2026_78020_edges.parquet",
+   "rows": 3150,
+   "bytes": 476981,
+   "sha256": "ec94b34d7d9e18be9a3a9734cc65b33fcd641f231cee75236fc80e9f00df2bee",
+   "built_at": "2027-01-01T09:01:34+00:00",
+   "source": "tl_2026_78020_edges.zip",
+   "modified": "2026-10-06 19:32"
+  },
+  {
+   "area": "78030",
+   "path": "EDGES/state=78/county=030/tl_2026_78030_edges.parquet",
+   "rows": 8436,
+   "bytes": 1156033,
+   "sha256": "0c5b2308f511892022b6386495a76c069b70e599e9bf522609ee78c439d4a087",
+   "built_at": "2027-01-01T09:01:35+00:00",
+   "source": "tl_2026_78030_edges.zip",
+   "modified": "2026-10-06 19:32"
+  }
+ ]
+}

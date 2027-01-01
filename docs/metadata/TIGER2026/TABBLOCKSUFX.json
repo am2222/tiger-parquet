@@ -1,0 +1,155 @@
+{
+ "layer": "TABBLOCKSUFX",
+ "year": 2026,
+ "title": "Current suffixed blocks",
+ "description": "2020 Census blocks, split with a suffix where a current boundary crosses them.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/TABBLOCKSUFX/",
+ "expected_files": 56,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "2020 Census state Federal Information Processing Series (FIPS) codes"
+  },
+  {
+   "name": "COUNTYFP",
+   "type": "VARCHAR",
+   "description": "2020 Census county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "TRACTCE",
+   "type": "VARCHAR",
+   "description": "2020 Census census tract code."
+  },
+  {
+   "name": "BLKGRPCE",
+   "type": "VARCHAR",
+   "description": "2020 Census block group number. A block group number of 0 represents a water block group."
+  },
+  {
+   "name": "STATEFP20",
+   "type": "VARCHAR",
+   "description": "2020 Census state Federal Information Processing Series (FIPS) codes"
+  },
+  {
+   "name": "COUNTYFP20",
+   "type": "VARCHAR",
+   "description": "2020 Census county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "TRACTCE20",
+   "type": "VARCHAR",
+   "description": "2020 Census census tract code."
+  },
+  {
+   "name": "BLOCKCE20",
+   "type": "VARCHAR",
+   "description": "2020 Census tabulation block number"
+  },
+  {
+   "name": "SUFFIXCE",
+   "type": "VARCHAR",
+   "description": "Current census block suffix, empty for a block that is not split"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Block identifier; a concatenation of Current Census state Federal Information Processing Series (FIPS) code, county FIPS code, census tract code, and tabulation block number"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully Qualified Block identifier; a concatenation of census survey summary level information with the GEOID20 block identifier code. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "2020 Census tabulation block name; a concatenation of 'Block', and the current tabulation block number"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current Census functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current Census land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current Census water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current Census latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current Census longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "10",
+  "COUNTYFP": "001",
+  "TRACTCE": "040100",
+  "BLKGRPCE": "1",
+  "STATEFP20": "10",
+  "COUNTYFP20": "001",
+  "TRACTCE20": "040100",
+  "BLOCKCE20": "1000",
+  "SUFFIXCE": null,
+  "GEOID": "100010401001000",
+  "GEOIDFQ": "1000000US100010401001000",
+  "NAME": "Block 1000",
+  "MTFCC": "G5040",
+  "FUNCSTAT": "S",
+  "ALAND": 748145,
+  "AWATER": 0,
+  "INTPTLAT": "+39.2349454",
+  "INTPTLON": "-075.6411354"
+ },
+ "files": [
+  {
+   "area": "10",
+   "path": "TABBLOCKSUFX/state=10/tl_2026_10_tabblocksufx.parquet",
+   "rows": 20469,
+   "bytes": 8558581,
+   "sha256": "1a5acb0e6574486685f254482ec6512ba62a93b5aee1dab1b3a23d879c809fc4",
+   "built_at": "2027-01-01T09:03:36+00:00",
+   "source": "tl_2026_10_tabblocksufx.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "48",
+   "path": "TABBLOCKSUFX/state=48/tl_2026_48_tabblocksufx.parquet",
+   "rows": 679302,
+   "bytes": 298157968,
+   "sha256": "95e1146ce225e05e62cfde546246a0ee9ecf79212d8d97219d9119bbd17e3e5a",
+   "built_at": "2027-01-01T09:03:54+00:00",
+   "source": "tl_2026_48_tabblocksufx.zip",
+   "modified": "2026-10-06 19:36"
+  }
+ ]
+}

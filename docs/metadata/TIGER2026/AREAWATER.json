@@ -1,0 +1,185 @@
+{
+ "layer": "AREAWATER",
+ "year": 2026,
+ "title": "Water areas",
+ "description": "Lakes, ponds, wide rivers and other water areas.",
+ "key": [
+  "HYDROID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/AREAWATER/",
+ "expected_files": 3235,
+ "columns": [
+  {
+   "name": "ANSICODE",
+   "type": "VARCHAR",
+   "description": "Current official code for the water body for use by federal agencies for data transfer and dissemination, if applicable"
+  },
+  {
+   "name": "HYDROID",
+   "type": "VARCHAR",
+   "description": "Area hydrography identifier"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix qualifier, prefix direction, prefix type, base name, suffix type, suffix direction, and suffix qualifier (as available) with a space between each expanded text field"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "ANSICODE": null,
+  "HYDROID": "11013853119655",
+  "FULLNAME": "Bennefield Br",
+  "MTFCC": "H3010",
+  "ALAND": 0,
+  "AWATER": 31065,
+  "INTPTLAT": "+39.2545748",
+  "INTPTLON": "-75.5309893"
+ },
+ "files": [
+  {
+   "area": "10001",
+   "path": "AREAWATER/state=10/county=001/tl_2026_10001_areawater.parquet",
+   "rows": 150,
+   "bytes": 277527,
+   "sha256": "6a951c180425704fda7ac682db65dc53e265605f34c38bc01a2a94b84ca043bf",
+   "built_at": "2027-01-01T09:01:43+00:00",
+   "source": "tl_2026_10001_areawater.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10003",
+   "path": "AREAWATER/state=10/county=003/tl_2026_10003_areawater.parquet",
+   "rows": 122,
+   "bytes": 284118,
+   "sha256": "16d228e60e98f6efb3f146e2f907e670c6e4e92be916ddb54fd5357d64de53dc",
+   "built_at": "2027-01-01T09:01:43+00:00",
+   "source": "tl_2026_10003_areawater.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10005",
+   "path": "AREAWATER/state=10/county=005/tl_2026_10005_areawater.parquet",
+   "rows": 356,
+   "bytes": 650953,
+   "sha256": "3440643669f366971ad5ba59404a8935e4e83bcebf2230c47b24c59f7cf92163",
+   "built_at": "2027-01-01T09:01:43+00:00",
+   "source": "tl_2026_10005_areawater.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "44001",
+   "path": "AREAWATER/state=44/county=001/tl_2026_44001_areawater.parquet",
+   "rows": 100,
+   "bytes": 171097,
+   "sha256": "1677a75da46564103f789a85a1579bc77b152d127fc2948068c923991de49fde",
+   "built_at": "2027-01-01T09:01:43+00:00",
+   "source": "tl_2026_44001_areawater.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44003",
+   "path": "AREAWATER/state=44/county=003/tl_2026_44003_areawater.parquet",
+   "rows": 661,
+   "bytes": 530280,
+   "sha256": "dc8710659c137ad999ecd23d786f19981b88919ca06a542546826e93360ad151",
+   "built_at": "2027-01-01T09:01:44+00:00",
+   "source": "tl_2026_44003_areawater.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44005",
+   "path": "AREAWATER/state=44/county=005/tl_2026_44005_areawater.parquet",
+   "rows": 376,
+   "bytes": 523620,
+   "sha256": "e20b2d43e585024b494e0241c9051b1705cfdffc3c74401008e9b4f3adbdbf64",
+   "built_at": "2027-01-01T09:01:44+00:00",
+   "source": "tl_2026_44005_areawater.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44007",
+   "path": "AREAWATER/state=44/county=007/tl_2026_44007_areawater.parquet",
+   "rows": 1903,
+   "bytes": 1290291,
+   "sha256": "c9c4efa03aff8c4e392abc1f5e8df37a0357494fab7e67950d0194cc3e903758",
+   "built_at": "2027-01-01T09:01:44+00:00",
+   "source": "tl_2026_44007_areawater.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44009",
+   "path": "AREAWATER/state=44/county=009/tl_2026_44009_areawater.parquet",
+   "rows": 1621,
+   "bytes": 1177823,
+   "sha256": "998b38a573b9268a5720804566dd2857a5cf6a0dd3c509916adb3e19306f2a4e",
+   "built_at": "2027-01-01T09:01:44+00:00",
+   "source": "tl_2026_44009_areawater.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78010",
+   "path": "AREAWATER/state=78/county=010/tl_2026_78010_areawater.parquet",
+   "rows": 76,
+   "bytes": 151873,
+   "sha256": "e2a9fa6742da15d1152677543889e0cf146f4a3e801e915fc37e9d3f5cf3ba54",
+   "built_at": "2027-01-01T09:01:44+00:00",
+   "source": "tl_2026_78010_areawater.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78020",
+   "path": "AREAWATER/state=78/county=020/tl_2026_78020_areawater.parquet",
+   "rows": 80,
+   "bytes": 129214,
+   "sha256": "de407cde079cee23da92b72eedce57d755d0fdee7904a62d6e5982f80782818d",
+   "built_at": "2027-01-01T09:01:44+00:00",
+   "source": "tl_2026_78020_areawater.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78030",
+   "path": "AREAWATER/state=78/county=030/tl_2026_78030_areawater.parquet",
+   "rows": 113,
+   "bytes": 246899,
+   "sha256": "eda7099268b8f73c9d06e5c21148132b2a4237d0ff782394d07bdce580542d52",
+   "built_at": "2027-01-01T09:01:44+00:00",
+   "source": "tl_2026_78030_areawater.zip",
+   "modified": "2026-10-06 19:31"
+  }
+ ]
+}

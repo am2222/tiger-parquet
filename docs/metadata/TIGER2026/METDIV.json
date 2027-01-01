@@ -1,0 +1,115 @@
+{
+ "layer": "METDIV",
+ "year": 2026,
+ "title": "Metropolitan divisions",
+ "description": "Divisions of the largest metropolitan areas.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/METDIV/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "CSAFP",
+   "type": "VARCHAR",
+   "description": "Current combined statistical area code"
+  },
+  {
+   "name": "CBSAFP",
+   "type": "VARCHAR",
+   "description": "Current metropolitan statistical area/micropolitan statistical area code"
+  },
+  {
+   "name": "METDIVFP",
+   "type": "VARCHAR",
+   "description": "Current metropolitan division code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Metropolitan division identifier; a concatenation of metropolitan statistical area/micropolitan statistical area code and metropolitan division code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified metropolitan division identifier; a concatenation of census survey summary level information with the metropolitan division identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current metropolitan division name"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for metropolitan division"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for metropolitan division"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "CSAFP": "122",
+  "CBSAFP": "12060",
+  "METDIVFP": "12054",
+  "GEOID": "1206012054",
+  "GEOIDFQ": "314M700US1206012054",
+  "NAME": "Atlanta-Sandy Springs-Roswell, GA",
+  "NAMELSAD": "Atlanta-Sandy Springs-Roswell, GA Metro Division",
+  "LSAD": "M3",
+  "MTFCC": "G3120",
+  "ALAND": 18052217553,
+  "AWATER": 302405047,
+  "INTPTLAT": "+33.6447810",
+  "INTPTLON": "-084.2951288"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "METDIV/tl_2026_us_metdiv.parquet",
+   "rows": 37,
+   "bytes": 2409798,
+   "sha256": "a063f4e57ec9ef0ef3e6a40d843dfbef110cc6e38497be75fcdee4ccd931a387",
+   "built_at": "2027-01-01T09:02:32+00:00",
+   "source": "tl_2026_us_metdiv.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

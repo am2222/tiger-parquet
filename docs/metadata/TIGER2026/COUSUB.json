@@ -1,0 +1,683 @@
+{
+ "layer": "COUSUB",
+ "year": 2026,
+ "title": "County subdivisions",
+ "description": "Towns, townships and other divisions of counties.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/COUSUB/",
+ "expected_files": 56,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "COUNTYFP",
+   "type": "VARCHAR",
+   "description": "Current county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "COUSUBFP",
+   "type": "VARCHAR",
+   "description": "Current county subdivision Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "COUSUBNS",
+   "type": "VARCHAR",
+   "description": "Current county subdivision GNIS code"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "County subdivision identifier, a concatenation of Current state Federal Information Processing Series (FIPS) code, county FIPS code, and county subdivision FIPS code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified county subdivision identifier; a concatenation of census survey summary level information with the county subdivision identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current county subdivision name"
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for county subdivision"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for county subdivision"
+  },
+  {
+   "name": "CLASSFP",
+   "type": "VARCHAR",
+   "description": "Current Federal Information Processing Series (FIPS) class code"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "01",
+  "COUNTYFP": "001",
+  "COUSUBFP": "90171",
+  "COUSUBNS": "00161593",
+  "GEOID": "0100190171",
+  "GEOIDFQ": "0600000US0100190171",
+  "NAME": "Autaugaville",
+  "NAMELSAD": "Autaugaville CCD",
+  "LSAD": "22",
+  "CLASSFP": "Z5",
+  "MTFCC": "G4040",
+  "FUNCSTAT": "S",
+  "ALAND": 478151747,
+  "AWATER": 13897905,
+  "INTPTLAT": "+32.4574129",
+  "INTPTLON": "-086.7290029"
+ },
+ "files": [
+  {
+   "area": "01",
+   "path": "COUSUB/state=01/tl_2026_01_cousub.parquet",
+   "rows": 390,
+   "bytes": 6119743,
+   "sha256": "e544620f89d2eb2240890285a7cd406a1245059a6a75da0d4cd9781a2db107f2",
+   "built_at": "2027-01-01T09:01:47+00:00",
+   "source": "tl_2026_01_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "02",
+   "path": "COUSUB/state=02/tl_2026_02_cousub.parquet",
+   "rows": 37,
+   "bytes": 1066461,
+   "sha256": "bd2818ae9e89b2e715bc697248611dfbdb824fe213a98e6da42c94bce7d0a54d",
+   "built_at": "2027-01-01T09:01:46+00:00",
+   "source": "tl_2026_02_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "04",
+   "path": "COUSUB/state=04/tl_2026_04_cousub.parquet",
+   "rows": 80,
+   "bytes": 2932745,
+   "sha256": "ae13952a82cf3bcc6bc6a43e2eacadfbdcb62b51f4fbbc1b2fb653c9cc0e917e",
+   "built_at": "2027-01-01T09:01:47+00:00",
+   "source": "tl_2026_04_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "05",
+   "path": "COUSUB/state=05/tl_2026_05_cousub.parquet",
+   "rows": 1051,
+   "bytes": 6770515,
+   "sha256": "a89228f9e9bdbb68dee3db6504088f147649729a67ba35341f60053068b526b9",
+   "built_at": "2027-01-01T09:01:47+00:00",
+   "source": "tl_2026_05_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "06",
+   "path": "COUSUB/state=06/tl_2026_06_cousub.parquet",
+   "rows": 404,
+   "bytes": 10073412,
+   "sha256": "ee2b4a844533ac9feac9bbc664e9e648c83a2fff916c216c6d1b0eb9e4a6df86",
+   "built_at": "2027-01-01T09:01:48+00:00",
+   "source": "tl_2026_06_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "08",
+   "path": "COUSUB/state=08/tl_2026_08_cousub.parquet",
+   "rows": 209,
+   "bytes": 4328603,
+   "sha256": "7244fbbdf8f60d32fd6a42c598d0faa359f9213b89ae9f2250857d8986347697",
+   "built_at": "2027-01-01T09:01:48+00:00",
+   "source": "tl_2026_08_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "09",
+   "path": "COUSUB/state=09/tl_2026_09_cousub.parquet",
+   "rows": 174,
+   "bytes": 650058,
+   "sha256": "6e6cf3043e9e44be16ba5842835cec2cd7251c1c49fd6bc53cb375f2b5ef972c",
+   "built_at": "2027-01-01T09:01:47+00:00",
+   "source": "tl_2026_09_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "10",
+   "path": "COUSUB/state=10/tl_2026_10_cousub.parquet",
+   "rows": 27,
+   "bytes": 299481,
+   "sha256": "c8f0525705087dec2586c94e92ec394c18bf657f30a2fe83f803e66013c3f088",
+   "built_at": "2027-01-01T09:01:48+00:00",
+   "source": "tl_2026_10_cousub.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "11",
+   "path": "COUSUB/state=11/tl_2026_11_cousub.parquet",
+   "rows": 1,
+   "bytes": 99207,
+   "sha256": "56ae943accd4fe1fad1cec16171711909100c9213020d5d3394bb3c6f1385217",
+   "built_at": "2027-01-01T09:01:48+00:00",
+   "source": "tl_2026_11_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "12",
+   "path": "COUSUB/state=12/tl_2026_12_cousub.parquet",
+   "rows": 316,
+   "bytes": 3772387,
+   "sha256": "567248e98beed0b8031a1fae9bf47732a554634ec70d643d77234dfdf15e8b2d",
+   "built_at": "2027-01-01T09:01:48+00:00",
+   "source": "tl_2026_12_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "13",
+   "path": "COUSUB/state=13/tl_2026_13_cousub.parquet",
+   "rows": 586,
+   "bytes": 8384267,
+   "sha256": "43f5a4baad332494ea8f6e79bd426e9a32a4411ea75f5587f677e49d6bc35839",
+   "built_at": "2027-01-01T09:01:49+00:00",
+   "source": "tl_2026_13_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "15",
+   "path": "COUSUB/state=15/tl_2026_15_cousub.parquet",
+   "rows": 44,
+   "bytes": 438539,
+   "sha256": "6235405ab04d60ea9243d9f3c0cb808d2361c99c5f9fb3cc409587ed0c7df1c0",
+   "built_at": "2027-01-01T09:01:48+00:00",
+   "source": "tl_2026_15_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "16",
+   "path": "COUSUB/state=16/tl_2026_16_cousub.parquet",
+   "rows": 170,
+   "bytes": 4056442,
+   "sha256": "55e290d02a5ee4cdd1610d29d141e607cce23196af13c53e0b6f484956cf0bdb",
+   "built_at": "2027-01-01T09:01:48+00:00",
+   "source": "tl_2026_16_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "17",
+   "path": "COUSUB/state=17/tl_2026_17_cousub.parquet",
+   "rows": 1695,
+   "bytes": 5169150,
+   "sha256": "1503fb9f6b9fe88deff6bbb7009e5f1aa84c5aae1dca810ff1fe9d541a7afba6",
+   "built_at": "2027-01-01T09:01:49+00:00",
+   "source": "tl_2026_17_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "18",
+   "path": "COUSUB/state=18/tl_2026_18_cousub.parquet",
+   "rows": 1012,
+   "bytes": 2869509,
+   "sha256": "3a603de35a5134fe8e60f99ffc58635a49ad1ff08d8fb97d4add45ee43a82c97",
+   "built_at": "2027-01-01T09:01:49+00:00",
+   "source": "tl_2026_18_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "19",
+   "path": "COUSUB/state=19/tl_2026_19_cousub.parquet",
+   "rows": 1663,
+   "bytes": 3666188,
+   "sha256": "ea9bf494d2543c617d41a8b0ea3eebd298a972f947c0695eceea310ce3e0a049",
+   "built_at": "2027-01-01T09:01:49+00:00",
+   "source": "tl_2026_19_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "20",
+   "path": "COUSUB/state=20/tl_2026_20_cousub.parquet",
+   "rows": 1521,
+   "bytes": 4157354,
+   "sha256": "4c4213394526f9859fc93d2bbe11640f0d5da610afade20005726dd682c506d3",
+   "built_at": "2027-01-01T09:01:49+00:00",
+   "source": "tl_2026_20_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "21",
+   "path": "COUSUB/state=21/tl_2026_21_cousub.parquet",
+   "rows": 493,
+   "bytes": 7639330,
+   "sha256": "d69a1705dd8ecdfd5c0541e36817f16d2053a5665d02bc300c2b14221848df04",
+   "built_at": "2027-01-01T09:01:50+00:00",
+   "source": "tl_2026_21_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "22",
+   "path": "COUSUB/state=22/tl_2026_22_cousub.parquet",
+   "rows": 576,
+   "bytes": 6234335,
+   "sha256": "b72ba0efe8bd16ec42f216583367430ae931e15a863f93faf4bad69d94df4933",
+   "built_at": "2027-01-01T09:01:50+00:00",
+   "source": "tl_2026_22_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "23",
+   "path": "COUSUB/state=23/tl_2026_23_cousub.parquet",
+   "rows": 529,
+   "bytes": 2780472,
+   "sha256": "a9a3fccee82bbd3eaca48b06137ab9f6e9760d6371906870f18fbddcc1abfcdd",
+   "built_at": "2027-01-01T09:01:50+00:00",
+   "source": "tl_2026_23_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "24",
+   "path": "COUSUB/state=24/tl_2026_24_cousub.parquet",
+   "rows": 290,
+   "bytes": 2482123,
+   "sha256": "f085c5473994b9820d5c47adb312d1fa0018314a9fe2455a13667ed0ba9d2b70",
+   "built_at": "2027-01-01T09:01:50+00:00",
+   "source": "tl_2026_24_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "25",
+   "path": "COUSUB/state=25/tl_2026_25_cousub.parquet",
+   "rows": 357,
+   "bytes": 1488315,
+   "sha256": "2240a521141437f8990c999cfed5d38763cf95a14250e0e5386b1639db5bcb02",
+   "built_at": "2027-01-01T09:01:50+00:00",
+   "source": "tl_2026_25_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "26",
+   "path": "COUSUB/state=26/tl_2026_26_cousub.parquet",
+   "rows": 1581,
+   "bytes": 3341308,
+   "sha256": "0852a82598f068df55f56e00cbcce13facda8bdde0dfc9126afde79d55ef92ff",
+   "built_at": "2027-01-01T09:01:50+00:00",
+   "source": "tl_2026_26_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "27",
+   "path": "COUSUB/state=27/tl_2026_27_cousub.parquet",
+   "rows": 2762,
+   "bytes": 7332551,
+   "sha256": "aa999a9c29cd83c3fb8b2a437f707448d46807f1e8b8e14a5f865d1b991b0cb0",
+   "built_at": "2027-01-01T09:01:51+00:00",
+   "source": "tl_2026_27_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "28",
+   "path": "COUSUB/state=28/tl_2026_28_cousub.parquet",
+   "rows": 410,
+   "bytes": 6162763,
+   "sha256": "b848a51f0338488acc14002133da517fea45d464fd6e67ac15f00d47cc616533",
+   "built_at": "2027-01-01T09:01:51+00:00",
+   "source": "tl_2026_28_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "29",
+   "path": "COUSUB/state=29/tl_2026_29_cousub.parquet",
+   "rows": 1394,
+   "bytes": 5501814,
+   "sha256": "ad7208ba84e195a37b10a31d674d49110ea8f4547e885017339d859f8d3813a6",
+   "built_at": "2027-01-01T09:01:51+00:00",
+   "source": "tl_2026_29_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "30",
+   "path": "COUSUB/state=30/tl_2026_30_cousub.parquet",
+   "rows": 194,
+   "bytes": 6869212,
+   "sha256": "9b9f53f0e1426f11f7e53081485d5e408396a27e500d9730ab13de0440968ab8",
+   "built_at": "2027-01-01T09:01:51+00:00",
+   "source": "tl_2026_30_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "31",
+   "path": "COUSUB/state=31/tl_2026_31_cousub.parquet",
+   "rows": 1182,
+   "bytes": 3021419,
+   "sha256": "2a34ae1bb94094334234418ac431f0b6b6e43abb8e9d31920440bf0039eadf97",
+   "built_at": "2027-01-01T09:01:51+00:00",
+   "source": "tl_2026_31_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "32",
+   "path": "COUSUB/state=32/tl_2026_32_cousub.parquet",
+   "rows": 71,
+   "bytes": 1972920,
+   "sha256": "e5b01f7126bc2a5cb21b899532c1a6e27867cf802558f70d1f08bb21366fc9dd",
+   "built_at": "2027-01-01T09:01:51+00:00",
+   "source": "tl_2026_32_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "33",
+   "path": "COUSUB/state=33/tl_2026_33_cousub.parquet",
+   "rows": 260,
+   "bytes": 927123,
+   "sha256": "cb77c7c8906ac8047e90b819119fee23f5798eeab7fe71f2774a1947888be085",
+   "built_at": "2027-01-01T09:01:51+00:00",
+   "source": "tl_2026_33_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "34",
+   "path": "COUSUB/state=34/tl_2026_34_cousub.parquet",
+   "rows": 569,
+   "bytes": 4076535,
+   "sha256": "a7687631e838061972f080466a7c49197bd4d8e6d863660bbc084864184556e5",
+   "built_at": "2027-01-01T09:01:52+00:00",
+   "source": "tl_2026_34_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "35",
+   "path": "COUSUB/state=35/tl_2026_35_cousub.parquet",
+   "rows": 130,
+   "bytes": 2832320,
+   "sha256": "914f8a213d317d48f5bbc36c58b4e0dcea516691e89ff960ed4189ad52b641b0",
+   "built_at": "2027-01-01T09:01:52+00:00",
+   "source": "tl_2026_35_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "36",
+   "path": "COUSUB/state=36/tl_2026_36_cousub.parquet",
+   "rows": 1023,
+   "bytes": 3527374,
+   "sha256": "917926496bdbfafbc4631b17b0c0cf3e65d69b10f03e4a85099de7e8565cf3b9",
+   "built_at": "2027-01-01T09:01:52+00:00",
+   "source": "tl_2026_36_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "37",
+   "path": "COUSUB/state=37/tl_2026_37_cousub.parquet",
+   "rows": 1041,
+   "bytes": 10226505,
+   "sha256": "badf61320d772ab5abf40b5d378ee801103559e0a245cc3074dced6716e3185f",
+   "built_at": "2027-01-01T09:01:52+00:00",
+   "source": "tl_2026_37_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "38",
+   "path": "COUSUB/state=38/tl_2026_38_cousub.parquet",
+   "rows": 1761,
+   "bytes": 3551458,
+   "sha256": "f68e7c8e0f9491d5bb08ec252fe16666b7502804f899123b1efa70e558f0a7ad",
+   "built_at": "2027-01-01T09:01:52+00:00",
+   "source": "tl_2026_38_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "39",
+   "path": "COUSUB/state=39/tl_2026_39_cousub.parquet",
+   "rows": 1607,
+   "bytes": 5074249,
+   "sha256": "796dd516f2f58a089a9b699a0132bab4336117a79e61137b5f3a75091181356e",
+   "built_at": "2027-01-01T09:01:53+00:00",
+   "source": "tl_2026_39_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "40",
+   "path": "COUSUB/state=40/tl_2026_40_cousub.parquet",
+   "rows": 305,
+   "bytes": 4046964,
+   "sha256": "e27dbecec82489a6a9717913d7acbf34d309fcb34b504bd942c81c1ad0fb9aaa",
+   "built_at": "2027-01-01T09:01:52+00:00",
+   "source": "tl_2026_40_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "41",
+   "path": "COUSUB/state=41/tl_2026_41_cousub.parquet",
+   "rows": 212,
+   "bytes": 6755117,
+   "sha256": "5c09828502ec4bf11c463c20f513033ce1157119e25e012164dcdedb4ebeada3",
+   "built_at": "2027-01-01T09:01:53+00:00",
+   "source": "tl_2026_41_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "42",
+   "path": "COUSUB/state=42/tl_2026_42_cousub.parquet",
+   "rows": 2568,
+   "bytes": 8357381,
+   "sha256": "1fc509d170690b20c517a7cf05550116d77c34293d4c8a48ff13b7223e4a72ab",
+   "built_at": "2027-01-01T09:01:53+00:00",
+   "source": "tl_2026_42_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "44",
+   "path": "COUSUB/state=44/tl_2026_44_cousub.parquet",
+   "rows": 40,
+   "bytes": 309245,
+   "sha256": "2e9a899721390f856dffbd1c1541d30c63cf3d938e8c3881c6ef200f5bd96a3b",
+   "built_at": "2027-01-01T09:01:54+00:00",
+   "source": "tl_2026_44_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "45",
+   "path": "COUSUB/state=45/tl_2026_45_cousub.parquet",
+   "rows": 299,
+   "bytes": 4720478,
+   "sha256": "6c5f77807a1fd7bac3afafab09b3d84dc7b05325b96ff2c7dc43cdc6bf6d08d8",
+   "built_at": "2027-01-01T09:01:53+00:00",
+   "source": "tl_2026_45_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "46",
+   "path": "COUSUB/state=46/tl_2026_46_cousub.parquet",
+   "rows": 1327,
+   "bytes": 4557567,
+   "sha256": "1535ec0c497ba3ed4248a205693638952e8d7543408f71d3ed16c686c0351a44",
+   "built_at": "2027-01-01T09:01:54+00:00",
+   "source": "tl_2026_46_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "47",
+   "path": "COUSUB/state=47/tl_2026_47_cousub.parquet",
+   "rows": 855,
+   "bytes": 11154820,
+   "sha256": "461e8bcb95ad311f29641b9729fb71adfdc977c58fb630e04392e01757c60150",
+   "built_at": "2027-01-01T09:01:54+00:00",
+   "source": "tl_2026_47_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "48",
+   "path": "COUSUB/state=48/tl_2026_48_cousub.parquet",
+   "rows": 862,
+   "bytes": 17186786,
+   "sha256": "d6275c208c23b7251c0cb5952fbd09517d538a661a5b1e5108231f11a6366033",
+   "built_at": "2027-01-01T09:01:55+00:00",
+   "source": "tl_2026_48_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "49",
+   "path": "COUSUB/state=49/tl_2026_49_cousub.parquet",
+   "rows": 93,
+   "bytes": 3496876,
+   "sha256": "1c1798db2acb09faf5f6ea4ac92920348f4218f54fe1f5f3c72d0b39c82aa784",
+   "built_at": "2027-01-01T09:01:54+00:00",
+   "source": "tl_2026_49_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "50",
+   "path": "COUSUB/state=50/tl_2026_50_cousub.parquet",
+   "rows": 256,
+   "bytes": 618442,
+   "sha256": "a36460d61ed6418c738b8b83a0094cceb00d0c3c048635cd96400545ea3b97f0",
+   "built_at": "2027-01-01T09:01:54+00:00",
+   "source": "tl_2026_50_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "51",
+   "path": "COUSUB/state=51/tl_2026_51_cousub.parquet",
+   "rows": 552,
+   "bytes": 9920867,
+   "sha256": "5fbb6c054265fb97121a2a82101d2e7081879a496c5d06c51d839c48e6114935",
+   "built_at": "2027-01-01T09:01:55+00:00",
+   "source": "tl_2026_51_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "53",
+   "path": "COUSUB/state=53/tl_2026_53_cousub.parquet",
+   "rows": 242,
+   "bytes": 4637178,
+   "sha256": "0eaf005b7fa0928eee18270f3f34d01e5830ef1e073b0319ae4ad707a446e40b",
+   "built_at": "2027-01-01T09:01:55+00:00",
+   "source": "tl_2026_53_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "54",
+   "path": "COUSUB/state=54/tl_2026_54_cousub.parquet",
+   "rows": 225,
+   "bytes": 3777779,
+   "sha256": "9977b796cf72c72b26fbfb2475b744c82b305d1d539ddef4f07d4fde593a6cee",
+   "built_at": "2027-01-01T09:01:55+00:00",
+   "source": "tl_2026_54_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "55",
+   "path": "COUSUB/state=55/tl_2026_55_cousub.parquet",
+   "rows": 1925,
+   "bytes": 6641669,
+   "sha256": "7d1641d6db4a671ab2f4da46b5c42732f74410b8883745ea882fff5151840202",
+   "built_at": "2027-01-01T09:01:56+00:00",
+   "source": "tl_2026_55_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "56",
+   "path": "COUSUB/state=56/tl_2026_56_cousub.parquet",
+   "rows": 71,
+   "bytes": 2428207,
+   "sha256": "68293e550d87f53a7457e18a598eab4c587046609f527d16ae5f093f47397364",
+   "built_at": "2027-01-01T09:01:55+00:00",
+   "source": "tl_2026_56_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "60",
+   "path": "COUSUB/state=60/tl_2026_60_cousub.parquet",
+   "rows": 16,
+   "bytes": 28918,
+   "sha256": "5b2abcaafc2f43584745ce170edffeedc9d00fbabec3f0caac1129fe82de8cb3",
+   "built_at": "2027-01-01T09:01:55+00:00",
+   "source": "tl_2026_60_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "66",
+   "path": "COUSUB/state=66/tl_2026_66_cousub.parquet",
+   "rows": 20,
+   "bytes": 368880,
+   "sha256": "c002d194ef932170835e808511d31977c3f1656c00a009227323af35cd926b89",
+   "built_at": "2027-01-01T09:01:56+00:00",
+   "source": "tl_2026_66_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "69",
+   "path": "COUSUB/state=69/tl_2026_69_cousub.parquet",
+   "rows": 12,
+   "bytes": 687738,
+   "sha256": "43556089d89ecc1d1e89077787268f4c9e7bab5235f52b8337e40e3527d6f302",
+   "built_at": "2027-01-01T09:01:56+00:00",
+   "source": "tl_2026_69_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "72",
+   "path": "COUSUB/state=72/tl_2026_72_cousub.parquet",
+   "rows": 939,
+   "bytes": 3185661,
+   "sha256": "59e6bf266d0e2ca4ccea607506e64a1741c2881f3bfdf6c58c812a1ca319edf6",
+   "built_at": "2027-01-01T09:01:56+00:00",
+   "source": "tl_2026_72_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  },
+  {
+   "area": "78",
+   "path": "COUSUB/state=78/tl_2026_78_cousub.parquet",
+   "rows": 23,
+   "bytes": 656759,
+   "sha256": "7cd90d1491519f4ef9083ff01c99364273a549a9e37c3b8e0416d4fe96ebd37d",
+   "built_at": "2027-01-01T09:01:56+00:00",
+   "source": "tl_2026_78_cousub.zip",
+   "modified": "2026-10-06 19:31"
+  }
+ ]
+}

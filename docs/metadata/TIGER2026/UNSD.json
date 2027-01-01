@@ -1,0 +1,677 @@
+{
+ "layer": "UNSD",
+ "year": 2026,
+ "title": "Unified school districts",
+ "description": "School districts that cover all grades.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/UNSD/",
+ "expected_files": 56,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "UNSDLEA",
+   "type": "VARCHAR",
+   "description": "Current unified school district local education agency code. A code of 99997 indicates a school district that has not been defined."
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "School district identifier; a concatenation of the current state Federal Information Processing Series (FIPS) code and unified school district local education agency code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified unified school district identifier; a concatenation of census survey summary level information with the unified school district identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current unified school district name"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for unified school district"
+  },
+  {
+   "name": "LOGRADE",
+   "type": "VARCHAR",
+   "description": "Current lowest grade covered by school district"
+  },
+  {
+   "name": "HIGRADE",
+   "type": "VARCHAR",
+   "description": "Current highest grade covered by school district"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "SDTYP",
+   "type": "VARCHAR",
+   "description": "Current school district type"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "01",
+  "UNSDLEA": "00001",
+  "GEOID": "0100001",
+  "GEOIDFQ": "9700000US0100001",
+  "NAME": "Fort Rucker School District",
+  "LSAD": "00",
+  "LOGRADE": "KG",
+  "HIGRADE": "12",
+  "MTFCC": "G5420",
+  "SDTYP": "B",
+  "FUNCSTAT": "E",
+  "ALAND": 232946475,
+  "AWATER": 2801707,
+  "INTPTLAT": "+31.4098725",
+  "INTPTLON": "-085.7462544"
+ },
+ "files": [
+  {
+   "area": "01",
+   "path": "UNSD/state=01/tl_2026_01_unsd.parquet",
+   "rows": 141,
+   "bytes": 4233908,
+   "sha256": "20292090a7bda5a19f868389cb4a26de6b9b0b40c69b932795133ae3dfd1583b",
+   "built_at": "2027-01-01T09:02:56+00:00",
+   "source": "tl_2026_01_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "02",
+   "path": "UNSD/state=02/tl_2026_02_unsd.parquet",
+   "rows": 52,
+   "bytes": 638803,
+   "sha256": "c1937688b336742fc3714637fd5e39586f9fc78a588d4f1f6edd0b01ebe08d66",
+   "built_at": "2027-01-01T09:02:56+00:00",
+   "source": "tl_2026_02_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "04",
+   "path": "UNSD/state=04/tl_2026_04_unsd.parquet",
+   "rows": 98,
+   "bytes": 1213049,
+   "sha256": "e28a00176b8053eb01143e6aaf8e8fd0999075b756f5ae8600a1d4b97a1c5c18",
+   "built_at": "2027-01-01T09:02:56+00:00",
+   "source": "tl_2026_04_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "05",
+   "path": "UNSD/state=05/tl_2026_05_unsd.parquet",
+   "rows": 234,
+   "bytes": 3496350,
+   "sha256": "446043b01e1644a5c040b87805bb6cd1af89de67c1441704ddb5ef5bd4414951",
+   "built_at": "2027-01-01T09:02:56+00:00",
+   "source": "tl_2026_05_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "06",
+   "path": "UNSD/state=06/tl_2026_06_unsd.parquet",
+   "rows": 346,
+   "bytes": 3888282,
+   "sha256": "b477323878f67bb3b9c0231b40683bd3b25762d1be16349e1241e6d1886461d2",
+   "built_at": "2027-01-01T09:02:57+00:00",
+   "source": "tl_2026_06_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "08",
+   "path": "UNSD/state=08/tl_2026_08_unsd.parquet",
+   "rows": 178,
+   "bytes": 1683591,
+   "sha256": "defd2e79b9a7c5225e4ed4efea9ae4491ccf18c674fe6970bc1012d348cc8b5e",
+   "built_at": "2027-01-01T09:02:57+00:00",
+   "source": "tl_2026_08_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "09",
+   "path": "UNSD/state=09/tl_2026_09_unsd.parquet",
+   "rows": 114,
+   "bytes": 536485,
+   "sha256": "02370ee607cc1f58f4147231863086f56ee440af8b6dae49512fb1fdda6e62ec",
+   "built_at": "2027-01-01T09:02:57+00:00",
+   "source": "tl_2026_09_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "10",
+   "path": "UNSD/state=10/tl_2026_10_unsd.parquet",
+   "rows": 16,
+   "bytes": 249951,
+   "sha256": "a70e50e9726e94fb7b5123f1eccc53d053b561922a03953c2f9b2addb3f64ea6",
+   "built_at": "2027-01-01T09:02:57+00:00",
+   "source": "tl_2026_10_unsd.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "11",
+   "path": "UNSD/state=11/tl_2026_11_unsd.parquet",
+   "rows": 1,
+   "bytes": 99057,
+   "sha256": "6f01cf1e53a19465827e706847206cf40c9e834abf144c4f31349e08ff5248f9",
+   "built_at": "2027-01-01T09:02:57+00:00",
+   "source": "tl_2026_11_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "12",
+   "path": "UNSD/state=12/tl_2026_12_unsd.parquet",
+   "rows": 67,
+   "bytes": 1768120,
+   "sha256": "f0136e93b22a4e7a62839e7c1de762e1d9ab6c2be0ae728b13c9c694007c1583",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_12_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "13",
+   "path": "UNSD/state=13/tl_2026_13_unsd.parquet",
+   "rows": 181,
+   "bytes": 4643414,
+   "sha256": "beac4582dbf6c0381df7a6bdec09a1176766be23bb55758a8336d4cff9344e29",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_13_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "15",
+   "path": "UNSD/state=15/tl_2026_15_unsd.parquet",
+   "rows": 1,
+   "bytes": 53772,
+   "sha256": "4daf017f64e8fd4a3f93e165f103cf72ca9652311143c0ace13691b18738bbb0",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_15_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "16",
+   "path": "UNSD/state=16/tl_2026_16_unsd.parquet",
+   "rows": 116,
+   "bytes": 1906282,
+   "sha256": "cfb016c5af0efc6b68f829b4b9178d4798c8ef6acf9aeaf145bebc182c5ec76b",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_16_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "17",
+   "path": "UNSD/state=17/tl_2026_17_unsd.parquet",
+   "rows": 387,
+   "bytes": 3157620,
+   "sha256": "d1c5097569f759a3583b8a05a801964ed16690fbaaa1d40d06d8928642966cd5",
+   "built_at": "2027-01-01T09:02:59+00:00",
+   "source": "tl_2026_17_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "18",
+   "path": "UNSD/state=18/tl_2026_18_unsd.parquet",
+   "rows": 291,
+   "bytes": 1916580,
+   "sha256": "884ded94acc47b6b3442f009555dd83f79ebb6e7a20fd81cd49c8a9e612cdec0",
+   "built_at": "2027-01-01T09:02:58+00:00",
+   "source": "tl_2026_18_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "19",
+   "path": "UNSD/state=19/tl_2026_19_unsd.parquet",
+   "rows": 325,
+   "bytes": 2353458,
+   "sha256": "b0d1ee7d49553ec8741ea4383b1fc7d09b98ce14b382012d73a65c94bed642b0",
+   "built_at": "2027-01-01T09:02:59+00:00",
+   "source": "tl_2026_19_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "20",
+   "path": "UNSD/state=20/tl_2026_20_unsd.parquet",
+   "rows": 285,
+   "bytes": 1937237,
+   "sha256": "0a005208bc79aeac5c118744bbc745d77344e55ec7cdf7a2f3a0a9812f468cd4",
+   "built_at": "2027-01-01T09:02:59+00:00",
+   "source": "tl_2026_20_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "21",
+   "path": "UNSD/state=21/tl_2026_21_unsd.parquet",
+   "rows": 170,
+   "bytes": 2656527,
+   "sha256": "3b7633c81fc10506ade180a15a4ed332d2b199ad05799cdda6d8a57f918ad012",
+   "built_at": "2027-01-01T09:02:59+00:00",
+   "source": "tl_2026_21_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "22",
+   "path": "UNSD/state=22/tl_2026_22_unsd.parquet",
+   "rows": 69,
+   "bytes": 1821197,
+   "sha256": "2509605d6935eaab199409cd4f6144fff8b9c3c2fc62c402cbf72e2135068eed",
+   "built_at": "2027-01-01T09:02:59+00:00",
+   "source": "tl_2026_22_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "23",
+   "path": "UNSD/state=23/tl_2026_23_unsd.parquet",
+   "rows": 187,
+   "bytes": 2020883,
+   "sha256": "c90a6ff2d3036067f4d6451acab998cb4ddea5e183e5adedd8f15be47b37ba07",
+   "built_at": "2027-01-01T09:03:00+00:00",
+   "source": "tl_2026_23_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "24",
+   "path": "UNSD/state=24/tl_2026_24_unsd.parquet",
+   "rows": 24,
+   "bytes": 791470,
+   "sha256": "4661880706addbe67b52928607bb942253d67f68d4f2b3fb53d1f0b9a80c9ea3",
+   "built_at": "2027-01-01T09:03:00+00:00",
+   "source": "tl_2026_24_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "25",
+   "path": "UNSD/state=25/tl_2026_25_unsd.parquet",
+   "rows": 212,
+   "bytes": 1186793,
+   "sha256": "02c49c55777674dfc1cf2e9f56ec739b2d25887f46114a3a5696bdbd6c6f4d42",
+   "built_at": "2027-01-01T09:03:00+00:00",
+   "source": "tl_2026_25_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "26",
+   "path": "UNSD/state=26/tl_2026_26_unsd.parquet",
+   "rows": 514,
+   "bytes": 2959554,
+   "sha256": "58eef484c8b202f427660a475bccb06c0610a4d9d28081234c43dc4c5a540f80",
+   "built_at": "2027-01-01T09:03:00+00:00",
+   "source": "tl_2026_26_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "27",
+   "path": "UNSD/state=27/tl_2026_27_unsd.parquet",
+   "rows": 322,
+   "bytes": 3394843,
+   "sha256": "f4915a30c51e0711c82defd02541861039fced8545b98ef4bb192450052f67d9",
+   "built_at": "2027-01-01T09:03:00+00:00",
+   "source": "tl_2026_27_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "28",
+   "path": "UNSD/state=28/tl_2026_28_unsd.parquet",
+   "rows": 137,
+   "bytes": 2174579,
+   "sha256": "13e8175b06e9f6f759b1bf6510ba900ef92f2ba11170434f3e38a507b7cfd608",
+   "built_at": "2027-01-01T09:03:01+00:00",
+   "source": "tl_2026_28_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "29",
+   "path": "UNSD/state=29/tl_2026_29_unsd.parquet",
+   "rows": 445,
+   "bytes": 3870447,
+   "sha256": "6e9352c9403ebbec6e52a2ae6cb37719058fd453a6f1a449e31071a6ee20eeee",
+   "built_at": "2027-01-01T09:03:01+00:00",
+   "source": "tl_2026_29_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "30",
+   "path": "UNSD/state=30/tl_2026_30_unsd.parquet",
+   "rows": 65,
+   "bytes": 1241597,
+   "sha256": "252287713c7e1ee1c74c2aaf9c4b52908f0aa3b9e2e55b246c9f74e719fc5119",
+   "built_at": "2027-01-01T09:03:01+00:00",
+   "source": "tl_2026_30_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "31",
+   "path": "UNSD/state=31/tl_2026_31_unsd.parquet",
+   "rows": 244,
+   "bytes": 3355762,
+   "sha256": "9a6f185104ea62db435604cc9e6c47a5f081a53f179e74f6ca5f5502c597ff2c",
+   "built_at": "2027-01-01T09:03:02+00:00",
+   "source": "tl_2026_31_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "32",
+   "path": "UNSD/state=32/tl_2026_32_unsd.parquet",
+   "rows": 17,
+   "bytes": 343414,
+   "sha256": "9280b50688a4e4744f4c6bef33da3149af521d969ec6017db5f07a10e7af47a8",
+   "built_at": "2027-01-01T09:03:01+00:00",
+   "source": "tl_2026_32_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "33",
+   "path": "UNSD/state=33/tl_2026_33_unsd.parquet",
+   "rows": 82,
+   "bytes": 580894,
+   "sha256": "9840ee60477284152ff054bdd9eb4301317785ed12f2f405b910a29edacc9db8",
+   "built_at": "2027-01-01T09:03:01+00:00",
+   "source": "tl_2026_33_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "34",
+   "path": "UNSD/state=34/tl_2026_34_unsd.parquet",
+   "rows": 342,
+   "bytes": 2853293,
+   "sha256": "743ff43277c95bb03a907b9b903f4a9151f118f3ef3532ebac181aa218714c25",
+   "built_at": "2027-01-01T09:03:02+00:00",
+   "source": "tl_2026_34_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "35",
+   "path": "UNSD/state=35/tl_2026_35_unsd.parquet",
+   "rows": 89,
+   "bytes": 843476,
+   "sha256": "60e7ed1bc7457d07b6b34d3b57da553728f603be8c759f36146b662e9f18b956",
+   "built_at": "2027-01-01T09:03:02+00:00",
+   "source": "tl_2026_35_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "36",
+   "path": "UNSD/state=36/tl_2026_36_unsd.parquet",
+   "rows": 663,
+   "bytes": 3965703,
+   "sha256": "2fe50c3d6ce109310e6bf905cc5bcb50804a192cc54b075f20ba76ee8c622d4c",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_36_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "37",
+   "path": "UNSD/state=37/tl_2026_37_unsd.parquet",
+   "rows": 118,
+   "bytes": 4093760,
+   "sha256": "0521dd34f960a13c80913aff5a2030b521b70cbd467a593da443597ff1032f10",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_37_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "38",
+   "path": "UNSD/state=38/tl_2026_38_unsd.parquet",
+   "rows": 147,
+   "bytes": 1782766,
+   "sha256": "bfc05e623e9c261e9c78752e87256a88a8bd1440f15aaa8db9d940720323cbf3",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_38_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "39",
+   "path": "UNSD/state=39/tl_2026_39_unsd.parquet",
+   "rows": 612,
+   "bytes": 3632933,
+   "sha256": "5d2819e2ea0675450760d3225d595eb28e19709ffa81802852d14b15ce58dcea",
+   "built_at": "2027-01-01T09:03:03+00:00",
+   "source": "tl_2026_39_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "40",
+   "path": "UNSD/state=40/tl_2026_40_unsd.parquet",
+   "rows": 415,
+   "bytes": 3887042,
+   "sha256": "b4079a8c59a61e240f54808cb01012ee52542bddbc4cb559938281dcf22bbb84",
+   "built_at": "2027-01-01T09:03:04+00:00",
+   "source": "tl_2026_40_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "41",
+   "path": "UNSD/state=41/tl_2026_41_unsd.parquet",
+   "rows": 188,
+   "bytes": 2395888,
+   "sha256": "4330835783fa24ac1c9ab9972fde1767ecac5533786fd514dc4e5a94cf69fe12",
+   "built_at": "2027-01-01T09:03:04+00:00",
+   "source": "tl_2026_41_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "42",
+   "path": "UNSD/state=42/tl_2026_42_unsd.parquet",
+   "rows": 501,
+   "bytes": 4345207,
+   "sha256": "6eb073684080b52ee9c79572792baa073c96b9bf05464ce22d5be15cae528574",
+   "built_at": "2027-01-01T09:03:04+00:00",
+   "source": "tl_2026_42_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "44",
+   "path": "UNSD/state=44/tl_2026_44_unsd.parquet",
+   "rows": 31,
+   "bytes": 256090,
+   "sha256": "2d25f3bf91b77e45f170655046cdcca6bd5bbf8fa220b2046cad6a4af2c2a4df",
+   "built_at": "2027-01-01T09:03:04+00:00",
+   "source": "tl_2026_44_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "45",
+   "path": "UNSD/state=45/tl_2026_45_unsd.parquet",
+   "rows": 72,
+   "bytes": 2120351,
+   "sha256": "d3228d826ac2e2dec4fa41f962c011e70b7cbfbc7dea6790f01bc53c9abc1caf",
+   "built_at": "2027-01-01T09:03:04+00:00",
+   "source": "tl_2026_45_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "46",
+   "path": "UNSD/state=46/tl_2026_46_unsd.parquet",
+   "rows": 147,
+   "bytes": 2498091,
+   "sha256": "e73f2e781ef9fd2de0eb361dfb38d6e67715c2bcb43fd9c656536d87c0b9b8d3",
+   "built_at": "2027-01-01T09:03:04+00:00",
+   "source": "tl_2026_46_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "47",
+   "path": "UNSD/state=47/tl_2026_47_unsd.parquet",
+   "rows": 127,
+   "bytes": 3596830,
+   "sha256": "bede0779ef5b472a13ea577002e33e8863492a26003078baa279be8b69c75056",
+   "built_at": "2027-01-01T09:03:04+00:00",
+   "source": "tl_2026_47_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "48",
+   "path": "UNSD/state=48/tl_2026_48_unsd.parquet",
+   "rows": 1016,
+   "bytes": 13544453,
+   "sha256": "dc7d93aae2bae3f2ef39d08d02512924b476c86aa25fca3e8eb2172913c69bee",
+   "built_at": "2027-01-01T09:03:05+00:00",
+   "source": "tl_2026_48_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "49",
+   "path": "UNSD/state=49/tl_2026_49_unsd.parquet",
+   "rows": 41,
+   "bytes": 1542941,
+   "sha256": "e5ee5da964c61c5f305dc5cf4c27d61bc90d4734abae9d0a74f5228409a66b78",
+   "built_at": "2027-01-01T09:03:04+00:00",
+   "source": "tl_2026_49_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "50",
+   "path": "UNSD/state=50/tl_2026_50_unsd.parquet",
+   "rows": 64,
+   "bytes": 352363,
+   "sha256": "0307369f3f6e67d44e367f8c524d611e47c64c29278047d59c026217a5cdb28c",
+   "built_at": "2027-01-01T09:03:05+00:00",
+   "source": "tl_2026_50_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "51",
+   "path": "UNSD/state=51/tl_2026_51_unsd.parquet",
+   "rows": 135,
+   "bytes": 4517514,
+   "sha256": "9245c90233c49f8a39d8e6b6fddd5654687c186e4099598a92a569db920c9ed9",
+   "built_at": "2027-01-01T09:03:05+00:00",
+   "source": "tl_2026_51_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "53",
+   "path": "UNSD/state=53/tl_2026_53_unsd.parquet",
+   "rows": 295,
+   "bytes": 2110876,
+   "sha256": "53fd5b1b162e50a6453ace06e377da665029aa09b04b61ab904032e0641b064e",
+   "built_at": "2027-01-01T09:03:05+00:00",
+   "source": "tl_2026_53_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "54",
+   "path": "UNSD/state=54/tl_2026_54_unsd.parquet",
+   "rows": 55,
+   "bytes": 1384509,
+   "sha256": "ab6503bd2c71791e8e8a72a6c6ebdf33b6913aec3e8a97864033cdbc580ff53a",
+   "built_at": "2027-01-01T09:03:05+00:00",
+   "source": "tl_2026_54_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "55",
+   "path": "UNSD/state=55/tl_2026_55_unsd.parquet",
+   "rows": 369,
+   "bytes": 4334885,
+   "sha256": "7cd47c21475e1c0518eabbc905e8ab677c8e875c664f183bf8c52bfd0564b9fa",
+   "built_at": "2027-01-01T09:03:06+00:00",
+   "source": "tl_2026_55_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "56",
+   "path": "UNSD/state=56/tl_2026_56_unsd.parquet",
+   "rows": 48,
+   "bytes": 843611,
+   "sha256": "de077c23e8918639bb11afe13ac76865a29f12c9f86f7f158811371c27ae63ff",
+   "built_at": "2027-01-01T09:03:06+00:00",
+   "source": "tl_2026_56_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "60",
+   "path": "UNSD/state=60/tl_2026_60_unsd.parquet",
+   "rows": 1,
+   "bytes": 13205,
+   "sha256": "15eb3e10e305bebaf36b3425f7fe9e0c95b632b4e1a1e40565639c9ab0c26691",
+   "built_at": "2027-01-01T09:03:05+00:00",
+   "source": "tl_2026_60_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "66",
+   "path": "UNSD/state=66/tl_2026_66_unsd.parquet",
+   "rows": 1,
+   "bytes": 14629,
+   "sha256": "2e081940860c01ca2a834a98527d046453ab57604cf027797acd9aa6dd763fa6",
+   "built_at": "2027-01-01T09:03:06+00:00",
+   "source": "tl_2026_66_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "69",
+   "path": "UNSD/state=69/tl_2026_69_unsd.parquet",
+   "rows": 1,
+   "bytes": 17681,
+   "sha256": "f189c7c9ee154e6185a5326f520339070b6fa2e9fc0f0df199c82c7095b36110",
+   "built_at": "2027-01-01T09:03:06+00:00",
+   "source": "tl_2026_69_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "72",
+   "path": "UNSD/state=72/tl_2026_72_unsd.parquet",
+   "rows": 1,
+   "bytes": 28330,
+   "sha256": "ca39ccbdd1ff16c18fe8a634ef060d2b2a6b1224a7f84798edee71b90943b13d",
+   "built_at": "2027-01-01T09:03:06+00:00",
+   "source": "tl_2026_72_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  },
+  {
+   "area": "78",
+   "path": "UNSD/state=78/tl_2026_78_unsd.parquet",
+   "rows": 1,
+   "bytes": 13262,
+   "sha256": "d0e515794fbd11b5cd7ba560ac2359642354042d3a30eaaee7a8b970acc6db0b",
+   "built_at": "2027-01-01T09:03:06+00:00",
+   "source": "tl_2026_78_unsd.zip",
+   "modified": "2026-10-06 19:36"
+  }
+ ]
+}

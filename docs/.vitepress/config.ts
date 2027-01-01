@@ -27,7 +27,7 @@ export default defineConfig({
         text: 'Schema Reference',
         items: [
           { text: 'Overview', link: '/schema/' },
-          { text: 'TIGER/Line', items: latest.filter((d) => d.product === 'tiger').map((d) => ({ text: d.title, link: `/schema/tiger/${d.layer}` })) },
+          { text: 'TIGER/Line', collapsed: false, items: latest.map((d) => ({ text: d.title, link: `/schema/tiger/${d.layer}` })) },
         ],
       },
       { text: 'Guides', items: [{ text: 'TIGER/Line', link: '/guides/tiger' }] },

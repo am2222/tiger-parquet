@@ -1,0 +1,55 @@
+{
+ "layer": "RAILS",
+ "year": 2026,
+ "title": "Railroads",
+ "description": "Railroads and other rail lines.",
+ "key": [
+  "LINEARID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/RAILS/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "LINEARID",
+   "type": "VARCHAR",
+   "description": "Linear feature identifier"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix qualifier, prefix direction, prefix type, base name, suffix type, suffix direction, and suffix qualifier (as available) with a space between each expanded text field"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "LINEARID": "1101000484744",
+  "FULLNAME": "Norfolk Southern Rlwy",
+  "MTFCC": "R1011"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "RAILS/tl_2026_us_rails.parquet",
+   "rows": 111781,
+   "bytes": 35544850,
+   "sha256": "28d5fe632fa4ed25ae54a1789458a2722df2dfd8adeb51c7dd97c4fced059182",
+   "built_at": "2027-01-01T09:03:13+00:00",
+   "source": "tl_2026_us_rails.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

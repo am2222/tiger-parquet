@@ -1,0 +1,623 @@
+{
+ "layer": "PUMA20",
+ "year": 2026,
+ "title": "Public Use Microdata Areas",
+ "description": "Areas of at least 100,000 people used to publish Census microdata.",
+ "key": [
+  "GEOID20"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/PUMA20/",
+ "expected_files": 53,
+ "columns": [
+  {
+   "name": "STATEFP20",
+   "type": "VARCHAR",
+   "description": "2020 Census state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "PUMACE20",
+   "type": "VARCHAR",
+   "description": "2020 Census public use microdata area census code"
+  },
+  {
+   "name": "GEOID20",
+   "type": "VARCHAR",
+   "description": ": 2020 Census nation-based Public Use Microdata Area code; a concatenation of 2020 Census state Federal Information Processing Series (FIPS) code and public use microdata area census code"
+  },
+  {
+   "name": "GEOIDFQ20",
+   "type": "VARCHAR",
+   "description": "Fully Qualified 2020 Census Public Use Microdata Area identifier; a concatenation of census survey summary level information with the 2020 Census Public Use Microdata Area identifier. The GEOIDFQ20 attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAMELSAD20",
+   "type": "VARCHAR",
+   "description": "2020 Census translated legal/statistical area description public use microdata area census code"
+  },
+  {
+   "name": "MTFCC20",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "FUNCSTAT20",
+   "type": "VARCHAR",
+   "description": "2020 Census functional status"
+  },
+  {
+   "name": "ALAND20",
+   "type": "BIGINT",
+   "description": "2020 Census land area (square meters)"
+  },
+  {
+   "name": "AWATER20",
+   "type": "BIGINT",
+   "description": "2020 Census water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT20",
+   "type": "VARCHAR",
+   "description": "2020 Census latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON20",
+   "type": "VARCHAR",
+   "description": "2020 Census longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP20": "01",
+  "PUMACE20": "00100",
+  "GEOID20": "0100100",
+  "GEOIDFQ20": "795P200US0100100",
+  "NAMELSAD20": "Lauderdale, Colbert & Franklin Counties PUMA",
+  "MTFCC20": "G6120",
+  "FUNCSTAT20": "S",
+  "ALAND20": 4907926163,
+  "AWATER20": 245216788,
+  "INTPTLAT20": "+34.6961048",
+  "INTPTLON20": "-087.7750128"
+ },
+ "files": [
+  {
+   "area": "01",
+   "path": "PUMA20/state=01/tl_2026_01_puma20.parquet",
+   "rows": 39,
+   "bytes": 1259132,
+   "sha256": "3e75a903d6af8bd78e5a6eb2c354d62366098f5ac3b4b658f6642e48492f1a19",
+   "built_at": "2027-01-01T09:02:21+00:00",
+   "source": "tl_2026_01_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "02",
+   "path": "PUMA20/state=02/tl_2026_02_puma20.parquet",
+   "rows": 5,
+   "bytes": 497386,
+   "sha256": "3e64ecc6a856e60f7681413084c8eab24806285237fade4ed7e712a98e4490d2",
+   "built_at": "2027-01-01T09:02:21+00:00",
+   "source": "tl_2026_02_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "04",
+   "path": "PUMA20/state=04/tl_2026_04_puma20.parquet",
+   "rows": 57,
+   "bytes": 1692805,
+   "sha256": "bfde82b475ce7ffd97b8f804a6da08b94b73c4bdcaf635ec88f9fe456d211695",
+   "built_at": "2027-01-01T09:02:21+00:00",
+   "source": "tl_2026_04_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "05",
+   "path": "PUMA20/state=05/tl_2026_05_puma20.parquet",
+   "rows": 20,
+   "bytes": 1599424,
+   "sha256": "30d212c2058246c2d5c73d5c4f3419cd8acda91d98c548258bdc961d39119d58",
+   "built_at": "2027-01-01T09:02:21+00:00",
+   "source": "tl_2026_05_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "06",
+   "path": "PUMA20/state=06/tl_2026_06_puma20.parquet",
+   "rows": 281,
+   "bytes": 5136660,
+   "sha256": "37122060b1f2fd577a657ce6fd827fd6b05404d0871a48685b914d898d70f99f",
+   "built_at": "2027-01-01T09:02:22+00:00",
+   "source": "tl_2026_06_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "08",
+   "path": "PUMA20/state=08/tl_2026_08_puma20.parquet",
+   "rows": 45,
+   "bytes": 1063521,
+   "sha256": "4537c7256a0541fd72095a5cdb5bfd2a1eb812b9f132467ec166c46ba43ae8bb",
+   "built_at": "2027-01-01T09:02:21+00:00",
+   "source": "tl_2026_08_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "09",
+   "path": "PUMA20/state=09/tl_2026_09_puma20.parquet",
+   "rows": 25,
+   "bytes": 288466,
+   "sha256": "d9c02102f8e4e59f55362c758d09adc3751854e8f40b0f346cf70f136d770f71",
+   "built_at": "2027-01-01T09:02:21+00:00",
+   "source": "tl_2026_09_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "10",
+   "path": "PUMA20/state=10/tl_2026_10_puma20.parquet",
+   "rows": 8,
+   "bytes": 171063,
+   "sha256": "fae9f1b42e4e567d79d9c733876eacbc6264c2e6a63b1823d18a091b23bd5f10",
+   "built_at": "2027-01-01T09:02:21+00:00",
+   "source": "tl_2026_10_puma20.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "11",
+   "path": "PUMA20/state=11/tl_2026_11_puma20.parquet",
+   "rows": 6,
+   "bytes": 127520,
+   "sha256": "76374c2703bb6c519f1046a579c886b1ed71f6568c8036cf8f4058609c0127d4",
+   "built_at": "2027-01-01T09:02:22+00:00",
+   "source": "tl_2026_11_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "12",
+   "path": "PUMA20/state=12/tl_2026_12_puma20.parquet",
+   "rows": 168,
+   "bytes": 2271998,
+   "sha256": "9d0d2a130b311903ba8b7ec3dcba854815618dda5e823db9f430cacb0c770ce3",
+   "built_at": "2027-01-01T09:02:22+00:00",
+   "source": "tl_2026_12_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "13",
+   "path": "PUMA20/state=13/tl_2026_13_puma20.parquet",
+   "rows": 77,
+   "bytes": 2751568,
+   "sha256": "82915a858462fc23f0dd003841504a1743c09d19280357fddbf4b3d46d3fe140",
+   "built_at": "2027-01-01T09:02:22+00:00",
+   "source": "tl_2026_13_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "15",
+   "path": "PUMA20/state=15/tl_2026_15_puma20.parquet",
+   "rows": 10,
+   "bytes": 130467,
+   "sha256": "5c1709870d5b458d3558f66a99ac6ff6fabb20d24407e968c611368736f76853",
+   "built_at": "2027-01-01T09:02:22+00:00",
+   "source": "tl_2026_15_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "16",
+   "path": "PUMA20/state=16/tl_2026_16_puma20.parquet",
+   "rows": 14,
+   "bytes": 981823,
+   "sha256": "024ae99251114b3b799a1de09f570bfde9217f65eb516002476f392caca662e4",
+   "built_at": "2027-01-01T09:02:22+00:00",
+   "source": "tl_2026_16_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "17",
+   "path": "PUMA20/state=17/tl_2026_17_puma20.parquet",
+   "rows": 88,
+   "bytes": 1329711,
+   "sha256": "43fef8f8433165a2fa2bfab1ded9a66a825038ae3d91777f10c80517f410043f",
+   "built_at": "2027-01-01T09:02:23+00:00",
+   "source": "tl_2026_17_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "18",
+   "path": "PUMA20/state=18/tl_2026_18_puma20.parquet",
+   "rows": 51,
+   "bytes": 987758,
+   "sha256": "7b35f54bf621cfced983623605f0edca3fbe658b1fb6020158d42f160eff3015",
+   "built_at": "2027-01-01T09:02:23+00:00",
+   "source": "tl_2026_18_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "19",
+   "path": "PUMA20/state=19/tl_2026_19_puma20.parquet",
+   "rows": 24,
+   "bytes": 648739,
+   "sha256": "1612b3430f19ba5b2da6a8ca941e96a74376883bbf9139d00e2d263d9dbeb318",
+   "built_at": "2027-01-01T09:02:22+00:00",
+   "source": "tl_2026_19_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "20",
+   "path": "PUMA20/state=20/tl_2026_20_puma20.parquet",
+   "rows": 21,
+   "bytes": 515979,
+   "sha256": "652e86107d7d5f5d534e91ee9343a6243c76a375c1a2160f87b84ea799e15e35",
+   "built_at": "2027-01-01T09:02:23+00:00",
+   "source": "tl_2026_20_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "21",
+   "path": "PUMA20/state=21/tl_2026_21_puma20.parquet",
+   "rows": 35,
+   "bytes": 1448449,
+   "sha256": "6c89373180403b2c60b3bac0763fc4d264d66838349baedf382aa782adb55cca",
+   "built_at": "2027-01-01T09:02:23+00:00",
+   "source": "tl_2026_21_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "22",
+   "path": "PUMA20/state=22/tl_2026_22_puma20.parquet",
+   "rows": 35,
+   "bytes": 1268254,
+   "sha256": "13935a79459f5f9f80cd1f2b05d593a7dd011dfcc6299747b565fac2fcf5d528",
+   "built_at": "2027-01-01T09:02:23+00:00",
+   "source": "tl_2026_22_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "23",
+   "path": "PUMA20/state=23/tl_2026_23_puma20.parquet",
+   "rows": 10,
+   "bytes": 643579,
+   "sha256": "22d2a2f54c6f7aaa6a7dedbefb6b1bfd4de5a35f2b6a2800360522ea289e93f0",
+   "built_at": "2027-01-01T09:02:23+00:00",
+   "source": "tl_2026_23_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "24",
+   "path": "PUMA20/state=24/tl_2026_24_puma20.parquet",
+   "rows": 48,
+   "bytes": 1015485,
+   "sha256": "d9a8a56765bdab8fb754693e23f26d5a818cb8ad8af2731b86a9a847d13cad22",
+   "built_at": "2027-01-01T09:02:23+00:00",
+   "source": "tl_2026_24_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "25",
+   "path": "PUMA20/state=25/tl_2026_25_puma20.parquet",
+   "rows": 54,
+   "bytes": 678448,
+   "sha256": "1346d5df8cf65cb49fb9e5dbd4058e7dae834d5ce1910fd4980c3d282bdee713",
+   "built_at": "2027-01-01T09:02:24+00:00",
+   "source": "tl_2026_25_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "26",
+   "path": "PUMA20/state=26/tl_2026_26_puma20.parquet",
+   "rows": 68,
+   "bytes": 606408,
+   "sha256": "08ae591f3fb81ae9876a245c69f8b1f8701fde39f682dbdd0aa5cc0175c8547b",
+   "built_at": "2027-01-01T09:02:24+00:00",
+   "source": "tl_2026_26_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "27",
+   "path": "PUMA20/state=27/tl_2026_27_puma20.parquet",
+   "rows": 48,
+   "bytes": 1219086,
+   "sha256": "492cbd16f20fbf37f8badf625b332b84ea2b3c81881afbd58573215685850416",
+   "built_at": "2027-01-01T09:02:24+00:00",
+   "source": "tl_2026_27_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "28",
+   "path": "PUMA20/state=28/tl_2026_28_puma20.parquet",
+   "rows": 21,
+   "bytes": 945329,
+   "sha256": "45b08fa0228535c33c0e113e09ff17929618001237a2e3a7e0240ada31502c68",
+   "built_at": "2027-01-01T09:02:24+00:00",
+   "source": "tl_2026_28_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "29",
+   "path": "PUMA20/state=29/tl_2026_29_puma20.parquet",
+   "rows": 47,
+   "bytes": 1295290,
+   "sha256": "1663ad2020a040970b73b15773194dd9b5f79520ca0472b8914560e80f3a5560",
+   "built_at": "2027-01-01T09:02:24+00:00",
+   "source": "tl_2026_29_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "30",
+   "path": "PUMA20/state=30/tl_2026_30_puma20.parquet",
+   "rows": 8,
+   "bytes": 966062,
+   "sha256": "b58fa85037afc462c7359eec5a26d6b3fb7bc62867a646c383cf8fd846148d7a",
+   "built_at": "2027-01-01T09:02:25+00:00",
+   "source": "tl_2026_30_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "31",
+   "path": "PUMA20/state=31/tl_2026_31_puma20.parquet",
+   "rows": 14,
+   "bytes": 382427,
+   "sha256": "d568b45f88f22895d150d36f9f55a0a40892b579b45488136c8683dad18ef4c5",
+   "built_at": "2027-01-01T09:02:25+00:00",
+   "source": "tl_2026_31_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "32",
+   "path": "PUMA20/state=32/tl_2026_32_puma20.parquet",
+   "rows": 20,
+   "bytes": 395739,
+   "sha256": "1e20d5b3907b2dbd565df3a7828e6de2332ad158e65980d2a1e6743f148b328c",
+   "built_at": "2027-01-01T09:02:25+00:00",
+   "source": "tl_2026_32_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "33",
+   "path": "PUMA20/state=33/tl_2026_33_puma20.parquet",
+   "rows": 10,
+   "bytes": 352238,
+   "sha256": "c03df0db5d92b28f74563d2641373cdb52d2d4c6f959c2d0dbd9ae079c30b82c",
+   "built_at": "2027-01-01T09:02:25+00:00",
+   "source": "tl_2026_33_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "34",
+   "path": "PUMA20/state=34/tl_2026_34_puma20.parquet",
+   "rows": 74,
+   "bytes": 2010156,
+   "sha256": "813ed55e52ee722d39c378b2e542b89e358e40889fe8d36d0b2ddb5330aa5d78",
+   "built_at": "2027-01-01T09:02:25+00:00",
+   "source": "tl_2026_34_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "35",
+   "path": "PUMA20/state=35/tl_2026_35_puma20.parquet",
+   "rows": 17,
+   "bytes": 439860,
+   "sha256": "8463d9d2dd301e304274d229f4358cbf77ec6bf53c7b9b373e5d3a61bcd32494",
+   "built_at": "2027-01-01T09:02:25+00:00",
+   "source": "tl_2026_35_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "36",
+   "path": "PUMA20/state=36/tl_2026_36_puma20.parquet",
+   "rows": 144,
+   "bytes": 1302267,
+   "sha256": "e0f5467cadea15ef51a3cad3bbdddee6b77f16d6b42f9117d6f4f1febc422628",
+   "built_at": "2027-01-01T09:02:25+00:00",
+   "source": "tl_2026_36_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "37",
+   "path": "PUMA20/state=37/tl_2026_37_puma20.parquet",
+   "rows": 76,
+   "bytes": 3212929,
+   "sha256": "5affed447ef7e7a51fa38dc7ec7be4d51840f84094e1ed7d3c36c3bf07e86be3",
+   "built_at": "2027-01-01T09:02:26+00:00",
+   "source": "tl_2026_37_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "38",
+   "path": "PUMA20/state=38/tl_2026_38_puma20.parquet",
+   "rows": 6,
+   "bytes": 595572,
+   "sha256": "1f0391c5f29381b1c620d1d02761f957f076bd08951663469b98f8fbb7187319",
+   "built_at": "2027-01-01T09:02:26+00:00",
+   "source": "tl_2026_38_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "39",
+   "path": "PUMA20/state=39/tl_2026_39_puma20.parquet",
+   "rows": 90,
+   "bytes": 1243295,
+   "sha256": "4fcd6e25e79d6728a5bebc9c485ece277d352af615ba1c9e7cce305e6ea3ea9f",
+   "built_at": "2027-01-01T09:02:26+00:00",
+   "source": "tl_2026_39_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "40",
+   "path": "PUMA20/state=40/tl_2026_40_puma20.parquet",
+   "rows": 31,
+   "bytes": 885544,
+   "sha256": "5d8462f31ac5ee979dd96712cd0a1c93031a16eb8ac3564cbe3c87c505320b9f",
+   "built_at": "2027-01-01T09:02:26+00:00",
+   "source": "tl_2026_40_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "41",
+   "path": "PUMA20/state=41/tl_2026_41_puma20.parquet",
+   "rows": 35,
+   "bytes": 1535172,
+   "sha256": "0a244352b41032df80da784c811ed0f0326e332addf1cc5753442fc4faf92ced",
+   "built_at": "2027-01-01T09:02:26+00:00",
+   "source": "tl_2026_41_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "42",
+   "path": "PUMA20/state=42/tl_2026_42_puma20.parquet",
+   "rows": 95,
+   "bytes": 1963375,
+   "sha256": "1eb972f7d6f26705cc6f7843f54603c9045f4f76400384b6b846871f4b62612c",
+   "built_at": "2027-01-01T09:02:26+00:00",
+   "source": "tl_2026_42_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "44",
+   "path": "PUMA20/state=44/tl_2026_44_puma20.parquet",
+   "rows": 7,
+   "bytes": 90846,
+   "sha256": "a4dbc308d17a9efd4a3dff4deb1f455ac69fa4e32dfe5a83f26f1c72504ba0b5",
+   "built_at": "2027-01-01T09:02:26+00:00",
+   "source": "tl_2026_44_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "45",
+   "path": "PUMA20/state=45/tl_2026_45_puma20.parquet",
+   "rows": 41,
+   "bytes": 1762759,
+   "sha256": "a4479a4b3890caee46822fc6f83ce29d5d252f623b93a3797093e8070fc7b882",
+   "built_at": "2027-01-01T09:02:27+00:00",
+   "source": "tl_2026_45_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "46",
+   "path": "PUMA20/state=46/tl_2026_46_puma20.parquet",
+   "rows": 6,
+   "bytes": 522532,
+   "sha256": "bfa882bbffd96c4a16c589af48c834caef392de5b5558ffcfff23ae87c4e4dc6",
+   "built_at": "2027-01-01T09:02:27+00:00",
+   "source": "tl_2026_46_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "47",
+   "path": "PUMA20/state=47/tl_2026_47_puma20.parquet",
+   "rows": 58,
+   "bytes": 2052913,
+   "sha256": "f0a25004e3e574e3a4683ab75ff7191edd5d2fadb1dc342939aa04fd361748f1",
+   "built_at": "2027-01-01T09:02:27+00:00",
+   "source": "tl_2026_47_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "48",
+   "path": "PUMA20/state=48/tl_2026_48_puma20.parquet",
+   "rows": 217,
+   "bytes": 4857854,
+   "sha256": "68d78a2b881cd5445b182616406e4988064cbbf13ec5652d20cfe1ec636dfb78",
+   "built_at": "2027-01-01T09:02:27+00:00",
+   "source": "tl_2026_48_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "49",
+   "path": "PUMA20/state=49/tl_2026_49_puma20.parquet",
+   "rows": 23,
+   "bytes": 1137022,
+   "sha256": "863c671fbbb3dd8a5a7d04731558cb88fea15a467d8340090b5f16160fd938fb",
+   "built_at": "2027-01-01T09:02:27+00:00",
+   "source": "tl_2026_49_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "50",
+   "path": "PUMA20/state=50/tl_2026_50_puma20.parquet",
+   "rows": 4,
+   "bytes": 197339,
+   "sha256": "69b113211113dbead7b8f9b360d51efab99ef5d62134d102919e7e87e895e7ce",
+   "built_at": "2027-01-01T09:02:27+00:00",
+   "source": "tl_2026_50_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "51",
+   "path": "PUMA20/state=51/tl_2026_51_puma20.parquet",
+   "rows": 60,
+   "bytes": 3196487,
+   "sha256": "b5410d4feb7719c953262b58f5b786a5b431b467b22bbc0f7d3d49a78f86d38d",
+   "built_at": "2027-01-01T09:02:28+00:00",
+   "source": "tl_2026_51_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "53",
+   "path": "PUMA20/state=53/tl_2026_53_puma20.parquet",
+   "rows": 61,
+   "bytes": 1489890,
+   "sha256": "5e51f88a0af060b63bba060c9915fb80f020c757394ddc2fc9e7987bb2eb7e83",
+   "built_at": "2027-01-01T09:02:28+00:00",
+   "source": "tl_2026_53_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "54",
+   "path": "PUMA20/state=54/tl_2026_54_puma20.parquet",
+   "rows": 12,
+   "bytes": 873578,
+   "sha256": "b279d89c55b9b1f167391edc1b42b13b9766d29ec0237894db5c87350c74de4e",
+   "built_at": "2027-01-01T09:02:28+00:00",
+   "source": "tl_2026_54_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "55",
+   "path": "PUMA20/state=55/tl_2026_55_puma20.parquet",
+   "rows": 43,
+   "bytes": 829623,
+   "sha256": "9fe384a58fc551c7fe0dcc57c7376be65b9fa9accbdff4e50b90856800f2013e",
+   "built_at": "2027-01-01T09:02:28+00:00",
+   "source": "tl_2026_55_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "56",
+   "path": "PUMA20/state=56/tl_2026_56_puma20.parquet",
+   "rows": 5,
+   "bytes": 270632,
+   "sha256": "a5598fa095b5497823cb22ba2bcbf9ac6d21af58e09aea109f48601eb096b577",
+   "built_at": "2027-01-01T09:02:28+00:00",
+   "source": "tl_2026_56_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "66",
+   "path": "PUMA20/state=66/tl_2026_66_puma20.parquet",
+   "rows": 1,
+   "bytes": 14170,
+   "sha256": "3aaaa2963138c2d45e538321987e4bad1351f3c4f45cc57db7b7741ff0563a6e",
+   "built_at": "2027-01-01T09:02:28+00:00",
+   "source": "tl_2026_66_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  },
+  {
+   "area": "72",
+   "path": "PUMA20/state=72/tl_2026_72_puma20.parquet",
+   "rows": 24,
+   "bytes": 517556,
+   "sha256": "87ab04502982bf9d3567de246c68fc5f6b67a6f247c2f65b5b86a39b6d994144",
+   "built_at": "2027-01-01T09:02:28+00:00",
+   "source": "tl_2026_72_puma20.zip",
+   "modified": "2026-10-06 19:34"
+  }
+ ]
+}

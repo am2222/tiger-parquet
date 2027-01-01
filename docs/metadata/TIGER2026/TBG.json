@@ -1,0 +1,103 @@
+{
+ "layer": "TBG",
+ "year": 2026,
+ "title": "Tribal block groups",
+ "description": "Block groups defined within American Indian areas.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/TBG/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "AIANNHCE",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/ Native Hawaiian area census code. Legal federally recognized American Indian area code."
+  },
+  {
+   "name": "TTRACTCE",
+   "type": "VARCHAR",
+   "description": "Current tribal census tract code"
+  },
+  {
+   "name": "TBLKGPCE",
+   "type": "VARCHAR",
+   "description": "Current tribal block group letter"
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "Tribal block group identifier; a concatenation of Current American Indian/Alaska Native/Native Hawaiian area census code, tribal census tract code, and tribal block group letter"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified tribal block group identifier; a concatenation of census survey summary level information with the tribal block group identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAMELSAD",
+   "type": "VARCHAR",
+   "description": "Current name and the translated legal/statistical area description for the tribal block group"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "AIANNHCE": "0010",
+  "TTRACTCE": "T00100",
+  "TBLKGPCE": "A",
+  "GEOID": "0010T00100A",
+  "GEOIDFQ": "2580000US0010T00100A",
+  "NAMELSAD": "Tribal Block Group A",
+  "MTFCC": "G2410",
+  "ALAND": 1485330736,
+  "AWATER": 116317,
+  "INTPTLAT": "+34.7743031",
+  "INTPTLON": "-107.6602097"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "TBG/tl_2026_us_tbg.parquet",
+   "rows": 936,
+   "bytes": 10148950,
+   "sha256": "29fe363b09e6278fa3570a99e9f5c9d8551b50a21253b741a84969730015b9e9",
+   "built_at": "2027-01-01T09:03:09+00:00",
+   "source": "tl_2026_us_tbg.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}

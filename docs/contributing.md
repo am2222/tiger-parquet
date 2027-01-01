@@ -1,36 +1,33 @@
-# Add a Dataset
+# Add a Layer
 
-A dataset is one function in
-[`src/tiger_parquet/datasets/tiger.py`](https://github.com/am2222/tiger-parquet/blob/main/src/tiger_parquet/datasets/tiger.py):
+A layer is one call in
+[`src/tiger_parquet/layers.py`](https://github.com/am2222/tiger-parquet/blob/main/src/tiger_parquet/layers.py), named after
+its Census folder:
 
 ```python
-@dataset(title="Counties", id="GEOID")
-def county(tiger: Tiger):
-    """Counties and equivalent areas, such as parishes, boroughs and independent cities."""
-    return tiger.national("COUNTY")
+layer(
+    "PUMA20",
+    "Public Use Microdata Areas",
+    "Areas used to publish Census microdata.",
+    "GEOID20",
+    states=STATES - {"60"},
+)
 ```
 
-| Part | What it becomes |
+| Part | What it is |
 |---|---|
-| The function's name | the `layer` in the path |
-| `title` and the docstring | the docs page |
-| `id` | the column that must be unique |
-| `tiger: Tiger` | the source, ready for the year being built |
-| `tiger.national("COUNTY")` | one file for the country |
-| `tiger.by_state("TRACT")` | one file per state, merged into one dataset |
+| `"PUMA20"` | the folder on the Census Bureau's server, and in our datasets |
+| title and description | the docs page |
+| `"GEOID20"` | the columns to look a row up by |
+| `states` | the states that must have a file, all 56 if you leave it out. `SOME` accepts any |
+| `columns` | definitions that the Census Bureau's metadata lacks. The build says so when one is missing |
 
-Build and check it:
+Whether there is one file for the country, one per state or one per county follows from the Census file names.
+
+Build and check it, then add it to the two lists in `huggingface/README.md`:
 
 ```sh
-uv run tiger-parquet build county --year 2026
+uv run tiger-parquet build PUMA20 --year 2026
 ```
 
-Then copy `build/county.json` to `docs/metadata/tiger/year=2026/`. The docs page, menu entry and release row come from it.
-Once merged, the daily build publishes the dataset.
-Column definitions come from the Census Bureau's metadata. If one is missing, the build says so, and you add it with
-`columns={"NAME": "..."}`.
-
-## A new source
-
-A source is a class with a `product` name, built with a year. Its methods return the files to read. See `Tiger` in
-[`sources.py`](https://github.com/am2222/tiger-parquet/blob/main/src/tiger_parquet/sources.py).
+Once merged, the daily build publishes the layer.

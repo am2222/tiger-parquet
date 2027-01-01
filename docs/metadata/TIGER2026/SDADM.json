@@ -1,0 +1,127 @@
+{
+ "layer": "SDADM",
+ "year": 2026,
+ "title": "Administrative school districts",
+ "description": "School districts that only administer others.",
+ "key": [
+  "GEOID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/SDADM/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current School District Administrative Area State-based"
+  },
+  {
+   "name": "SDADMLEA",
+   "type": "VARCHAR",
+   "description": "Current school district administrative area local education agency code. A code of 99996 indicates a school district administrative area that has not been defined."
+  },
+  {
+   "name": "GEOID",
+   "type": "VARCHAR",
+   "description": "School district identifier; a concatenation of the current state Federal Information Processing Series (FIPS) code and school district administrative area local education agency code"
+  },
+  {
+   "name": "GEOIDFQ",
+   "type": "VARCHAR",
+   "description": "Fully qualified school district administrative area identifier; a concatenation of census survey summary level information with the school district administrative area identifier. The GEOIDFQ attribute is calculated to facilitate joining census spatial data to census survey summary files."
+  },
+  {
+   "name": "NAME",
+   "type": "VARCHAR",
+   "description": "Current school district administrative area name"
+  },
+  {
+   "name": "LSAD",
+   "type": "VARCHAR",
+   "description": "Current legal/statistical area description code for school district administrative area"
+  },
+  {
+   "name": "LOGRADE",
+   "type": "VARCHAR",
+   "description": "Current lowest grade covered by school district"
+  },
+  {
+   "name": "HIGRADE",
+   "type": "VARCHAR",
+   "description": "Current highest grade covered by school district"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "SDTYP",
+   "type": "VARCHAR",
+   "description": "Current school district type"
+  },
+  {
+   "name": "FUNCSTAT",
+   "type": "VARCHAR",
+   "description": "Current functional status"
+  },
+  {
+   "name": "ALAND",
+   "type": "BIGINT",
+   "description": "Current land area (square meters)"
+  },
+  {
+   "name": "AWATER",
+   "type": "BIGINT",
+   "description": "Current water area (square meters)"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Current latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Current longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "STATEFP": "50",
+  "SDADMLEA": "00007",
+  "GEOID": "5000007",
+  "GEOIDFQ": "9800000US5000007",
+  "NAME": "Barre Supervisory Union",
+  "LSAD": "00",
+  "LOGRADE": "PK",
+  "HIGRADE": "12",
+  "MTFCC": "G5430",
+  "SDTYP": null,
+  "FUNCSTAT": "E",
+  "ALAND": 89511446,
+  "AWATER": 476695,
+  "INTPTLAT": "+44.1829927",
+  "INTPTLON": "-072.4750489"
+ },
+ "files": [
+  {
+   "area": "50",
+   "path": "SDADM/state=50/tl_2026_50_sdadm.parquet",
+   "rows": 52,
+   "bytes": 399222,
+   "sha256": "03a55c99c2023ab8f240dd28279cca16d9bd8a49ec12b3ed155521c43e70667d",
+   "built_at": "2027-01-01T09:03:05+00:00",
+   "source": "tl_2026_50_sdadm.zip",
+   "modified": "2026-10-06 19:34"
+  }
+ ]
+}

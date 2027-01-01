@@ -1,0 +1,389 @@
+{
+ "layer": "FACES",
+ "year": 2026,
+ "title": "Topological faces",
+ "description": "The smallest areas in TIGER, with the code of every area each one belongs to.",
+ "key": [
+  "TFID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/FACES/",
+ "expected_files": 3235,
+ "columns": [
+  {
+   "name": "TFID",
+   "type": "BIGINT",
+   "description": "Permanent face ID"
+  },
+  {
+   "name": "STATEFP20",
+   "type": "VARCHAR",
+   "description": "2020 Census state Federal Information Processing Series (FIPS) codes"
+  },
+  {
+   "name": "COUNTYFP20",
+   "type": "VARCHAR",
+   "description": "2020 Census county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "TRACTCE20",
+   "type": "VARCHAR",
+   "description": "2020 Census census tract code"
+  },
+  {
+   "name": "BLKGRPCE20",
+   "type": "VARCHAR",
+   "description": "2020 Census block group number. A block group number of 0 represents a water block group."
+  },
+  {
+   "name": "BLOCKCE20",
+   "type": "VARCHAR",
+   "description": "2020 Census tabulation block number"
+  },
+  {
+   "name": "SUFFIX1CE",
+   "type": "VARCHAR",
+   "description": "Current census block suffix 1"
+  },
+  {
+   "name": "ZCTA5CE20",
+   "type": "VARCHAR",
+   "description": "2020 Census 5-digit ZIP Code Tabulation Area code"
+  },
+  {
+   "name": "UACE20",
+   "type": "VARCHAR",
+   "description": "2020 Census urban area code"
+  },
+  {
+   "name": "PUMACE20",
+   "type": "VARCHAR",
+   "description": "2020 Census public use microdata area code"
+  },
+  {
+   "name": "STATEFP",
+   "type": "VARCHAR",
+   "description": "Current state Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "COUNTYFP",
+   "type": "VARCHAR",
+   "description": "Current county Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "TRACTCE",
+   "type": "VARCHAR",
+   "description": "Current census tract code"
+  },
+  {
+   "name": "BLKGRPCE",
+   "type": "VARCHAR",
+   "description": "Current block group number. A block group number of 0 represents a water block group."
+  },
+  {
+   "name": "COUSUBFP",
+   "type": "VARCHAR",
+   "description": "Current county subdivision Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "SUBMCDFP",
+   "type": "VARCHAR",
+   "description": "Current subminor civil division Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "ESTATEFP",
+   "type": "VARCHAR",
+   "description": "Current estate Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "CONCTYFP",
+   "type": "VARCHAR",
+   "description": "Current consolidated city Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "PLACEFP",
+   "type": "VARCHAR",
+   "description": "Current place Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "AIANNHFP",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/Native Hawaiian area FIPS code"
+  },
+  {
+   "name": "AIANNHCE",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/Native Hawaiian area census code"
+  },
+  {
+   "name": "COMPTYP",
+   "type": "VARCHAR",
+   "description": "Current American Indian/Alaska Native/Native Hawaiian area reservation/statistical area or off-reservation trust land Hawaiian homeland indicator"
+  },
+  {
+   "name": "TRSUBFP",
+   "type": "VARCHAR",
+   "description": "Current American Indian tribal subdivision FIPS code"
+  },
+  {
+   "name": "TRSUBCE",
+   "type": "VARCHAR",
+   "description": "Current American Indian tribal subdivision code. A code of 999 represents the balance of AIAN with at least one tribal subdivision that is not in a tribal subdivision."
+  },
+  {
+   "name": "ANRCFP",
+   "type": "VARCHAR",
+   "description": "Current Alaska Native Regional Corporation Federal Information Processing Series (FIPS) code"
+  },
+  {
+   "name": "TTRACTCE",
+   "type": "VARCHAR",
+   "description": "Current tribal census tract code"
+  },
+  {
+   "name": "TBLKGPCE",
+   "type": "VARCHAR",
+   "description": "Current tribal block group letter"
+  },
+  {
+   "name": "ELSDLEA",
+   "type": "VARCHAR",
+   "description": "Current elementary school district local education agency code"
+  },
+  {
+   "name": "SCSDLEA",
+   "type": "VARCHAR",
+   "description": "Current secondary school district local education agency code"
+  },
+  {
+   "name": "UNSDLEA",
+   "type": "VARCHAR",
+   "description": "Current unified school district local education agency code. A code of 99997 represents a school district that has not been defined."
+  },
+  {
+   "name": "SDADMLEA",
+   "type": "VARCHAR",
+   "description": "Current school district administrative area local education agency code. A code of 99996 represents a school district administrative area that has not been defined"
+  },
+  {
+   "name": "CD120FP",
+   "type": "VARCHAR",
+   "description": "120th congressional district code"
+  },
+  {
+   "name": "SLDUST",
+   "type": "VARCHAR",
+   "description": "Current state legislative district (upper chamber) code"
+  },
+  {
+   "name": "SLDLST",
+   "type": "VARCHAR",
+   "description": "Current state legislative district (lower chamber) code"
+  },
+  {
+   "name": "CSAFP",
+   "type": "VARCHAR",
+   "description": "Current combined statistical area code"
+  },
+  {
+   "name": "CBSAFP",
+   "type": "VARCHAR",
+   "description": "Current metropolitan statistical area/micropolitan statistical area code"
+  },
+  {
+   "name": "METDIVFP",
+   "type": "VARCHAR",
+   "description": "Current metropolitan division code"
+  },
+  {
+   "name": "LWFLAG",
+   "type": "VARCHAR",
+   "description": "land/water flag"
+  },
+  {
+   "name": "OFFSET",
+   "type": "VARCHAR",
+   "description": "Geographic corridor/offset flag"
+  },
+  {
+   "name": "ATOTAL",
+   "type": "BIGINT",
+   "description": "Total Area"
+  },
+  {
+   "name": "INTPTLAT",
+   "type": "VARCHAR",
+   "description": "Latitude of the internal point"
+  },
+  {
+   "name": "INTPTLON",
+   "type": "VARCHAR",
+   "description": "Longitude of the internal point"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "TFID": 211661918,
+  "STATEFP20": "10",
+  "COUNTYFP20": "001",
+  "TRACTCE20": "040100",
+  "BLKGRPCE20": "3",
+  "BLOCKCE20": "3011",
+  "SUFFIX1CE": null,
+  "ZCTA5CE20": "19938",
+  "UACE20": null,
+  "PUMACE20": "00200",
+  "STATEFP": "10",
+  "COUNTYFP": "001",
+  "TRACTCE": "040100",
+  "BLKGRPCE": "3",
+  "COUSUBFP": "91480",
+  "SUBMCDFP": null,
+  "ESTATEFP": null,
+  "CONCTYFP": null,
+  "PLACEFP": null,
+  "AIANNHFP": null,
+  "AIANNHCE": null,
+  "COMPTYP": null,
+  "TRSUBFP": null,
+  "TRSUBCE": null,
+  "ANRCFP": null,
+  "TTRACTCE": null,
+  "TBLKGPCE": null,
+  "ELSDLEA": null,
+  "SCSDLEA": null,
+  "UNSDLEA": "01620",
+  "SDADMLEA": null,
+  "CD120FP": "00",
+  "SLDUST": "015",
+  "SLDLST": "011",
+  "CSAFP": "428",
+  "CBSAFP": "20100",
+  "METDIVFP": null,
+  "LWFLAG": "L",
+  "OFFSET": "N",
+  "ATOTAL": 195533,
+  "INTPTLAT": "+39.2647309",
+  "INTPTLON": "-75.7398346"
+ },
+ "files": [
+  {
+   "area": "10001",
+   "path": "FACES/state=10/county=001/tl_2026_10001_faces.parquet",
+   "rows": 5407,
+   "bytes": 2173053,
+   "sha256": "cf8b160fba2e48fc8eb0d5fedda91e3e7177e019bb5fad425bbd8be5736da13f",
+   "built_at": "2027-01-01T09:01:35+00:00",
+   "source": "tl_2026_10001_faces.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10003",
+   "path": "FACES/state=10/county=003/tl_2026_10003_faces.parquet",
+   "rows": 10967,
+   "bytes": 3372760,
+   "sha256": "85a4f3eec1c6839e34bcdd3f28c24dacac4be27d08675eddb829280faf51f66d",
+   "built_at": "2027-01-01T09:01:35+00:00",
+   "source": "tl_2026_10003_faces.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "10005",
+   "path": "FACES/state=10/county=005/tl_2026_10005_faces.parquet",
+   "rows": 9863,
+   "bytes": 4170294,
+   "sha256": "ea84dd11b7b932f68bdd5d951ed40b2ccd3d15ba26932a85dda53b349af67cde",
+   "built_at": "2027-01-01T09:01:35+00:00",
+   "source": "tl_2026_10005_faces.zip",
+   "modified": "2026-10-06 15:30"
+  },
+  {
+   "area": "44001",
+   "path": "FACES/state=44/county=001/tl_2026_44001_faces.parquet",
+   "rows": 1430,
+   "bytes": 479858,
+   "sha256": "e7cf7a5fa6491687d2935c6ec0088e84269552ada0fe26532fb76a63b24996e8",
+   "built_at": "2027-01-01T09:01:35+00:00",
+   "source": "tl_2026_44001_faces.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44003",
+   "path": "FACES/state=44/county=003/tl_2026_44003_faces.parquet",
+   "rows": 6334,
+   "bytes": 2544195,
+   "sha256": "c65fe739266cb05b214ae2dc63b2f793eade934952cb0968f348f39ff8df5b03",
+   "built_at": "2027-01-01T09:01:36+00:00",
+   "source": "tl_2026_44003_faces.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44005",
+   "path": "FACES/state=44/county=005/tl_2026_44005_faces.parquet",
+   "rows": 3644,
+   "bytes": 1649739,
+   "sha256": "5ead9a2321abcab51b8099daf74e3bf3d5958fe261094ce0712d069718ba280c",
+   "built_at": "2027-01-01T09:01:35+00:00",
+   "source": "tl_2026_44005_faces.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44007",
+   "path": "FACES/state=44/county=007/tl_2026_44007_faces.parquet",
+   "rows": 19384,
+   "bytes": 5765067,
+   "sha256": "52920d99bf1997952d4827710cc8e7fd103facb18f265c91f2d56de57440378c",
+   "built_at": "2027-01-01T09:01:37+00:00",
+   "source": "tl_2026_44007_faces.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "44009",
+   "path": "FACES/state=44/county=009/tl_2026_44009_faces.parquet",
+   "rows": 8025,
+   "bytes": 4038130,
+   "sha256": "2e1ca08c69edf364379aca3e2832eccc53ec595290c1b2b7c014459beb1b92b5",
+   "built_at": "2027-01-01T09:01:36+00:00",
+   "source": "tl_2026_44009_faces.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "78010",
+   "path": "FACES/state=78/county=010/tl_2026_78010_faces.parquet",
+   "rows": 3000,
+   "bytes": 1012327,
+   "sha256": "73aa93b1e48221f8a123b315fe378302d4b26c48bab3f946d8b157890021e155",
+   "built_at": "2027-01-01T09:01:36+00:00",
+   "source": "tl_2026_78010_faces.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "78020",
+   "path": "FACES/state=78/county=020/tl_2026_78020_faces.parquet",
+   "rows": 584,
+   "bytes": 348067,
+   "sha256": "200d89524d398173bf5eadbfd6accf8d471fd40f7ec11d479b08ffe82d725306",
+   "built_at": "2027-01-01T09:01:36+00:00",
+   "source": "tl_2026_78020_faces.zip",
+   "modified": "2026-10-06 19:33"
+  },
+  {
+   "area": "78030",
+   "path": "FACES/state=78/county=030/tl_2026_78030_faces.parquet",
+   "rows": 1532,
+   "bytes": 793050,
+   "sha256": "7826fa026f074b5eafa42a10432add124889f93622e8e36a64a0ff58e8e4ba49",
+   "built_at": "2027-01-01T09:01:37+00:00",
+   "source": "tl_2026_78030_faces.zip",
+   "modified": "2026-10-06 19:33"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "layer": "PRIMARYROADS",
+ "year": 2026,
+ "title": "Primary roads",
+ "description": "Interstates and other limited-access highways.",
+ "key": [
+  "LINEARID"
+ ],
+ "source": "https://www2.census.gov/geo/tiger/TIGER2026/PRIMARYROADS/",
+ "expected_files": 1,
+ "columns": [
+  {
+   "name": "LINEARID",
+   "type": "VARCHAR",
+   "description": "Linear feature identifier"
+  },
+  {
+   "name": "FULLNAME",
+   "type": "VARCHAR",
+   "description": "Concatenation of expanded text for prefix qualifier, prefix direction, prefix type, base name, suffix type, suffix direction, and suffix qualifier (as available) with a space between each expanded text field"
+  },
+  {
+   "name": "RTTYP",
+   "type": "VARCHAR",
+   "description": "Route type code"
+  },
+  {
+   "name": "MTFCC",
+   "type": "VARCHAR",
+   "description": "MAF/TIGER feature class code"
+  },
+  {
+   "name": "geometry",
+   "type": "GEOMETRY('EPSG:4269')",
+   "description": "Shape, in NAD83 (EPSG:4269), longitude before latitude."
+  },
+  {
+   "name": "bbox",
+   "type": "STRUCT(xmin DOUBLE, ymin DOUBLE, xmax DOUBLE, ymax DOUBLE)",
+   "description": "Bounding box of the shape, in degrees. Filter on it to read only the part of the file you need."
+  }
+ ],
+ "example": {
+  "LINEARID": "1101000363000",
+  "FULLNAME": "I- 75",
+  "RTTYP": "I",
+  "MTFCC": "S1100"
+ },
+ "files": [
+  {
+   "area": "us",
+   "path": "PRIMARYROADS/tl_2026_us_primaryroads.parquet",
+   "rows": 17678,
+   "bytes": 28119847,
+   "sha256": "2b6984e7e0fffc10381a9c7683e2f3171abffafbb0161afcba3338f5132ca8f4",
+   "built_at": "2027-01-01T09:03:10+00:00",
+   "source": "tl_2026_us_primaryroads.zip",
+   "modified": "2026-10-06 21:45"
+  }
+ ]
+}
