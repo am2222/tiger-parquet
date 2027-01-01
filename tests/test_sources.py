@@ -3,8 +3,10 @@ from pathlib import Path
 
 import pytest
 
+from tiger_parquet import sources
 from tiger_parquet.registry import LAYERS
 from tiger_parquet.sources import (
+    ROOT,
     SourceError,
     SourceFile,
     column_definitions,
@@ -79,6 +81,19 @@ def test_download(tmp_path, serve, tract_zip):
         SourceFile(tract_zip.name, serve(tract_zip.name, tract_zip.read_bytes()), ""), tmp_path / "www"
     )
     assert got.name == tract_zip.name and got.read_bytes() == tract_zip.read_bytes()
+
+
+def test_a_file_the_website_refuses_comes_from_ftp(tmp_path, monkeypatch, tract_zip):
+    asked = []
+
+    def get(url, tries, wait):
+        asked.append(url)
+        return tract_zip.read_bytes() if url.startswith("ftp://") else b"<html>Request Rejected</html>"
+
+    monkeypatch.setattr(sources, "_get", get)
+    got = download(SourceFile("x.zip", ROOT + "TIGER2026/ROADS/x.zip", ""), tmp_path, wait=0)
+    assert got.read_bytes() == tract_zip.read_bytes()
+    assert asked[-1] == "ftp://ftp2.census.gov/geo/tiger/TIGER2026/ROADS/x.zip" and len(asked) == 3
 
 
 def test_dbf_rows_and_definitions(tract_zip):
