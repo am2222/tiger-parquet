@@ -135,6 +135,7 @@ in the names are also folders, which DuckDB and other tools read as the columns 
 COUNTY/tl_{year}_us_county.parquet
 TRACT/state=28/tl_{year}_28_tract.parquet
 ROADS/state=28/county=049/tl_{year}_28049_roads.parquet
+tiger.ddb                                          a DuckDB view on each layer
 metadata/ROADS.json                                columns, row counts, checksums, source files
 ```
 
@@ -144,14 +145,19 @@ shape's bounding box, which lets a query read only the part of a file it needs.
 ## Use it
 
 ```sql
+INSTALL spatial; LOAD spatial;
+ATTACH 'https://huggingface.co/datasets/hoja4090/TIGER{year}/resolve/main/tiger.ddb' AS tiger (READ_ONLY);
+
 -- Roads of Hinds County, Mississippi
 SELECT LINEARID, FULLNAME, geometry
-FROM read_parquet('hf://datasets/hoja4090/TIGER{year}/ROADS/*/*/*.parquet', hive_types_autocast = false)
+FROM tiger.roads
 WHERE state = '28' AND county = '049';
 ```
 
-`hive_types_autocast = false` keeps the codes as text, so `01` keeps its zero. Always filter the county-level layers by
-`state`: they have about 3,200 files, more than Hugging Face lets an anonymous user open in five minutes. To work
+`tiger.ddb` is a small DuckDB database (1.5 or later) with a view on each layer, named after its folder. The data stays
+in the Parquet files, and a query reads only what it needs. Always filter the county-level layers by `state`: they have
+about 3,200 files, more than Hugging Face lets an anonymous user open in five minutes. Avoid wildcards such as
+`ROADS/*/*/*.parquet`: listing the folders alone goes over its limit. To work
 with a whole layer, download it: `hf download hoja4090/TIGER{year} --repo-type dataset --include "ROADS/**"`.
 
 ## Layers

@@ -1,4 +1,4 @@
-"""tiger-parquet list | coverage | build | publish"""
+"""tiger-parquet list | coverage | build | publish | database"""
 
 from __future__ import annotations
 
@@ -11,10 +11,11 @@ import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from huggingface_hub import HfApi
+from huggingface_hub import HfApi, hf_hub_url
 
 from tiger_parquet.check import check
 from tiger_parquet.convert import build
+from tiger_parquet.database import NAME, build_database
 from tiger_parquet.publish import describe_file, describe_layer, is_current, merge, published, upload
 from tiger_parquet.registry import LAYERS, Layer, release
 from tiger_parquet.sources import Part, SourceError, download, list_folders, list_parts
@@ -86,6 +87,25 @@ def run(layer: Layer, year: int, out: Path, states: list[str], repo: str | None,
     return 1 if failed else 0
 
 
+def database(owner: str, year: int) -> int:
+    """Publish the database of a year, made from the metadata of its published files."""
+    api, repo = HfApi(), f"{owner}/{release(year)}"
+    with tempfile.TemporaryDirectory() as tmp:
+        api.snapshot_download(repo, repo_type="dataset", allow_patterns="metadata/*", local_dir=tmp)
+        out = Path(tmp) / NAME
+        base = hf_hub_url(repo, NAME, repo_type="dataset").removesuffix(f"/{NAME}")
+        count = build_database(Path(tmp) / "metadata", base, out)
+        api.upload_file(
+            path_or_fileobj=out,
+            path_in_repo=NAME,
+            repo_id=repo,
+            repo_type="dataset",
+            commit_message=f"Update {NAME}",
+        )
+    say(f"{release(year)}/{NAME}: {count} of {len(LAYERS)} layers")
+    return 0
+
+
 def coverage(year: int) -> int:
     """Is every layer the Census Bureau has for this year defined here, and the other way around?"""
     theirs, ours = list_folders(year), set(LAYERS)
@@ -103,6 +123,9 @@ def main(argv: list[str] | None = None) -> int:
     commands.add_parser("list", help="the layers, as a JSON array of names")
     p = commands.add_parser("coverage", help="compare the layers with the Census Bureau's folders")
     p.add_argument("--year", type=int, required=True)
+    p = commands.add_parser("database", help=f"publish {NAME}, a view on each published layer")
+    p.add_argument("--year", type=int, required=True)
+    p.add_argument("--owner", required=True, help="Hugging Face account with the dataset of each year")
     for name, text in (
         ("build", "build and check a layer"),
         ("publish", "build what changed, and upload it"),
@@ -126,6 +149,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if args.command == "coverage":
             return coverage(args.year)
+        if args.command == "database":
+            return database(args.owner, args.year)
         publishing = args.command == "publish"
         return run(
             LAYERS[args.layer],

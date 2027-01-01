@@ -6,8 +6,6 @@ Published on Hugging Face, one dataset per year: [TIGER2026](https://huggingface
 
 **Not an official U.S. Census Bureau product.**
 
-> Being filled: only `STATE` and `COUNTY` of 2025 and 2026 are published so far, of 49 layers.
-
 ## Build a layer
 
 ```sh
@@ -30,7 +28,7 @@ cd docs && npm install && npm run dev
 
 `Build` runs daily and publishes the files that Census changed. Finished files are skipped and failed ones are tried
 again the next day. After three failed days in a row it opens an issue, and closes it after a good run. `Docs` then
-rebuilds the site from the published metadata.
+rebuilds the site from the published metadata. Each dataset also gets a `tiger.ddb`, a DuckDB view on every layer.
 
 Setup:
 

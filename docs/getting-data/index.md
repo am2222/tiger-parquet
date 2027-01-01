@@ -4,9 +4,10 @@ You need [DuckDB](https://duckdb.org) 1.5 or later. There is nothing to download
 
 ```sql
 INSTALL spatial; LOAD spatial;
+ATTACH 'https://huggingface.co/datasets/hoja4090/TIGER2026/resolve/main/tiger.ddb' AS tiger (READ_ONLY);
 
 SELECT GEOID, NAMELSAD
-FROM 'hf://datasets/hoja4090/TIGER2026/COUNTY/tl_2026_us_county.parquet'
+FROM tiger.county
 WHERE STATEFP = '28'
 ORDER BY NAMELSAD;
 ```
@@ -20,6 +21,7 @@ Census Bureau's own folders and file names. State and county FIPS codes are fold
 COUNTY/tl_2026_us_county.parquet
 TRACT/state=28/tl_2026_28_tract.parquet
 ROADS/state=28/county=049/tl_2026_28049_roads.parquet
+tiger.ddb
 metadata/ROADS.json
 ```
 
@@ -28,7 +30,8 @@ metadata/ROADS.json
 | DuckDB, pandas, Polars | `hf://datasets/hoja4090/TIGER2026/` |
 | Anything else | `https://huggingface.co/datasets/hoja4090/TIGER2026/resolve/main/` |
 
-The JSON of each layer holds its columns, and the row count, checksum and Census source of every file.
+`tiger.ddb` is a DuckDB database with a view on each layer. The JSON of each layer holds its columns, and the row count,
+checksum and Census source of every file.
 
 ## Next steps
 

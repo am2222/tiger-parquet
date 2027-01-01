@@ -75,6 +75,25 @@ jobs:
           YEAR: ${{ matrix.year }}
           FORCE: ${{ inputs.force && '1' || '' }}
         run: uv run --locked --no-dev tiger-parquet publish "$LAYER" --year "$YEAR" --owner "$HF_OWNER" ${FORCE:+--force}
+  database: # after the layers, whether or not some failed: it has what is published
+    needs: [list, publish]
+    if: ${{ !cancelled() && needs.list.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    strategy:
+      fail-fast: false
+      matrix:
+        year: ${{ fromJSON(needs.list.outputs.years) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - env:
+          HF_OIDC_RESOURCE: datasets/${{ vars.HF_OWNER }}/TIGER${{ matrix.year }}
+          YEAR: ${{ matrix.year }}
+        run: uv run --locked --no-dev tiger-parquet database --year "$YEAR" --owner "$HF_OWNER"
   card:
     needs: list
     runs-on: ubuntu-latest
@@ -97,7 +116,7 @@ jobs:
           uv run --locked --no-dev hf upload "$HF_OWNER/TIGER$YEAR" card.md README.md --repo-type dataset \
             --commit-message "Update the dataset card"
   report:
-    needs: [list, coverage, publish, card]
+    needs: [list, coverage, publish, database, card]
     if: always() && github.event_name == 'schedule' && vars.HF_OWNER != ''
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -111,4 +130,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           # skipped when listing the layers failed
-          RESULT: ${{ needs.publish.result == 'success' && needs.coverage.result == 'success' && needs.card.result || 'failure' }}
+          RESULT: ${{ needs.publish.result == 'success' && needs.coverage.result == 'success' && needs.database.result == 'success' && needs.card.result || 'failure' }}

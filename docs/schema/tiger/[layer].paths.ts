@@ -1,14 +1,11 @@
-import { hf, https, cell, latest, size, type Dataset } from '../../.vitepress/datasets'
+import { https, cell, latest, size, type Dataset } from '../../.vitepress/datasets'
 
 /** An example that reads one area only: a place on the map, a county's table, or the whole of a small file. */
 function query(d: Dataset): string {
   const file = d.files[0], county = file.area.length === 5, state = file.area !== 'us'
-  const from = state
-    ? `read_parquet('${hf(d.year)}/${d.glob}', hive_types_autocast = false)`
-    : `'${hf(d.year)}/${d.glob}'`
   const where = state ? `\nWHERE state = '${file.area.slice(0, 2)}'${county ? ` AND county = '${file.area.slice(2)}'` : ''}` : ''
   const shape = d.columns.some((c) => c.name === 'geometry') ? ', geometry' : ''
-  return `SELECT ${d.key.join(', ')}${shape}\nFROM ${from}${where};`
+  return `SELECT ${d.key.join(', ')}${shape}\nFROM tiger.${d.layer.toLowerCase()}${where};`
 }
 
 export default {
@@ -33,7 +30,8 @@ ${https(d.year)}/${d.files[0].path}
 \`\`\`
 
 \`\`\`sql
-LOAD spatial;
+INSTALL spatial; LOAD spatial;
+ATTACH '${https(d.year)}/tiger.ddb' AS tiger (READ_ONLY);
 
 ${query(d)}
 \`\`\`

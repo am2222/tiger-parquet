@@ -16,6 +16,7 @@ from pathlib import Path
 from tiger_parquet.registry import Layer, release
 
 ROOT = "https://www2.census.gov/geo/tiger/"
+FTP = "ftp://ftp2.census.gov/geo/tiger/"  # the same files
 NATION = "us"
 _GFC = {"gfc": "http://www.isotc211.org/2005/gfc", "gco": "http://www.isotc211.org/2005/gco"}
 _HEADERS = {"User-Agent": "tiger-parquet (+https://github.com/am2222/tiger-parquet)"}
@@ -100,8 +101,10 @@ def list_folders(year: int) -> set[str]:
 
 def download(file: SourceFile, dest: Path, wait: float = 2) -> Path:
     path = dest / file.name
-    for attempt in range(1, 4):  # a cut-off zip, or a web page sent instead of one, is worth another try
-        path.write_bytes(_get(file.url, 3, wait))
+    # A cut-off zip, or a web page sent instead of one, is worth another try. The website refuses a few files every
+    # time ("Request Rejected"); the Census Bureau's FTP server has those.
+    for attempt, url in enumerate((file.url, file.url, file.url.replace(ROOT, FTP)), 1):
+        path.write_bytes(_get(url, 3, wait))
         if zipfile.is_zipfile(path):
             return path
         time.sleep(wait * 2**attempt)
